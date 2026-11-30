@@ -4,6 +4,13 @@ Format : `Date | Décision | Contexte | Alternatives considérées`
 
 ---
 
+### 2026-11-30 | Pilier `/dtv-visa` refait en page d'offre : prix en tête, FAQ de 33 à 16 questions
+
+- **Constat** : `/en/dtv-visa` est « explorée, actuellement non indexée » dans la Search Console et absente des 30 premiers résultats sur toutes les requêtes DTV (`.seo-data/serp-dtv-2026-11-30.json`). Les camps de Chiang Mai qui rankent ont une page courte avec prix, documents et conditions.
+- **Choix** : section `#price` juste après le hero (tarifs publics de `site.ts`, documents inclus, pas de forfait DTV), `#provided` remontée, title et H1 sur « DTV visa Muay Thai Chiang Mai », FAQ réduite aux questions du service. `#compare`, `#soft-power`, `#eligibility` et `#faq` gardent leurs ancres.
+- **Écarté** : supprimer le comparatif DTV / ED / touriste (des articles lient `#compare`) ; afficher un forfait ou une promesse de remboursement (Meaw n'en a pas fixé).
+- **Ce qui prouverait que c'est faux** : page toujours non indexée après une nouvelle demande d'indexation et un nouveau passage de Google.
+
 ### 2026-11-20 | Preuve sociale : chiffres dans `site.proof`, composant `ProofBar`, pas d'aggregateRating
 - **Contexte** : aucune page ne montrait la note Google ni un chiffre ; seuls des témoignages (CMS, encore vides) et des captures d'approbations DTV. Chiffres donnés et validés par Jonathan le 19/11 : 5,0 sur Google (78 avis), 1 000+ personnes entraînées au moins une fois, 100+ visas DTV approuvés.
 - **Choix** : chiffres tenus à la main dans `site.proof` (une ligne à changer quand ils bougent), affichés par `src/components/ui/ProofBar.astro` (`line` pour les heroes et encarts, `band` pour le corps), couleur héritée du parent. Lien vers la fiche Google Business (`site.reviews.googleUrl`).

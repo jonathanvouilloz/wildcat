@@ -24,10 +24,13 @@ import type { FEATURED_TESTIMONIALS_QUERY_RESULT } from '../../lib/sanity.types'
 import { urlFor } from '../../lib/image';
 import { mapTestimonial } from '../../lib/testimonials';
 import { m } from '../../paraglide/messages.js';
+import { site } from '../../config/site';
 import ProofBar from '../../components/ui/ProofBar.astro';
 
-// Pilier DTV — page unique et forte du silo n°1 (kw EN : "muay thai visa thailand"
-// + "DTV visa Chiang Mai" ; FR : "visa dtv muay thai thailande").
+// Pilier DTV — page d'offre du silo n°1 (kw EN : "dtv visa muay thai" + "chiang mai" ;
+// FR : "visa dtv muay thai thailande"). Refonte 2026-11-30 : le pilier était
+// « explorée, non indexée » ; prix en tête (#price), FAQ ramenée de 33 à 16 Q
+// (impôts, famille, visa runs → articles de blog). Cf. docs/DECISIONS.md.
 // Fusion 2026-09-29 : absorbe l'ex-satellite muay-thai (BLUF, soft power, table
 // DTV/ED/Tourist, documents) et l'ex-satellite faq (FAQ 33 Q + FAQPage JSON-LD),
 // redirigées en 301 ici (astro.config.mjs). Cf. docs/DECISIONS.md.
@@ -38,6 +41,21 @@ export function getStaticPaths() {
 
 const lang = Astro.currentLocale ?? 'en';
 const p = (path: string) => localePath(lang, path);
+const fmt = (n: number) => n.toLocaleString(lang === 'fr' ? 'fr-FR' : 'en-US');
+
+// Prix : aucun forfait DTV, les documents sont inclus dans les tarifs publics de site.ts.
+const unlimited = site.pricing.groupAdults.find((x) => x.key === 'month_unlimited')!.price;
+const fighter = site.pricing.fighter[0].price;
+const stayTrain = site.pricing.stayTrain.price;
+const perMonth = (n: number) => m.dtv_price_per_month({ price: fmt(n) });
+const DTV_MONTHS = 6; // durée d'inscription attendue par les ambassades (docs/dtv-fact-check.md)
+const priceRows = [
+  { label: m.dtv_price_row_unl(), price: perMonth(unlimited), inc: m.dtv_price_row_unl_inc() },
+  { label: m.dtv_price_row_fighter(), price: perMonth(fighter), inc: m.dtv_price_row_fighter_inc() },
+  { label: m.dtv_price_row_st(), price: perMonth(stayTrain), inc: m.dtv_price_row_st_inc() },
+  { label: m.dtv_price_row_docs(), price: m.dtv_price_row_docs_price(), inc: m.dtv_price_row_docs_inc() },
+  { label: m.dtv_price_row_fee(), price: m.dtv_price_row_fee_price(), inc: m.dtv_price_row_fee_inc() },
+];
 
 // Article « changements 2026 » (EN only pour l'instant) : lien masqué si absent.
 const [updatePost] = await getPostsByKeys(lang, ['dtv-visa-new-requirements-2026']);
@@ -103,32 +121,34 @@ const verdicts = [
   { profile: m.dtv_mt_verdict3_who(), pick: m.dtv_mt_verdict3_pick() },
 ];
 
-// FAQ complète — 7 thèmes, 33 questions (les 30 de l'ex-/faq + 3 uniques de
-// l'ex-/muay-thai ; les doublons des deux mini-FAQ ont été retirés).
+// FAQ du service — 4 thèmes, 16 questions. Les questions hors offre (impôts,
+// famille, visa runs, pays, âge) sont sorties le 2026-11-30 : leurs messages
+// dtv_faqp_* restent dans les JSON, dormants.
 const themes = [
   {
-    t: m.dtv_faqp_theme1_t(),
-    intro: m.dtv_faqp_theme1_intro(),
-    link: { label: m.dtv_faqp_theme1_link(), href: p('/dtv-visa/eligibility') },
+    t: m.dtv_faqp_theme7_t(),
+    intro: m.dtv_faqp_theme7_intro(),
+    link: { label: m.dtv_faqp_theme7_link(), href: p('/dtv-visa/long-stay-training') },
     items: [
-      { q: m.dtv_faqp_q1(), a: m.dtv_faqp_a1() },
-      { q: m.dtv_faqp_q2(), a: m.dtv_faqp_a2() },
-      { q: m.dtv_faqp_q3(), a: m.dtv_faqp_a3() },
-      { q: m.dtv_faqp_q4(), a: m.dtv_faqp_a4() },
       { q: m.dtv_faqp_q5(), a: m.dtv_faqp_a5() },
       { q: m.dtv_faqp_q6(), a: m.dtv_faqp_a6() },
-      { q: m.dtv_faqp_q7(), a: m.dtv_faqp_a7() },
-      { q: m.dtv_faqp_q8(), a: m.dtv_faqp_a8() },
+      { q: m.dtv_mt_faq_q1(), a: m.dtv_mt_faq_a1() },
+      { q: m.dtv_mt_faq_q3(), a: m.dtv_mt_faq_a3() },
+      { q: m.dtv_mt_faq_q4(), a: m.dtv_mt_faq_a4() },
+      { q: m.dtv_faqp_q30(), a: m.dtv_faqp_a30() },
     ],
   },
   {
     t: m.dtv_faqp_theme2_t(),
     intro: m.dtv_faqp_theme2_intro(),
     items: [
-      { q: m.dtv_faqp_q9(), a: m.dtv_faqp_a9() },
-      { q: m.dtv_faqp_q10(), a: m.dtv_faqp_a10() },
-      { q: m.dtv_faqp_q11(), a: m.dtv_faqp_a11() },
+      {
+        q: m.dtv_faqp_q_price(),
+        a: m.dtv_faqp_a_price({ unlimited: fmt(unlimited), fighter: fmt(fighter), staytrain: fmt(stayTrain) }),
+      },
       { q: m.dtv_faqp_q12(), a: m.dtv_faqp_a12() },
+      { q: m.dtv_faqp_q9(), a: m.dtv_faqp_a9() },
+      { q: m.dtv_faqp_q18(), a: m.dtv_faqp_a18() },
     ],
   },
   {
@@ -136,12 +156,9 @@ const themes = [
     intro: m.dtv_faqp_theme3_intro(),
     link: { label: m.dtv_faqp_theme3_link(), href: p('/dtv-visa/how-to-apply') },
     items: [
-      { q: m.dtv_faqp_q13(), a: m.dtv_faqp_a13() },
-      { q: m.dtv_faqp_q14(), a: m.dtv_faqp_a14() },
       { q: m.dtv_faqp_q15(), a: m.dtv_faqp_a15() },
       { q: m.dtv_faqp_q16(), a: m.dtv_faqp_a16() },
-      { q: m.dtv_faqp_q17(), a: m.dtv_faqp_a17() },
-      { q: m.dtv_faqp_q18(), a: m.dtv_faqp_a18() },
+      { q: m.dtv_faqp_q7(), a: m.dtv_faqp_a7() },
     ],
   },
   {
@@ -150,39 +167,7 @@ const themes = [
     items: [
       { q: m.dtv_faqp_q19(), a: m.dtv_faqp_a19() },
       { q: m.dtv_faqp_q20(), a: m.dtv_faqp_a20() },
-      { q: m.dtv_faqp_q21(), a: m.dtv_faqp_a21() },
-      { q: m.dtv_faqp_q22(), a: m.dtv_faqp_a22() },
-      { q: m.dtv_faqp_q23(), a: m.dtv_faqp_a23() },
-    ],
-  },
-  {
-    t: m.dtv_faqp_theme5_t(),
-    intro: m.dtv_faqp_theme5_intro(),
-    note: m.dtv_faqp_theme5_note(),
-    items: [
-      { q: m.dtv_faqp_q24(), a: m.dtv_faqp_a24() },
-      { q: m.dtv_faqp_q25(), a: m.dtv_faqp_a25() },
-      { q: m.dtv_faqp_q26(), a: m.dtv_faqp_a26() },
-    ],
-  },
-  {
-    t: m.dtv_faqp_theme6_t(),
-    intro: m.dtv_faqp_theme6_intro(),
-    items: [
-      { q: m.dtv_faqp_q27(), a: m.dtv_faqp_a27() },
-      { q: m.dtv_faqp_q28(), a: m.dtv_faqp_a28() },
-    ],
-  },
-  {
-    t: m.dtv_faqp_theme7_t(),
-    intro: m.dtv_faqp_theme7_intro(),
-    link: { label: m.dtv_faqp_theme7_link(), href: p('/dtv-visa/long-stay-training') },
-    items: [
       { q: m.dtv_faqp_q29(), a: m.dtv_faqp_a29() },
-      { q: m.dtv_mt_faq_q1(), a: m.dtv_mt_faq_a1() },
-      { q: m.dtv_mt_faq_q3(), a: m.dtv_mt_faq_a3() },
-      { q: m.dtv_mt_faq_q4(), a: m.dtv_mt_faq_a4() },
-      { q: m.dtv_faqp_q30(), a: m.dtv_faqp_a30() },
     ],
   },
 ];
@@ -207,7 +192,7 @@ const faqJsonld = {
 };
 ---
 
-<BaseLayout title={m.dtv_meta_title()} description={m.dtv_meta_desc()}>
+<BaseLayout title={m.dtv_meta_title()} description={m.dtv_meta_desc({ price: fmt(unlimited) })}>
   <script type="application/ld+json" slot="jsonld" is:inline set:html={JSON.stringify(faqJsonld)} />
 
   <main>
@@ -224,7 +209,7 @@ const faqJsonld = {
       dark
       title={m.dtv_hero_title()}
       titleEm={m.dtv_hero_title_em()}
-      lead={m.dtv_hero_lead()}
+      lead={m.dtv_hero_lead({ price: fmt(unlimited) })}
       cta={{ label: m.cta_start_dtv(), href: `${p('/contact')}?intent=dtv` }}
     >
       <DtvStamp size={240} slot="aside" />
@@ -256,45 +241,49 @@ const faqJsonld = {
           )
         }
       </Callout>
-
-      <SectionHead>{m.dtv_intro_head()}</SectionHead>
-      <h2 class="h2 mt-2 mb-4">{m.dtv_intro_title()}</h2>
-      <p class="body-p">{m.dtv_intro_p1()}</p>
-      <p class="body-p">{m.dtv_intro_p2()}</p>
-      <ul class="sat-links">
-        <li><a href="#compare">{m.dtv_link_mt()} &rarr;</a></li>
-        <li><a href={p('/dtv-visa/long-stay-training')}>{m.dtv_link_lst()} &rarr;</a></li>
-      </ul>
     </Section>
 
-    {/* Base soft power */}
-    <Section soft containerSize="narrow" id="soft-power">
-      <SectionHead>{m.dtv_mt_soft_head()}</SectionHead>
-      <h2 class="h2 mt-2 mb-4">{m.dtv_mt_soft_title()}</h2>
-      <p class="body-p">{m.dtv_mt_soft_p1()}</p>
-      <p class="body-p">{m.dtv_mt_soft_p2()}</p>
-      <p class="body-p">
-        {m.dtv_mt_soft_p3()}{' '}
-        <a href={p('/classes')} class="ilink">{m.dtv_mt_link_classes()}</a>.
-      </p>
-    </Section>
-
-    {/* la section how-to (forest) mord vers le haut sur le soft power (soft) */}
-    <TornDivider variant="ridge-seg-b" color="var(--forest)" bg="var(--soft)" />
-
-    <Section dark>
-      <SectionHead onDark>{m.dtv_how_head()}</SectionHead>
-      <h2 class="h2 h2--dark mt-2 mb-7">
-        {m.dtv_how_title()} <span class="em on-dark">{m.dtv_how_title_em()}</span>
+    {/* Prix : l'offre en tête de page (tarifs publics, documents inclus) */}
+    <Section soft id="price">
+      <SectionHead>{m.dtv_price_head()}</SectionHead>
+      <h2 class="h2 mt-2 mb-4">
+        {m.dtv_price_title()}{' '}<span class="em">{m.dtv_price_title_em()}</span>
       </h2>
-      <DtvSteps steps={steps} />
-      <p class="sat-link sat-link--dark">
-        <a href={p('/dtv-visa/how-to-apply')}>{m.dtv_link_full_apply()} &rarr;</a>
+      <p class="body-p mb-7">{m.dtv_price_intro()}</p>
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label={m.dtv_price_table_label()}>
+        <table class="cmp">
+          <thead>
+            <tr>
+              <th scope="col">{m.dtv_price_col_option()}</th>
+              <th scope="col" class="hot">{m.dtv_price_col_price()}</th>
+              <th scope="col">{m.dtv_price_col_includes()}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              priceRows.map((row) => (
+                <tr>
+                  <th scope="row">{row.label}</th>
+                  <td class="hot">{row.price}</td>
+                  <td>{row.inc}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="body-p mt-6">
+        <strong>{m.dtv_price_total({ months: String(DTV_MONTHS), total: fmt(unlimited * DTV_MONTHS) })}</strong>
       </p>
+      <p class="note">{m.dtv_price_note()}</p>
+      <div class="mt-6 link-row">
+        <Button href={`${p('/contact')}?intent=dtv`} variant="forest" arrow>{m.cta_start_dtv()}</Button>
+        <a href={p('/classes#pricing')} class="ilink">{m.dtv_price_link_classes()}</a>
+      </div>
     </Section>
 
     {/* Ce qu'on fournit (documents du dossier + séjour) */}
-    <Section soft id="provided">
+    <Section id="provided">
       <SectionHead>{m.dtv_inc_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-4">
         {m.dtv_inc_title()} <span class="em">{m.dtv_inc_title_em()}</span>
@@ -306,6 +295,43 @@ const faqJsonld = {
         <a href={p('/dtv-visa/how-to-apply')} class="ilink">{m.dtv_mt_link_howto()}</a>
         {' · '}
         <a href={p('/stay-train')} class="ilink">{m.dtv_mt_link_staytrain()}</a>
+      </p>
+    </Section>
+
+    <Section soft containerSize="narrow">
+      <SectionHead>{m.dtv_intro_head()}</SectionHead>
+      <h2 class="h2 mt-2 mb-4">{m.dtv_intro_title()}</h2>
+      <p class="body-p">{m.dtv_intro_p1()}</p>
+      <p class="body-p">{m.dtv_intro_p2()}</p>
+      <ul class="sat-links">
+        <li><a href="#compare">{m.dtv_link_mt()} &rarr;</a></li>
+        <li><a href={p('/dtv-visa/long-stay-training')}>{m.dtv_link_lst()} &rarr;</a></li>
+      </ul>
+    </Section>
+
+    {/* Base soft power */}
+    <Section containerSize="narrow" id="soft-power">
+      <SectionHead>{m.dtv_mt_soft_head()}</SectionHead>
+      <h2 class="h2 mt-2 mb-4">{m.dtv_mt_soft_title()}</h2>
+      <p class="body-p">{m.dtv_mt_soft_p1()}</p>
+      <p class="body-p">{m.dtv_mt_soft_p2()}</p>
+      <p class="body-p">
+        {m.dtv_mt_soft_p3()}{' '}
+        <a href={p('/classes')} class="ilink">{m.dtv_mt_link_classes()}</a>.
+      </p>
+    </Section>
+
+    {/* la section how-to (forest) mord vers le haut sur le soft power */}
+    <TornDivider variant="ridge-seg-b" color="var(--forest)" />
+
+    <Section dark>
+      <SectionHead onDark>{m.dtv_how_head()}</SectionHead>
+      <h2 class="h2 h2--dark mt-2 mb-7">
+        {m.dtv_how_title()} <span class="em on-dark">{m.dtv_how_title_em()}</span>
+      </h2>
+      <DtvSteps steps={steps} />
+      <p class="sat-link sat-link--dark">
+        <a href={p('/dtv-visa/how-to-apply')}>{m.dtv_link_full_apply()} &rarr;</a>
       </p>
     </Section>
 

@@ -12,7 +12,7 @@ Les URLs sont stockées sans préfixe de locale ; le build ajoute `/en` ou `/fr`
 
 | URL | Rôle | Cluster | Quand lier |
 |---|---|---|---|
-| `/dtv-visa` | pillar acquisition (page unique du silo) | DTV | Vue d'ensemble, règles 2026, route soft power (`#soft-power`), documents fournis (`#provided`), comparatif DTV / ED / touriste (`#compare`), FAQ 33 Q + FAQPage (`#faq`) |
+| `/dtv-visa` | pillar acquisition (page unique du silo) | DTV | Offre et prix (`#price`), documents fournis (`#provided`), règles 2026, route soft power (`#soft-power`), comparatif DTV / ED / touriste (`#compare`), FAQ du service + FAQPage (`#faq`) |
 | `/dtv-visa/eligibility` | satellite | DTV | Questions d'éligibilité |
 | `/dtv-visa/how-to-apply` | satellite | DTV | Étapes et documents |
 | `/dtv-visa/long-stay-training` | satellite / conversion | DTV, séjour | Budget et entraînement longue durée |
