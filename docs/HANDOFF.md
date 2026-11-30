@@ -1,32 +1,33 @@
 # Reprise : Wildcat Muay Thai
-Mise à jour : 2026-11-20
+Mise à jour : 2026-11-30
 
 ## Où on en est
-- Blog E8 : tous les articles de novembre et décembre sont écrits et programmés par `publishDate` (`docs/editorial-calendar.md` §Q4). Restent à sortir : `mongkhon-bandeau-boxe-thai` (26/11), `muay-thai-weight-loss` (01/12), `wai-kru-ram-muay` (03/12), `muay-thai-vs-taekwondo` (15/12).
-- Session 19-20/11, poussée sur `main` :
-  - formulaires de contact : une seule question forfait, champ `package` (`DECISIONS.md` 2026-11-19) ;
-  - preuve sociale sur tout le site, `ProofBar` + `site.proof` (`DECISIONS.md` 2026-11-20).
+- Silo DTV : le pilier `/en/dtv-visa` était « explorée, actuellement non indexée » dans la Search Console et absent des 30 premiers résultats sur toutes les requêtes DTV (`.seo-data/serp-dtv-2026-11-30.json`). Il est refait en page d'offre et en ligne (`DECISIONS.md` 2026-11-30) : section `#price` après le hero, title et H1 sur « DTV visa Muay Thai Chiang Mai », FAQ de 33 à 16 questions.
+- Ce qui ranke déjà sur le DTV, ce sont les articles de blog (`ed-visa-vs-dtv-muay-thai`, `dtv-visa-new-requirements-2026`, `cheapest-dtv-soft-power-activity`), pas les pages service.
+- Blog E8 : articles programmés par `publishDate` (`docs/editorial-calendar.md`). Vague 2 DTV programmée (5 EN + 2 FR).
 
 ## Prochaine action
-1. Après le 25/11 : passer l'article Yi Peng (EN+FR) au passé ou le laisser vieillir jusqu'au refresh 2027 ; le maillage entrant se limite à `best-time-train` (EN).
-2. Le 03/12 : repointer le lien wai kru de `mongkhon-bandeau-boxe-thai` vers `/fr/blog/wai-kru-ram-muay`.
-3. Refresh prévus : burning season EN+FR fin novembre, silo DTV début décembre (`editorial-calendar.md` § Refresh planifiés).
+1. Poser dans les articles de blog DTV un lien vers `/dtv-visa` avec une ancre du type « DTV visa Muay Thai Chiang Mai » (pas encore fait).
+2. Une à deux semaines après la demande d'indexation : relancer l'inspection de `/en/dtv-visa` et les SERP DTV, comparer avec le relevé du 30/11.
+3. Le 03/12 : repointer le lien wai kru de `mongkhon-bandeau-boxe-thai` vers `/fr/blog/wai-kru-ram-muay`.
 
 ## Vérifications
-- `npm ci` puis `npm run build` : Complete (après chaque commit de la session).
-- HTML généré : libellés forfait EN/FR avec 8 000/28 000 THB ; `ProofBar` présent sur home (4), `/dtv-visa` (3), `/contact` (3), `/about` (2), articles (2).
-- Non vérifié : rendu visuel dans un navigateur, test Playwright `tests/e2e-contact-multistep.py` (adapté au champ `package` mais pas lancé), déploiement Cloudflare après le push, lien `share.google` de la fiche Google (pas ouvert).
+- `npm run build` : Complete.
+- HTML généré EN et FR : title, description avec « 5,000 THB », H1, tableau de prix (5 000 / 7 000 / 28 000 THB par mois), exemple 6 mois = 30 000 THB, FAQPage JSON-LD à 16 questions.
+- `curl https://wildcatmuaythai.com/en/dtv-visa` et `/fr/dtv-visa` après le push : nouveau title servi, `id="price"` présent.
+- Non vérifié : rendu visuel (mobile et bureau), tests Playwright, indexation des pages `how-to-apply`, `long-stay-training` et des articles de blog.
+- Les SERP renvoyées par DataForSEO et open-seo masquent les URL (`google.com/goto`) : passer par l'endpoint `live/advanced` et lire `website_name` et `breadcrumb`.
 - `doc-reviewer` et `doc-check` non lancés : pas de `harness.toml` dans ce dépôt.
 
 ## État non commité
-Rien après le commit `docs:` de fin de session. Branche `main`, à jour avec `origin/main`.
+Rien après le commit `docs:` de fin de session. Branche `main`.
 
 ## Bloquants et actions du propriétaire
-- Yi Peng publié le 19/11 : règles 2026 lues dans deux résumés de presse (Via Chiang Mai, CNX Mag), pas dans l'arrêté thaï.
-- Chiffres de `site.proof` à tenir à jour à la main (avis Google, personnes entraînées, DTV approuvés).
-- Clé Search Console : toujours absente (`cerveau/10-Projets/wildcat/wildcat-human.md`).
-- Meaw : conditions scooter, détails Stay & Train (`docs/checklist.md` §B, §D).
+- Demander l'indexation de `/en/dtv-visa` dans la Search Console (`cerveau/10-Projets/wildcat/wildcat-human.md`).
+- Meaw : remettre ou non un forfait DTV long (Muay Thai Fever vend 9 mois entre 15 000 et 25 000 THB ; chez Wildcat 9 mois d'illimité = 45 000 THB) et politique de remboursement si refus. La page ne dit pas « moins cher » et ne promet aucun remboursement.
+- Meaw : durée minimum d'inscription pour un dossier DTV, conditions scooter, détails Stay & Train (`docs/checklist.md` §B, §D).
+- Hypothèse non prouvée : la non-indexation viendrait du recouvrement entre le pilier et les articles de blog. Google ne donne pas la raison.
 
 ## En production
-- Cloudflare Workers (Worker `wildcat`, Workers Builds sur `main`, rebuild quotidien pour les `publishDate`). Dernier push : article Yi Peng EN+FR (19/11).
+- Cloudflare Workers (Worker `wildcat`, Workers Builds sur `main`, rebuild quotidien pour les `publishDate`). Dernier push de code : `7e887ca` (refonte du pilier DTV).
 - `/api/inquiry` tourne côté serveur (copie des demandes vers Telegram et Resend) ; le reste du site est statique.
