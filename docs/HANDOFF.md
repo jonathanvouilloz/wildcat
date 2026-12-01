@@ -7,7 +7,7 @@ Mise à jour : 2026-11-30
 - Blog E8 : articles programmés par `publishDate` (`docs/editorial-calendar.md`). Vague 2 DTV programmée (5 EN + 2 FR).
 
 ## Prochaine action
-1. Poser dans les articles de blog DTV un lien vers `/dtv-visa` avec une ancre du type « DTV visa Muay Thai Chiang Mai » (pas encore fait).
+1. Poser dans les articles de blog DTV un lien vers `/dtv-visa` avec une ancre du type « DTV visa Muay Thai Chiang Mai » : fait le 2026-12-01 (6 articles), à pousser.
 2. Une à deux semaines après la demande d'indexation : relancer l'inspection de `/en/dtv-visa` et les SERP DTV, comparer avec le relevé du 30/11.
 3. Le 03/12 : repointer le lien wai kru de `mongkhon-bandeau-boxe-thai` vers `/fr/blog/wai-kru-ram-muay`.
 

@@ -18,7 +18,7 @@ translationKey: dtv-visa-180-day-extension-tm30
 
 Getting your DTV approved is only half the story. Once you land in Chiang Mai and settle into a rhythm, two quiet administrative deadlines start ticking: day 90 and day 180. Most people assume the **DTV 180-day extension** is a quick 1,900 THB rubber stamp at immigration, only to get turned away at the counter because their landlord never filed a TM30 or they did not bring fresh 500,000 THB bank statements.
 
-I'm Meaw, owner of Wildcat Muay Thai in Chiang Mai. Because our trainees actually live here for six months or a year at a time, we help them navigate Chiang Mai Immigration, TM30 receipts, and day-180 decisions every single month. Here is how the 180-day extension really works, what paperwork you need on the ground, and why many DTV holders simply take a weekend flight to Da Nang or Kuala Lumpur instead. If you do not have your DTV yet, start with [our full DTV visa guide](/dtv-visa) or [how to apply for the DTV visa](/dtv-visa/how-to-apply) first.
+I'm Meaw, owner of Wildcat Muay Thai in Chiang Mai. Because our trainees actually live here for six months or a year at a time, we help them navigate Chiang Mai Immigration, TM30 receipts, and day-180 decisions every single month. Here is how the 180-day extension really works, what paperwork you need on the ground, and why many DTV holders simply take a weekend flight to Da Nang or Kuala Lumpur instead. If you do not have your DTV yet, start with [our Chiang Mai DTV visa page](/dtv-visa) or [how to apply for the DTV visa](/dtv-visa/how-to-apply) first.
 
 ## How the DTV 180-day rule actually works: once per entry, not once in 5 years
 
