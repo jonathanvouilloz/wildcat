@@ -161,7 +161,30 @@ const waTexts: Record<string, string> = {
 
   <!-- Champs contextuels — affichés par :has() selon l'intention cochée -->
   <div class="xtra" data-i="class">
-    <div class="pair">
+    <fieldset class="choices">
+      <legend>{m.contact_cls_type()}</legend>
+      <label class="choice">
+        <input type="radio" name="cls_type" value="group" checked />
+        <span>{m.contact_cls_type_group()}</span>
+      </label>
+      <label class="choice">
+        <input type="radio" name="cls_type" value="private" />
+        <span>{m.contact_cls_type_private()}</span>
+      </label>
+    </fieldset>
+    <!-- Cours privé (2026-12-02) : WhatsApp uniquement, le formulaire s'arrête ici
+         (CSS :has() masque les champs, « Suivant » et l'étape 3, avec ou sans JS). -->
+    <div class="private-wa">
+      <Icon name="tabler:brand-whatsapp" class="wa-ic" aria-hidden="true" />
+      <div class="wa-tx">
+        <b>{m.contact_cls_private_title()}</b>
+        <p>{m.contact_cls_private_body()}</p>
+      </div>
+      <Button href={waLink(m.contact_wa_text_private())} variant="gold" target="_blank" rel="noopener">
+        {m.cta_whatsapp()}
+      </Button>
+    </div>
+    <div class="pair cls-group">
       <Field label={m.contact_cls_date()} for="ct-cls-date" helper={m.contact_cls_date_help()}>
         <Input id="ct-cls-date" name="cls_date" type="date" />
       </Field>
@@ -384,7 +407,12 @@ const waTexts: Record<string, string> = {
         form.scrollIntoView({ block: 'start', behavior: reduced ? 'auto' : 'smooth' });
       steps[n - 1]?.querySelector<HTMLElement>('.step-t')?.focus({ preventScroll: true });
     };
-    const next = () => show(cur === 1 && !isGeneral() ? 2 : 3);
+    const isPrivate = () =>
+      checkedIntent() === 'class' && form.querySelector('input[name="cls_type"][value="private"]:checked') !== null;
+    const next = () => {
+      if (cur === 2 && isPrivate()) return; // cours privé : WhatsApp uniquement
+      show(cur === 1 && !isGeneral() ? 2 : 3);
+    };
     const back = () => show(cur === 3 && !isGeneral() ? 2 : 1);
     const startStep = () => (preset ? (isGeneral() ? 3 : 2) : 1);
 
@@ -674,6 +702,23 @@ const waTexts: Record<string, string> = {
   .own-extras {
     display: none;
   }
+
+  /* ---- Cours privé : WhatsApp uniquement ---- */
+  .private-wa {
+    display: none;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 18px;
+    border-radius: var(--r-md);
+    background: color-mix(in srgb, var(--forest), #fff 92%);
+  }
+  .cform:has(input[name='cls_type'][value='private']:checked) .private-wa {
+    display: flex;
+  }
+  .cform:has(input[name='intent'][value='class']:checked):has(input[name='cls_type'][value='private']:checked)
+    :is(.cls-group, .step[data-step='2'] [data-next], .step[data-step='3'], .wa) {
+    display: none;
+  }
   .cform:has(input[name='intent'][value='stay']:checked):has(input[name='package'][value='training_only']:checked) .own-extras {
     display: grid;
   }
@@ -824,7 +869,8 @@ const waTexts: Record<string, string> = {
     .pair {
       grid-template-columns: 1fr;
     }
-    .wa {
+    .wa,
+    .private-wa {
       flex-wrap: wrap;
     }
     /* le texte prend toute la ligne à côté de l'icône (sinon il se fait
