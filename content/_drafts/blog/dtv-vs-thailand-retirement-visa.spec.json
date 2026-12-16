@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "source_brief": "src/content/blog/en/dtv-vs-thailand-retirement-visa.md",
+ "source_hash": "sha256:007d44423f43994b5e8638f28cd3b9eafe7b0d2351037136e555a4289e46e386",
+ "context_hash": "sha256:0",
+ "slug": "dtv-vs-thailand-retirement-visa",
+ "locale": "en",
+ "source_locale": "en",
+ "translation_key": "dtv-vs-thailand-retirement-visa",
+ "module": "C",
+ "snippet": {
+  "title": "Thailand Retirement Visa vs DTV: Which Fits at 50+?",
+  "h1": "Retirement visa or DTV after 50: the money, the rules and the catch for each",
+  "description": "Thailand retirement visa or DTV? Compare 800,000 THB locked vs 500,000 THB at home, work rules, 180-day exits and who each fits. Sources checked 16 Dec 2026."
+ },
+ "dates": {
+  "pubDate": "2026-12-22",
+  "updatedDate": null,
+  "reviewedDate": null
+ },
+ "word_count": {
+  "minimum": 1200,
+  "maximum": 3200
+ },
+ "primary_keyword": "retirement visa vs dtv",
+ "keywords": [
+  {
+   "role": "primary",
+   "query": "retirement visa vs dtv",
+   "natural_form": "retirement visa vs dtv",
+   "volume": null,
+   "placements": [
+    "Title"
+   ]
+  }
+ ],
+ "bold_entities": [
+  {
+   "entity": "90-day report",
+   "accepted_forms": [
+    "90-day report"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Age",
+   "accepted_forms": [
+    "Age"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Age limits.",
+   "accepted_forms": [
+    "Age limits."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Deposit",
+   "accepted_forms": [
+    "Deposit"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Destination Thailand Visa (DTV)",
+   "accepted_forms": [
+    "Destination Thailand Visa (DTV)"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Extension fee",
+   "accepted_forms": [
+    "Extension fee"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Income",
+   "accepted_forms": [
+    "Income"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Length",
+   "accepted_forms": [
+    "Length"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "No retirement category.",
+   "accepted_forms": [
+    "No retirement category."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Non-Immigrant O",
+   "accepted_forms": [
+    "Non-Immigrant O"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Non-Immigrant O-A",
+   "accepted_forms": [
+    "Non-Immigrant O-A"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Not sure whether you will be here more than a few months",
+   "accepted_forms": [
+    "Not sure whether you will be here more than a few months"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Prior visa",
+   "accepted_forms": [
+    "Prior visa"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Re-entry permit",
+   "accepted_forms": [
+    "Re-entry permit"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Still consult or work remotely for foreign clients, want freedom to move between countries",
+   "accepted_forms": [
+    "Still consult or work remotely for foreign clients, want freedom to move between countries"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Stopped working, want one base, a Thai bank account and no yearly exits",
+   "accepted_forms": [
+    "Stopped working, want one base, a Thai bank account and no yearly exits"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "The 180-day cycle is built in.",
+   "accepted_forms": [
+    "The 180-day cycle is built in."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Want to train Muay Thai for months and stay as a trainee",
+   "accepted_forms": [
+    "Want to train Muay Thai for months and stay as a trainee"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "retirement visa",
+   "accepted_forms": [
+    "retirement visa"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  }
+ ],
+ "structure": [],
+ "internal_links": [
+  {
+   "url": "/dtv-visa",
+   "anchor": "DTV",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  }
+ ],
+ "sources": [],
+ "claims": [],
+ "images": [],
+ "cta": {
+  "url": "/contact",
+  "anchor": "x",
+  "campaign": "dtv"
+ },
+ "frontmatter": {
+  "author": "Meaw Boonpradub",
+  "category": "visa",
+  "draft": false,
+  "locale": "en",
+  "source_locale": "en",
+  "translation_key": "dtv-vs-thailand-retirement-visa"
+ }
+}

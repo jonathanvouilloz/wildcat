@@ -1,0 +1,137 @@
+{
+ "schema_version": 1,
+ "source_brief": "src/content/blog/fr/visa-retraite-thailande-ou-dtv.md",
+ "source_hash": "sha256:cd9913968e77c5f4bc3b1a72d56981a2f269f279a3d651af8c7f8de518a115c0",
+ "context_hash": "sha256:0",
+ "slug": "visa-retraite-thailande-ou-dtv",
+ "locale": "fr",
+ "source_locale": "fr",
+ "translation_key": "dtv-vs-thailand-retirement-visa",
+ "module": "C",
+ "snippet": {
+  "title": "Visa retraite Thaïlande ou DTV : lequel choisir à 50 ans ?",
+  "h1": "Retraité français en Thaïlande : visa retraite ou DTV, ce que demande vraiment l’ambassade de Paris",
+  "description": "Visa retraite Thaïlande ou DTV pour un Français de 50 ans et plus : sommes exigées, durée de séjour, travail, ambassade de Paris. Sources vérifiées le 16/12/2026."
+ },
+ "dates": {
+  "pubDate": "2027-01-07",
+  "updatedDate": null,
+  "reviewedDate": null
+ },
+ "word_count": {
+  "minimum": 1200,
+  "maximum": 3200
+ },
+ "primary_keyword": "visa retraite thailande",
+ "keywords": [
+  {
+   "role": "primary",
+   "query": "visa retraite thailande",
+   "natural_form": "visa retraite thailande",
+   "volume": null,
+   "placements": [
+    "Title"
+   ]
+  }
+ ],
+ "bold_entities": [
+  {
+   "entity": "Destination Thailand Visa (DTV)",
+   "accepted_forms": [
+    "Destination Thailand Visa (DTV)"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Le cycle de 180 jours est inclus.",
+   "accepted_forms": [
+    "Le cycle de 180 jours est inclus."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Limite d’âge.",
+   "accepted_forms": [
+    "Limite d’âge."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Pas de catégorie retraite.",
+   "accepted_forms": [
+    "Pas de catégorie retraite."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Tu as arrêté de travailler, tu veux un point d’ancrage, un compte thaïlandais et pas de sortie annuelle",
+   "accepted_forms": [
+    "Tu as arrêté de travailler, tu veux un point d’ancrage, un compte thaïlandais et pas de sortie annuelle"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Tu continues du conseil ou du télétravail pour l’étranger et tu veux bouger entre plusieurs pays",
+   "accepted_forms": [
+    "Tu continues du conseil ou du télétravail pour l’étranger et tu veux bouger entre plusieurs pays"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Tu ne sais pas si tu resteras plus de quelques mois",
+   "accepted_forms": [
+    "Tu ne sais pas si tu resteras plus de quelques mois"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Tu veux t’entraîner au Muay Thai plusieurs mois",
+   "accepted_forms": [
+    "Tu veux t’entraîner au Muay Thai plusieurs mois"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "visa retraite",
+   "accepted_forms": [
+    "visa retraite"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  }
+ ],
+ "structure": [],
+ "internal_links": [
+  {
+   "url": "/dtv-visa",
+   "anchor": "DTV",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  }
+ ],
+ "sources": [],
+ "claims": [],
+ "images": [],
+ "cta": {
+  "url": "/contact",
+  "anchor": "x",
+  "campaign": "dtv"
+ },
+ "frontmatter": {
+  "author": "Meaw Boonpradub",
+  "category": "visa",
+  "draft": false,
+  "locale": "fr",
+  "source_locale": "fr",
+  "translation_key": "dtv-vs-thailand-retirement-visa"
+ }
+}

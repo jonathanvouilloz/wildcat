@@ -1,0 +1,129 @@
+{
+ "schema_version": 1,
+ "source_brief": "src/content/blog/en/dtv-visa-apply-from-laos-vietnam.md",
+ "source_hash": "sha256:489d23aa96d186628d78fb25fc425b34b78d060c09ce3d79a55f74586f499242",
+ "context_hash": "sha256:0",
+ "slug": "dtv-visa-apply-from-laos-vietnam",
+ "locale": "en",
+ "source_locale": "en",
+ "translation_key": "dtv-visa-apply-from-laos-vietnam",
+ "module": "C",
+ "snippet": {
+  "title": "DTV Visa From Laos or Vietnam: Still Possible in 2026?",
+  "h1": "Applying for the DTV in Laos, Vietnam or inside Thailand: who can still do it, who cannot",
+  "description": "Can you still apply for the DTV in Laos or Vietnam, or from inside Thailand? What Thai missions publish since 31 August 2026, with sources and dates."
+ },
+ "dates": {
+  "pubDate": "2026-12-29",
+  "updatedDate": null,
+  "reviewedDate": null
+ },
+ "word_count": {
+  "minimum": 1200,
+  "maximum": 3200
+ },
+ "primary_keyword": "dtv visa laos vietnam",
+ "keywords": [
+  {
+   "role": "primary",
+   "query": "dtv visa laos vietnam",
+   "natural_form": "dtv visa laos vietnam",
+   "volume": null,
+   "placements": [
+    "Title"
+   ]
+  }
+ ],
+ "bold_entities": [
+  {
+   "entity": "Compare a student visa.",
+   "accepted_forms": [
+    "Compare a student visa."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Compare repeated tourist stays.",
+   "accepted_forms": [
+    "Compare repeated tourist stays."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "DTV",
+   "accepted_forms": [
+    "DTV"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "File at home.",
+   "accepted_forms": [
+    "File at home."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "London",
+   "accepted_forms": [
+    "London"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Los Angeles",
+   "accepted_forms": [
+    "Los Angeles"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Rome",
+   "accepted_forms": [
+    "Rome"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Use the time you have in Thailand.",
+   "accepted_forms": [
+    "Use the time you have in Thailand."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  }
+ ],
+ "structure": [],
+ "internal_links": [
+  {
+   "url": "/dtv-visa",
+   "anchor": "DTV",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  }
+ ],
+ "sources": [],
+ "claims": [],
+ "images": [],
+ "cta": {
+  "url": "/contact",
+  "anchor": "x",
+  "campaign": "dtv"
+ },
+ "frontmatter": {
+  "author": "Meaw Boonpradub",
+  "category": "visa",
+  "draft": false,
+  "locale": "en",
+  "source_locale": "en",
+  "translation_key": "dtv-visa-apply-from-laos-vietnam"
+ }
+}

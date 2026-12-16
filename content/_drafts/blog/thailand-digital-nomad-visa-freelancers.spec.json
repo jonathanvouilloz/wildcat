@@ -1,0 +1,129 @@
+{
+ "schema_version": 1,
+ "source_brief": "src/content/blog/en/thailand-digital-nomad-visa-freelancers.md",
+ "source_hash": "sha256:09d9bf0bf85da4cb7d7fa17574424caf9760289ddba9cb3f0a870c033a9e2841",
+ "context_hash": "sha256:0",
+ "slug": "thailand-digital-nomad-visa-freelancers",
+ "locale": "en",
+ "source_locale": "en",
+ "translation_key": "thailand-digital-nomad-visa-freelancers",
+ "module": "C",
+ "snippet": {
+  "title": "Thailand Digital Nomad Visa for Freelancers (DTV)",
+  "h1": "Thailand's digital nomad visa for freelancers: what the DTV workcation route really asks for",
+  "description": "Freelancer or remote worker? What the DTV workcation category officially asks for, what changed in 2026, and what it forbids. Sources checked 16 Dec 2026."
+ },
+ "dates": {
+  "pubDate": "2027-01-05",
+  "updatedDate": null,
+  "reviewedDate": null
+ },
+ "word_count": {
+  "minimum": 1200,
+  "maximum": 3200
+ },
+ "primary_keyword": "thailand digital nomad visa",
+ "keywords": [
+  {
+   "role": "primary",
+   "query": "thailand digital nomad visa",
+   "natural_form": "thailand digital nomad visa",
+   "volume": null,
+   "placements": [
+    "Title"
+   ]
+  }
+ ],
+ "bold_entities": [
+  {
+   "entity": "A consulate in Dubai",
+   "accepted_forms": [
+    "A consulate in Dubai"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Budapest",
+   "accepted_forms": [
+    "Budapest"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Destination Thailand Visa (DTV)",
+   "accepted_forms": [
+    "Destination Thailand Visa (DTV)"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Los Angeles",
+   "accepted_forms": [
+    "Los Angeles"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "Washington",
+   "accepted_forms": [
+    "Washington"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "You are also a traveller or a trader.",
+   "accepted_forms": [
+    "You are also a traveller or a trader."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "You cannot show freelance work.",
+   "accepted_forms": [
+    "You cannot show freelance work."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  },
+  {
+   "entity": "You earn at the very top end.",
+   "accepted_forms": [
+    "You earn at the very top end."
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  }
+ ],
+ "structure": [],
+ "internal_links": [
+  {
+   "url": "/dtv-visa",
+   "anchor": "DTV",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  }
+ ],
+ "sources": [],
+ "claims": [],
+ "images": [],
+ "cta": {
+  "url": "/contact",
+  "anchor": "x",
+  "campaign": "dtv"
+ },
+ "frontmatter": {
+  "author": "Meaw Boonpradub",
+  "category": "visa",
+  "draft": false,
+  "locale": "en",
+  "source_locale": "en",
+  "translation_key": "thailand-digital-nomad-visa-freelancers"
+ }
+}
