@@ -14,8 +14,8 @@ import { m } from '../../../paraglide/messages.js';
 
 // Page liste du blog (E8) — grille BlogCard filtrable (chips catégories ×
 // recherche, BlogFilters). Contenu : Content Collections (src/content/blog),
-// zéro article → état "coming soon" (pattern fighters). Pas de pagination V1
-// (≤30 articles prévus, filtrage client).
+// zéro article → état "coming soon" (pattern fighters). Pas de pagination :
+// tout est affiché, le filtrage est côté client.
 export function getStaticPaths() {
   return [{ params: { lang: 'en' } }, { params: { lang: 'fr' } }];
 }
@@ -69,21 +69,10 @@ const blogSchema = {
         cards.length > 0 ? (
           <>
             <BlogFilters categories={categories} whatsapp={whatsapp} />
-            {/* Reveal CARTE PAR CARTE, pas un stagger de conteneur : à 23
-                articles le <ul> dépasse 6,7 viewports et ne franchit jamais
-                le threshold 0.15 de l'observer (grille invisible sur mobile),
-                et le délai cumulé atteignait 1,5 s sur la dernière carte.
-                L'attribut reste sur le <li> et jamais sur .bcard, dont la
-                racine porte le hover-lift 0.2s que le reveal écraserait.
-                data-delay = micro-cascade de rangée (120 ms max en 3 col). */}
+            {/* Pas de reveal au scroll : la grille s'affiche entière dès le chargement. */}
             <ul class="blog-grid" data-blog-root>
-              {cards.map((card, i) => (
-                <li
-                  data-blog-item
-                  data-animate="fade-up"
-                  data-delay={(i % 3) * 0.06}
-                  data-category={card.categoryValue}
-                >
+              {cards.map((card) => (
+                <li data-blog-item data-category={card.categoryValue}>
                   <BlogCard
                     href={card.href}
                     title={card.title}
