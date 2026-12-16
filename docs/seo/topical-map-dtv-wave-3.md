@@ -1,7 +1,7 @@
 # Topical Map : DTV vague 3 (pays, profils, autres visas, refus)
 
 > Généré le 2026-12-16. Mode `deepen` du silo `/dtv-visa`, suite de `topical-map-dtv-expansion.md` (vague 2, entièrement publiée).
-> 17 articles à créer : 13 EN + 4 FR. Plan accepté par Jonathan le 2026-12-16 ; dates et statuts : `docs/editorial-calendar.md`.
+> 17 articles écrits et programmés : 13 EN + 4 FR. Plan accepté par Jonathan le 2026-12-16 ; dates et statuts : `docs/editorial-calendar.md`.
 > Données : `.seo-data/dtv-2026-12/` (volumes DataForSEO US/UK/AU/FR, SERP, questions Google, suggestions Google), `.seo-data/gsc-wildcat-2026-11-16_2026-12-13.json`.
 
 ## Fondation

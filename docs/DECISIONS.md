@@ -4,6 +4,19 @@ Format : `Date | Décision | Contexte | Alternatives considérées`
 
 ---
 
+### 2026-12-16 | Faits visa : seulement ce qu'une page officielle ouverte dit, daté ; un silence est écrit comme un silence
+- **Contexte** : le site affirmait un âge minimum de 20 ans, une assurance santé exigée par certaines ambassades et des frais de 275 à 1 150 USD. Aucune page officielle ouverte ne le dit.
+- **Choix** : chaque règle de visa vient d'une page d'ambassade, du MFA, de l'Immigration ou du BOI réellement ouverte, avec sa date ; sinon l'article dit « pas trouvé, demande à l'ambassade ». Pas de cas client ni de promesse d'approbation.
+- **Où lire** : Berne est sur `thaiembassy.ch` ; Ottawa publie ses tarifs et ses provinces en images ; New Delhi met sa FAQ et sa liste DTV sur Google Drive, liées depuis sa page visa. Une lecture automatique du texte seul conclut à tort « non publié ».
+- **Écarté** : fourchettes d'agences et de forums.
+- **Ce qui prouverait que c'est faux** : une page officielle qui fixe un âge ou une assurance pour le DTV. Revue : fin février 2027.
+
+### 2026-12-16 | Cadence blog : retour à 2 articles par semaine pour la vague 3 DTV
+- **Contexte** : la cadence de 1 article / 2 semaines (2026-09-29) tenait au goulot d'indexation. L'indexation est passée de 33/61 à 68/78 URLs, et Jonathan veut couvrir le DTV au maximum.
+- **Choix** : 17 articles, en général mardi et jeudi, du 22/12/2026 au 23/02/2027.
+- **Écarté** : tout publier d'un coup ; garder 1 article / 2 semaines (huit mois pour la vague).
+- **Ce qui prouverait que c'est faux** : la part d'URLs indexées recule au relevé de mi-janvier ; dans ce cas, espacer les dates restantes.
+
 ### 2026-11-30 | Pilier `/dtv-visa` refait en page d'offre : prix en tête, FAQ de 33 à 16 questions
 
 - **Constat** : `/en/dtv-visa` est « explorée, actuellement non indexée » dans la Search Console et absente des 30 premiers résultats sur toutes les requêtes DTV (`.seo-data/serp-dtv-2026-11-30.json`). Les camps de Chiang Mai qui rankent ont une page courte avec prix, documents et conditions.
