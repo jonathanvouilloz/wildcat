@@ -59,7 +59,9 @@ const menus = [
     label: m.nav_train(),
     openDefault: true,
     items: [
-      { href: p('/classes'), icon: 'tabler:calendar-event', title: m.nav_train_classes_title(), desc: m.nav_train_classes_desc() },
+      { href: `${p('/classes')}#programs`, icon: 'tabler:users', title: m.nav_train_classes_title(), desc: m.nav_train_classes_desc() },
+      { href: `${p('/classes')}#schedule`, icon: 'tabler:calendar-event', title: m.nav_train_schedule_title(), desc: m.nav_train_schedule_desc() },
+      { href: `${p('/classes')}#pricing`, icon: 'tabler:tag', title: m.nav_train_pricing_title(), desc: m.nav_train_pricing_desc() },
       { href: p('/classes/beginners'), icon: 'tabler:karate', title: m.nav_train_beginner_title(), desc: m.nav_train_beginner_desc() },
       { href: p('/fighters'), icon: 'tabler:flame', title: m.nav_train_fight_title(), desc: m.nav_train_fight_desc() },
     ],
@@ -68,8 +70,9 @@ const menus = [
     label: m.nav_stay(),
     openDefault: false,
     items: [
-      { href: p('/stay-train'), icon: 'tabler:route', title: m.nav_stay_packages_title(), desc: m.nav_stay_packages_desc() },
-      { href: p('/stay-train/scooter-rental'), icon: 'tabler:motorbike', title: m.nav_stay_scooter_title(), desc: m.nav_stay_scooter_desc() },
+      { href: `${p('/stay-train')}#packages`, icon: 'tabler:route', title: m.nav_stay_packages_title(), desc: m.nav_stay_packages_desc() },
+      { href: `${p('/stay-train')}#accommodation`, icon: 'tabler:bed', title: m.nav_stay_accom_title(), desc: m.nav_stay_accom_desc() },
+      { href: `${p('/stay-train/scooter-rental')}#fleet`, icon: 'tabler:motorbike', title: m.nav_stay_scooter_title(), desc: m.nav_stay_scooter_desc() },
       { href: p('/chiang-mai-guide'), icon: 'tabler:map-2', title: m.nav_stay_guide_title(), desc: m.nav_stay_guide_desc() },
     ],
   },
@@ -80,7 +83,7 @@ const menus = [
       { href: p('/dtv-visa'), icon: 'tabler:id', title: m.nav_dtv_what_title(), desc: m.nav_dtv_what_desc() },
       { href: p('/dtv-visa/eligibility'), icon: 'tabler:circle-check', title: m.nav_dtv_eligible_title(), desc: m.nav_dtv_eligible_desc() },
       { href: p('/dtv-visa/how-to-apply'), icon: 'tabler:route', title: m.nav_dtv_apply_title(), desc: m.nav_dtv_apply_desc() },
-      { href: p('/dtv-visa/long-stay-training'), icon: 'tabler:home-2', title: m.nav_dtv_plans_title(), desc: m.nav_dtv_plans_desc() },
+      { href: `${p('/dtv-visa/long-stay-training')}#packages`, icon: 'tabler:home-2', title: m.nav_dtv_plans_title(), desc: m.nav_dtv_plans_desc() },
     ],
   },
   {
@@ -425,6 +428,13 @@ const menus = [
         it.classList.contains('open') ? close(it) : open(it);
       });
     });
+    // Lien vers une ancre de la page courante : pas de navigation, donc on ferme.
+    document.querySelectorAll('.mlink, #wc-drawer a').forEach((a) =>
+      a.addEventListener('click', () => {
+        closeAll(null);
+        document.getElementById('wc-drawer')?.classList.remove('open');
+      })
+    );
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') closeAll(null);
     });
