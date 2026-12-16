@@ -1,0 +1,82 @@
+{
+ "schema_version": 1,
+ "source_brief": "src/content/blog/en/thailand-visa-for-uk-citizens.md",
+ "source_hash": "sha256:a9b3f938063b3f9f988c1d2a25641fad9a347f0420ad38344d1cfb157acf3a35",
+ "context_hash": "sha256:9f9f4fb091af6879ca0ebf1ababd302d34b3222b103900d2245aaff71a10fecb",
+ "slug": "thailand-visa-for-uk-citizens",
+ "locale": "en",
+ "translation_key": "thailand-visa-for-uk-citizens",
+ "module": "C",
+ "snippet": {
+  "title": "Thailand Visa for UK Citizens: What London Asks in 2026",
+  "h1": "Thailand visa for British citizens: what the London embassy actually requires, claim by claim",
+  "description": "Do UK citizens need a Thailand visa? 30 days visa-free, tourist visa from £30, DTV £300. We checked the London embassy pages on fees, funds and police certificates."
+ },
+ "dates": {
+  "pubDate": "2027-01-21",
+  "updatedDate": null,
+  "reviewedDate": "2026-12-16"
+ },
+ "word_count": {
+  "minimum": 1500,
+  "maximum": 3000
+ },
+ "primary_keyword": "do i need a visa for thailand uk",
+ "keywords": [
+  {
+   "role": "primary",
+   "query": "do i need a visa for thailand uk",
+   "natural_form": "do i need a visa for thailand uk",
+   "volume": null,
+   "placements": [
+    "title",
+    "h1",
+    "meta"
+   ]
+  }
+ ],
+ "bold_entities": [
+  {
+   "entity": "British citizens do not need a visa",
+   "accepted_forms": [
+    "British citizens do not need a visa"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  }
+ ],
+ "structure": [],
+ "internal_links": [
+  {
+   "url": "/dtv-visa",
+   "anchor": "x",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  },
+  {
+   "url": "/dtv-visa/eligibility",
+   "anchor": "x",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  }
+ ],
+ "sources": [],
+ "claims": [],
+ "images": [
+  {
+   "id": "IMG-001",
+   "placement": "cover",
+   "type": "cover",
+   "subject": "thailand-visa-for-uk-citizens",
+   "description": "cover",
+   "alt_text": "British passport and printed bank statements on a desk beside a laptop showing a Thailand e-visa application",
+   "aspect_ratio": "16:9"
+  }
+ ],
+ "cta": {
+  "url": "/contact?intent=dtv",
+  "anchor": "cta"
+ }
+}

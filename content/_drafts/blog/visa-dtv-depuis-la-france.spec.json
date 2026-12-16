@@ -1,0 +1,82 @@
+{
+ "schema_version": 1,
+ "source_brief": "src/content/blog/fr/visa-dtv-depuis-la-france.md",
+ "source_hash": "sha256:ec6de061020a8953ff73327a90e1d1a7840465b664476ed7b404380b687aa8c2",
+ "context_hash": "sha256:9f9f4fb091af6879ca0ebf1ababd302d34b3222b103900d2245aaff71a10fecb",
+ "slug": "visa-dtv-depuis-la-france",
+ "locale": "fr",
+ "translation_key": "visa-dtv-depuis-la-france",
+ "module": "C",
+ "snippet": {
+  "title": "Visa DTV depuis la France : le dossier à l'ambassade de Paris",
+  "h1": "Demander le visa DTV Thaïlande depuis la France : pièces, frais et délais à Paris",
+  "description": "Visa DTV depuis la France : 350 euros, dépôt en ligne auprès de l'ambassade de Paris, casier judiciaire de moins de 3 mois, relevé bancaire. Pièces et délais."
+ },
+ "dates": {
+  "pubDate": "2027-01-14",
+  "updatedDate": null,
+  "reviewedDate": "2026-12-16"
+ },
+ "word_count": {
+  "minimum": 1500,
+  "maximum": 3000
+ },
+ "primary_keyword": "visa dtv thaïlande",
+ "keywords": [
+  {
+   "role": "primary",
+   "query": "visa dtv thaïlande",
+   "natural_form": "visa dtv thaïlande",
+   "volume": null,
+   "placements": [
+    "title",
+    "h1",
+    "meta"
+   ]
+  }
+ ],
+ "bold_entities": [
+  {
+   "entity": "visa DTV depuis la France",
+   "accepted_forms": [
+    "visa DTV depuis la France"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  }
+ ],
+ "structure": [],
+ "internal_links": [
+  {
+   "url": "/dtv-visa",
+   "anchor": "x",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  },
+  {
+   "url": "/dtv-visa/eligibility",
+   "anchor": "x",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  }
+ ],
+ "sources": [],
+ "claims": [],
+ "images": [
+  {
+   "id": "IMG-001",
+   "placement": "cover",
+   "type": "cover",
+   "subject": "visa-dtv-depuis-la-france",
+   "description": "cover",
+   "alt_text": "Dossier de visa DTV Thaïlande posé sur une table avec passeport, relevés bancaires et ordinateur portable pour un dépôt depuis la France",
+   "aspect_ratio": "16:9"
+  }
+ ],
+ "cta": {
+  "url": "/contact?intent=dtv",
+  "anchor": "cta"
+ }
+}

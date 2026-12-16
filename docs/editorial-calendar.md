@@ -270,22 +270,30 @@ localisées (jeudis), tri FR → `.seo-data/fr-translation-triage-2026-10-16.jso
 | 2026-12-13 | `visa-dtv-vs-elite-ltr-thailande` | FR | Visa DTV vs Thailand Elite / LTR / Retraite (transcréation FR) | PASS | [x] publié |
 | 2026-12-16 | `dtv-visa-thai-bank-account` | EN | Compte bancaire thaïlandais sur DTV : refus 2026 & alternatives | PASS ⚡ | [x] publié |
 
-## Vague DTV 3 — T1 2027 (plan du 16 décembre 2026, à valider)
+## Vague DTV 3 — T1 2027 (plan du 16 décembre 2026)
 
-> Source et angles : `docs/seo/topical-map-dtv-wave-3.md`. Plus aucun article programmé après le 16 décembre 2026.
-> Cadence proposée : mardi et jeudi, l'indexation étant passée de 33/61 (29/09) à 68/78 (16/12). Dates indicatives tant que l'article n'est pas écrit.
+> Source et angles : `docs/seo/topical-map-dtv-wave-3.md`. Les articles `[x]` sortent seuls à leur date.
+> Cadence : mardi et jeudi, l'indexation étant passée de 33/61 (29/09) à 68/78 (16/12). Date indicative tant que le statut est `[~]`.
 
 | Sortie cible | Slug | Locale | Statut |
 |---|---|---|---|
-| mar. 22 déc. | `dtv-vs-thailand-retirement-visa` | EN | [ ] |
-| mar. 29 déc. | `dtv-visa-apply-from-laos-vietnam` | EN | [ ] |
-| mar. 5 janv. | `thailand-digital-nomad-visa-freelancers` | EN | [ ] |
-| jeu. 7 janv. | `visa-retraite-thailande-ou-dtv` | FR | [ ] |
-| mar. 12 janv. | `dtv-visa-rejected-what-to-do` | EN | [ ] |
-| jeu. 14 janv. | `visa-dtv-depuis-la-france` | FR | [ ] |
-| mar. 19 janv. | `thailand-visa-for-australians` | EN | [ ] |
-| jeu. 21 janv. | `thailand-visa-for-uk-citizens` | EN | [ ] |
-| ensuite | les 9 suivants, après contrôle de l'indexation | EN + FR | [ ] |
+| mar. 22 déc. | `dtv-vs-thailand-retirement-visa` | EN | [x] prêt |
+| mar. 29 déc. | `dtv-visa-apply-from-laos-vietnam` | EN | [x] prêt |
+| mar. 5 janv. | `thailand-digital-nomad-visa-freelancers` | EN | [x] prêt |
+| jeu. 7 janv. | `visa-retraite-thailande-ou-dtv` | FR | [x] prêt |
+| mar. 12 janv. | `dtv-visa-rejected-what-to-do` | EN | [x] prêt |
+| jeu. 14 janv. | `visa-dtv-depuis-la-france` | FR | [x] prêt |
+| mar. 19 janv. | `thailand-visa-for-australians` | EN | [x] prêt |
+| jeu. 21 janv. | `thailand-visa-for-uk-citizens` | EN | [x] prêt |
+| mar. 26 janv. | `dtv-visa-for-students-gap-year` | EN | [~] |
+| jeu. 28 janv. | `refus-visa-dtv-thailande` | FR | [~] |
+| mar. 2 févr. | `dtv-visa-for-us-citizens` | EN | [~] |
+| jeu. 4 févr. | `visa-dtv-suisse-belgique-quebec` | FR | [~] |
+| mar. 9 févr. | `thailand-visa-types` | EN | [~] |
+| jeu. 11 févr. | `dtv-visa-medical-treatment` | EN | [~] |
+| mar. 16 févr. | `thailand-marriage-visa-vs-dtv` | EN | [~] |
+| jeu. 18 févr. | `dtv-visa-for-canadians` | EN | [~] |
+| mar. 23 févr. | `thailand-visa-for-indians` | EN | [~] |
 
 ### Réserve T1 2027 (hors DTV)
 

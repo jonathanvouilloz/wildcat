@@ -1,0 +1,82 @@
+{
+ "schema_version": 1,
+ "source_brief": "src/content/blog/en/dtv-visa-rejected-what-to-do.md",
+ "source_hash": "sha256:4ea2eea3277151128c56eda1e4941297f2544faf072d87547907c575a0c3fed2",
+ "context_hash": "sha256:9f9f4fb091af6879ca0ebf1ababd302d34b3222b103900d2245aaff71a10fecb",
+ "slug": "dtv-visa-rejected-what-to-do",
+ "locale": "en",
+ "translation_key": "dtv-visa-rejected-what-to-do",
+ "module": "C",
+ "snippet": {
+  "title": "DTV Visa Rejected? Why It Happens and How to Refile",
+  "h1": "A rejected DTV visa is not the end: the refusal reasons embassies list, and how to refile",
+  "description": "DTV visa rejected? See the refusal reasons a Thai embassy lists, what London and Paris ask for in 2026, and the steps to refile without repeating the mistake."
+ },
+ "dates": {
+  "pubDate": "2027-01-12",
+  "updatedDate": null,
+  "reviewedDate": "2026-12-16"
+ },
+ "word_count": {
+  "minimum": 1500,
+  "maximum": 3000
+ },
+ "primary_keyword": "dtv visa rejected",
+ "keywords": [
+  {
+   "role": "primary",
+   "query": "dtv visa rejected",
+   "natural_form": "dtv visa rejected",
+   "volume": null,
+   "placements": [
+    "title",
+    "h1",
+    "meta"
+   ]
+  }
+ ],
+ "bold_entities": [
+  {
+   "entity": "rejected DTV visa",
+   "accepted_forms": [
+    "rejected DTV visa"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  }
+ ],
+ "structure": [],
+ "internal_links": [
+  {
+   "url": "/dtv-visa",
+   "anchor": "x",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  },
+  {
+   "url": "/dtv-visa/how-to-apply",
+   "anchor": "x",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  }
+ ],
+ "sources": [],
+ "claims": [],
+ "images": [
+  {
+   "id": "IMG-001",
+   "placement": "cover",
+   "type": "cover",
+   "subject": "dtv-visa-rejected-what-to-do",
+   "description": "cover",
+   "alt_text": "Applicant at a table reviewing printed documents and a laptop to fix a rejected Thailand DTV visa application",
+   "aspect_ratio": "16:9"
+  }
+ ],
+ "cta": {
+  "url": "/contact?intent=dtv",
+  "anchor": "cta"
+ }
+}

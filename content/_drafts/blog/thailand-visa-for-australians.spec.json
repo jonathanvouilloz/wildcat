@@ -1,0 +1,82 @@
+{
+ "schema_version": 1,
+ "source_brief": "src/content/blog/en/thailand-visa-for-australians.md",
+ "source_hash": "sha256:0a220b6ba6bdacab2b31390c232a851aedbf33d2ca38a3543ad5f7be91d14d77",
+ "context_hash": "sha256:9f9f4fb091af6879ca0ebf1ababd302d34b3222b103900d2245aaff71a10fecb",
+ "slug": "thailand-visa-for-australians",
+ "locale": "en",
+ "translation_key": "thailand-visa-for-australians",
+ "module": "C",
+ "snippet": {
+  "title": "Thailand Visa for Australians: 30 Days, Tourist or DTV",
+  "h1": "Which Thailand visa do Australians need? Visa-free, tourist visa or DTV by length of stay",
+  "description": "Thailand visa for Australians in 2026: 30 days visa-free since 15 September, tourist visa via Canberra or Sydney, and the DTV for long Muay Thai stays."
+ },
+ "dates": {
+  "pubDate": "2027-01-19",
+  "updatedDate": null,
+  "reviewedDate": "2026-12-16"
+ },
+ "word_count": {
+  "minimum": 1500,
+  "maximum": 3000
+ },
+ "primary_keyword": "thailand visa for australians",
+ "keywords": [
+  {
+   "role": "primary",
+   "query": "thailand visa for australians",
+   "natural_form": "thailand visa for australians",
+   "volume": null,
+   "placements": [
+    "title",
+    "h1",
+    "meta"
+   ]
+  }
+ ],
+ "bold_entities": [
+  {
+   "entity": "Australians do not need a visa",
+   "accepted_forms": [
+    "Australians do not need a visa"
+   ],
+   "required": true,
+   "maximum_occurrences": 1
+  }
+ ],
+ "structure": [],
+ "internal_links": [
+  {
+   "url": "/dtv-visa",
+   "anchor": "x",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  },
+  {
+   "url": "/dtv-visa/eligibility",
+   "anchor": "x",
+   "section_id": "x",
+   "required": true,
+   "reason": "pillar"
+  }
+ ],
+ "sources": [],
+ "claims": [],
+ "images": [
+  {
+   "id": "IMG-001",
+   "placement": "cover",
+   "type": "cover",
+   "subject": "thailand-visa-for-australians",
+   "description": "cover",
+   "alt_text": "Australian traveller with a passport and boarding pass at a Thai airport entry desk, planning a stay in Thailand",
+   "aspect_ratio": "16:9"
+  }
+ ],
+ "cta": {
+  "url": "/contact?intent=dtv",
+  "anchor": "cta"
+ }
+}
