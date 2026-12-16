@@ -1,11 +1,11 @@
 ---
 title: "DTV Visa for Canadians: Ottawa, Vancouver and the RCMP Check"
 h1: "DTV visa for Canadians: Ottawa or Vancouver, the RCMP criminal record check, and what the pages do not say"
-description: "Canadian applying for the Thai DTV? Ottawa vs Vancouver, the 650 CAD fee on Vancouver's list and the RCMP check. Official pages checked 16 Dec 2026."
+description: "Canadian applying for the Thai DTV? Ottawa or Vancouver by province, the 650 CAD fee and the RCMP check. Official pages checked 16 Dec 2026."
 tldr:
-  - "Two Thai missions issue visas in Canada: the embassy in Ottawa and the Consulate-General in Vancouver. Vancouver's own page says it covers British Columbia, Alberta and the Yukon. We found no jurisdiction statement from Ottawa."
+  - "Two Thai missions issue visas in Canada: the embassy in Ottawa and the Consulate-General in Vancouver. Vancouver covers British Columbia, Alberta and the Yukon. Ottawa covers every other province and territory."
   - "Neither mission publishes a DTV page or a Canada-specific document list on its own site. Applications go through thaievisa.go.th only."
-  - "Vancouver's fee announcement of July 2024 lists the DTV at 650 CAD. We could not read Ottawa's fee image."
+  - "Both missions list the DTV at 650 CAD in fee announcements of July 2024. The fee is not refunded."
   - "For the criminal record, the RCMP offers a certified check with fingerprints. No Thai page we opened says which Canadian certificate it accepts or how recent it must be, so ask before you pay."
 publishDate: 2027-02-18
 author: "Meaw Boonpradub"
@@ -24,14 +24,14 @@ This article reports what we could confirm from official pages opened on 16 Dece
 
 | | Embassy in Ottawa | Consulate-General in Vancouver |
 |---|---|---|
-| Jurisdiction | Not stated on the pages we opened | British Columbia, Alberta and the Yukon (page updated 14 March 2025) |
+| Jurisdiction | Ontario, Quebec, Manitoba, Saskatchewan, New Brunswick, Nova Scotia, Prince Edward Island, Newfoundland and Labrador, Northwest Territories, Nunavut | British Columbia, Alberta and the Yukon (page updated 14 March 2025) |
 | DTV page | None found; the DTV pages we tried returned "page not found" | None found |
-| DTV fee | Fee schedule published as an image we could not read | 650 CAD for the DTV, multiple entry, 5 years (fee announcement effective 15 July 2024) |
-| How to apply | thaievisa.go.th | thaievisa.go.th only: the consulate no longer accepts applications in person or by mail (page updated 18 November 2026) |
+| DTV fee | 650 CAD, multiple entry, 5 years (announcement of 15 July 2024) | 650 CAD for the DTV, multiple entry, 5 years (fee announcement effective 15 July 2024) |
+| How to apply | thaievisa.go.th only, no in-person applications; up to 25 business days in high season | thaievisa.go.th only: the consulate no longer accepts applications in person or by mail (page updated 18 November 2026) |
 
-Vancouver is a Consulate-General. Ottawa's list of Thai representative offices (updated 7 November 2025) shows it as such, and shows honorary consulates in Toronto, Montreal, Edmonton and Calgary marked as closed until further notice. No page we read says the honorary posts or Toronto issue visas, and an MFA mobile consular visit to Toronto in April 2026 offered passports, legalisation and civil registration, not visas. We take Ottawa and Vancouver as the two issuing posts, but no page states that sentence outright.
+Vancouver is a Consulate-General. Ottawa's list of Thai representative offices (updated 7 November 2025) shows it as such, and shows honorary consulates in Toronto, Montreal, Edmonton and Calgary marked as closed until further notice. No page we read says the honorary posts issue visas.
 
-If you live in British Columbia, Alberta or the Yukon, Vancouver is yours. For everyone else, Ottawa is the logical post, but that is our inference. The only statement we saw placing the other provinces under Ottawa was on a third-party site, which does not count as official. If you live elsewhere in Canada, write to Ottawa and ask.
+The split comes from Ottawa's [general visa information](https://ottawa.thaiembassy.org/en/page/applying-for-e-visa?menu=5f2245c90ac0fc78ff7d63f2) (June 2025): Alberta, British Columbia and the Yukon go through Vancouver, all the others through Ottawa. The same document asks you to apply within 2 months of departure and never more than 3 months ahead.
 
 ## What each mission publishes about the DTV
 
@@ -94,7 +94,7 @@ We found no official page saying the honorary consulates issue visas, and they a
 
 ### How much is the DTV in Canada?
 
-Vancouver's fee announcement (effective 15 July 2024) lists 650 CAD. We could not read Ottawa's fee image, so confirm the current amount on the e-Visa portal.
+650 CAD at both missions, according to their fee announcements of July 2024. Confirm the current amount on the e-Visa portal.
 
 ### Do I need a fingerprint-based RCMP certificate?
 
@@ -122,7 +122,7 @@ All opened on 2026-12-16.
 
 - Royal Thai Embassy Ottawa, visa pages (updated 5 January 2026), representative offices in Canada (7 November 2025), authentication of documents (9 November 2026): [visa](https://ottawa.thaiembassy.org/en/page/visa), [offices](https://ottawa.thaiembassy.org/en/page/thai-government-representative-offices-in-canada), [authentication](https://ottawa.thaiembassy.org/en/page/authentication-of-documents).
 - Royal Thai Consulate-General Vancouver, about the consulate (updated 14 March 2025) and visa page (updated 18 November 2026): [about](https://vancouver.thaiembassy.org/en/page/about-us-about-consulate), [visa](https://vancouver.thaiembassy.org/en/page/visa-2). Fee announcement No. 1/2567, effective 15 July 2024: [image.mfa.go.th](https://image.mfa.go.th/mfa/0/i5u3xdVC4S/Visa/2024-visa-fees.pdf).
-- MFA mobile consular visit to Toronto (April 2026): [mfa.go.th](https://www.mfa.go.th/th/content/ottawa-280426).
+- Royal Thai Embassy Ottawa, general visa information (June 2025) and fee announcement No. 7/2567 (15 July 2024): [general information](https://ottawa.thaiembassy.org/en/page/applying-for-e-visa?menu=5f2245c90ac0fc78ff7d63f2), [fees](https://ottawa.thaiembassy.org/en/page/visa-fees?menu=651c2cee62e8195f8210aa63).
 - MFA DTV document table (created 28 August 2026): [image.mfa.go.th](https://image.mfa.go.th/mfa/0/kjBTSaxCcf/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%99/%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%84%E0%B8%B3%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%81%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%A5/DTV_28.08.69.pdf).
 - Royal Thai Embassy Vientiane (updated 28 August 2026): [vientiane.thaiembassy.org](https://vientiane.thaiembassy.org/en/page/applying-for-a-visa). Washington DTV page (10 September 2026) and London notice (8 September 2026): [Washington](https://washingtondc.thaiembassy.org/en/page/dtv-visa), [London](https://london.thaiembassy.org/en/content/adjustment-of-supporting-docdtv).
 - RCMP, criminal record checks (modified 3 October 2025), types (14 January 2026), where to go (6 August 2024), processing times and fees (21 May 2025): [rcmp.ca](https://rcmp.ca/en/criminal-records/criminal-record-checks), [types](https://rcmp.ca/en/criminal-records/criminal-record-checks/types-certified-criminal-record-checks), [where to go](https://rcmp.ca/en/criminal-records/criminal-record-checks/where-go), [times and fees](https://rcmp.ca/en/criminal-records/criminal-record-checks/processing-times-and-fees).

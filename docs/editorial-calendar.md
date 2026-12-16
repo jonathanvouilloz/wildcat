@@ -286,14 +286,14 @@ localisées (jeudis), tri FR → `.seo-data/fr-translation-triage-2026-10-16.jso
 | mar. 19 janv. | `thailand-visa-for-australians` | EN | [x] prêt |
 | jeu. 21 janv. | `thailand-visa-for-uk-citizens` | EN | [x] prêt |
 | mar. 26 janv. | `dtv-visa-for-students-gap-year` | EN | [x] prêt |
-| jeu. 28 janv. | `refus-visa-dtv-thailande` | FR | [~] |
+| jeu. 28 janv. | `refus-visa-dtv-thailande` | FR | [x] prêt |
 | mar. 2 févr. | `dtv-visa-for-us-citizens` | EN | [x] prêt |
-| jeu. 4 févr. | `visa-dtv-suisse-belgique-quebec` | FR | [~] |
+| jeu. 4 févr. | `visa-dtv-suisse-belgique-quebec` | FR | [x] prêt |
 | mar. 9 févr. | `thailand-visa-types` | EN | [x] prêt |
-| jeu. 11 févr. | `dtv-visa-medical-treatment` | EN | [~] |
+| jeu. 11 févr. | `dtv-visa-medical-treatment` | EN | [x] prêt |
 | mar. 16 févr. | `thailand-marriage-visa-vs-dtv` | EN | [x] prêt |
 | jeu. 18 févr. | `dtv-visa-for-canadians` | EN | [x] prêt |
-| mar. 23 févr. | `thailand-visa-for-indians` | EN | [~] |
+| mar. 23 févr. | `thailand-visa-for-indians` | EN | [x] prêt |
 
 ### Réserve T1 2027 (hors DTV)
 

@@ -43,7 +43,7 @@ const cards = posts.length >= min ? await toBlogCards(lang, posts) : [];
     <Section soft={soft} class="readnext">
       <SectionHead>{m.readnext_head()}</SectionHead>
       <h2 class="h2 mt-3 mb-7">
-        {m.readnext_title()} <span class="em">{m.readnext_title_em()}</span>
+        {m.readnext_title()}{' '}<span class="em">{m.readnext_title_em()}</span>
       </h2>
       <ul class="rn-grid" data-animate-stagger>
         {cards.map((card) => (

@@ -32,7 +32,7 @@ Tous les tarifs Thailand Privilege et les critères BOI ci-dessous ont été vé
 | Capital ou revenus exigés | 500 000 THB (~13 500 €) d’épargne liquide (gardés sur ton compte dans ton pays) | Aucun (frais d’adhésion uniquement) | 80 000 USD/an de revenus (+ employeur coté ou 50 M USD de CA) OU 1 M USD d’actifs + 500 000 USD investis en Thaïlande | 800 000 THB (~21 500 €) bloqués sur un compte thaï (plancher 400 000 THB) OU 65 000 THB/mois (~1 750 €) de revenus |
 | Condition d’âge | Moins de 20 ans : en général comme personne à charge, à vérifier auprès de ton ambassade | Aucun âge minimum | Selon le profil (50 ans et plus pour Wealthy Pensioner) | 50 ans et plus |
 | Durée par entrée et pointage | 180 jours par entrée (+180 jours d’extension une fois par entrée) ; déclaration tous les 90 jours | 1 an par entrée (prolongeable sur place) ; déclaration tous les 90 jours | 5+5 ans en continu ; **déclaration annuelle uniquement** | 1 an (renouvelé chaque année) ; déclaration tous les 90 jours |
-| Télétravail pour des clients étrangers | Autorisé (aucun employeur ni client thaïlandais) | Pas un visa de travail officiel | Autorisé (+ accès possible au permis de travail numérique) | Strictement interdit |
+| Télétravail pour des clients étrangers | Autorisé (aucun employeur ni client thaïlandais) | Pas un visa de travail officiel | Autorisé (permis de travail numérique possible, sauf catégorie « Work-from-Thailand Professional ») | Strictement interdit |
 | Accès au compte bancaire thaïlandais | Difficile (la plupart des banques refusent au guichet) | Plus fluide (assistance dédiée aux membres) | Facile (accompagnement officiel du BOI) | Standard (nécessaire pour déposer les 800 000 THB) |
 | Assurance santé obligatoire | Dépend de l’ambassade (pas universelle) | Non obligatoire | Obligatoire : couverture de 50 000 USD (ou dépôt de 100 000 USD / sécurité sociale thaïe) | Obligatoire sur Non-O-A (couverture de 3 000 000 THB, ~80 000 €) ; non exigée sur Non-O renouvelé en Thaïlande |
 
@@ -56,7 +56,7 @@ Pour tous les autres, en particulier les travailleurs à distance et ceux qui ve
 
 Le [visa Long-Term Resident (LTR)](https://ltr.boi.go.th/) du Board of Investment est objectivement le meilleur visa longue durée en Thaïlande **si tu remplis les conditions**. D’après la [FAQ officielle du BOI LTR](https://ltr.boi.go.th/page/faq.html), la candidature est gratuite et les frais d’émission s’élèvent à **50 000 THB** une seule fois (environ 1 350 €), payés uniquement après approbation au bureau TIESC à Bangkok, pour un **séjour renouvelable de 10 ans (5+5 ans)**.
 
-Au lieu des déclarations tous les 90 jours, les titulaires du LTR ne pointent qu'**une seule fois par an**, profitent des files rapides à l’aéroport, bénéficient d’une assistance officielle du BOI pour ouvrir un compte bancaire thaïlandais et peuvent obtenir un permis de travail numérique.
+Au lieu des déclarations tous les 90 jours, les titulaires du LTR ne pointent qu'**une seule fois par an**, profitent des files rapides à l’aéroport, bénéficient d’une assistance officielle du BOI pour ouvrir un compte bancaire thaïlandais et peuvent obtenir un permis de travail numérique, sauf les « Work-from-Thailand Professionals » : le [BOI](https://ltr.boi.go.th/) ne leur délivre pas de permis de travail.
 
 Le frein, c’est la barrière d’éligibilité. Pour la catégorie « Work-from-Thailand Professionals », le BOI exige :
 
