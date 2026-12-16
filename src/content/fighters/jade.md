@@ -1,6 +1,5 @@
 ---
 name: Jade
-fightName: perpetualjade
 countryCode: GB
 year: 2026
 # Fight night (1) en février, (3) en août, puis Thapae le 12/12/2026.
