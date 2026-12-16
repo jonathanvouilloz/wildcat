@@ -1,32 +1,57 @@
 ---
-title: "Education Visa Thailand vs DTV: Which Fits Muay Thai"
-h1: "The Muay Thai education visa or the DTV? How the ED works, what it costs, and which one fits"
-description: "How the Muay Thai education visa works in 2026: licensed schools, 90-day extensions, real costs, Chiang Mai specifics, and how it compares with the DTV."
+title: "Thailand Student Visa (ED) vs DTV for Muay Thai: 2026 Guide"
+h1: "The Thailand student visa (ED) or the DTV for Muay Thai? How the education visa works and which one fits"
+description: "How the education visa for Thailand works in 2026: who can get a student visa, licensed Muay Thai schools, 90-day extensions, costs, and how the DTV compares."
 publishDate: 2026-08-14
-updatedDate: 2026-10-16
+updatedDate: 2026-12-16
 author: "Meaw Boonpradub"
 category: "visa"
 draft: false
 translationKey: "ed-visa-vs-dtv"
 coverAlt: "Wildcat Muay Thai owner comparing Thailand's education visa and DTV options for training"
 tldr:
-  - "A Muay Thai education visa (Non-Immigrant ED) is sponsored by a gym licensed as a private non-formal school, gives 90 days at a time, and tops out at one year per entry."
+  - "The Thailand student visa is the Non-Immigrant ED visa. It covers schools, universities, language courses and Muay Thai training, and starts with a stay of up to 90 days."
+  - "A Muay Thai education visa is an ED sponsored by a gym licensed as a private non-formal school, gives 90 days at a time, and tops out at one year per entry."
   - "Expect a 2,000 THB visa fee, 1,900 THB for each 90-day extension, re-entry permits if you travel, and school fees that one Chiang Mai listing puts at 33,900 to 83,700 THB for 6 to 12 months."
   - "Every extension needs your course outline, timetable and hours attended, so the ED rewards staying at one school and training on schedule."
   - "The DTV gives five years, 180 days per entry, no school attachment and remote work for a foreign employer, but since 31 August 2026 you file in your home country with a criminal record certificate."
-  - "Neither visa guarantees approval. A consistent, well-documented file matters more than which one you pick."
 cover: "../covers/ed-visa-vs-dtv-muay-thai.webp"
 ---
 
 Structure or flexibility. That's what the choice between the **Muay Thai education visa** and the DTV comes down to once you look past the paperwork. The education visa ties you to one licensed school with real attendance rules. The DTV doesn't tie you to a school, but it asks for a different kind of discipline in how you build your file. If you're deciding between the two to train Muay Thai in Thailand, here's how each one works in practice, what it costs, and who it suits.
 
-*Updated 16 October 2026: this guide now covers how the Muay Thai ED visa actually works (school licensing, 90-day extensions, fees, attendance), what changes in Chiang Mai, and the DTV rules in force since 31 August 2026.*
+*Updated 16 December 2026: we added a section on the Thailand student visa in general, checked the extension rules and fees on the Immigration Bureau's own pages, and corrected the fines for a late 90-day report.*
 
 I'm Meaw. I own and run Wildcat Muay Thai in Chiang Mai, and I write the soft power enrolment documents myself for trainees who apply for the DTV through us. Wildcat is not an ED school, so I don't sponsor education visas, but I've sat across the table from enough students choosing between the two to know where people usually get it wrong. This isn't a sales pitch for either visa, just the comparison I wish existed before I started fielding the same three questions every month.
 
+## Thailand student visa: who can get one and what it requires
+
+**The student visa for Thailand is the Non-Immigrant ED visa, also called the education visa. A school sponsors it, and it starts with a stay of up to 90 days that Thai Immigration can extend.** The "student visa" and the "education visa" are the same thing.
+
+The [Thai embassy in Warsaw](https://warsaw.thaiembassy.org/en/page/visa-information) (15 September 2026) lists schooling, vocational training, university degrees, internships, workshops, and short courses in Thai or English or **Muay Thai training**. The extension you get later depends on the type of school:
+
+| Where you study | Extension of stay in Thailand |
+|---|---|
+| University, public or formal private school | For the period the school certifies, up to 1 year at a time |
+| Non-formal private school (language, Muay Thai, cooking) | Up to 90 days at a time, 1 year in total |
+
+That split comes from the [Immigration Bureau's extension rules](https://bangkok.immigration.go.th/en/visa-extension/).
+
+### Education visa requirements
+
+Each embassy has its own list. The [Ministry of Foreign Affairs checklist used in Tokyo](https://image.mfa.go.th/mfa/0/RzaiZWKBzF/consular/Visa/6.Non-Immigrant_(ED)_Studying_Visas.pdf) (3 September 2025) asks people coming for a short course or Muay Thai training for:
+
+- a letter from an authority under the Ministry of Education, or from a relevant organisation such as the Sports Authority of Thailand;
+- an enrolment letter from the school, with a copy of the signer's ID;
+- bank statements for the last three months showing at least 30,000 THB.
+
+### Student visa cost and work rules
+
+Fees vary by post: **£60 in London** for [elementary and secondary pupils](https://london.thaiembassy.org/en/page/non-ed-visa-for-elementary-to-secondary-levels), 80 USD in Phnom Penh. You can't take a job with a Thai employer on it. For a Muay Thai course, the rest of this guide covers the details.
+
 ## What is the Muay Thai education visa?
 
-**The Muay Thai education visa is a Non-Immigrant ED visa sponsored by a Muay Thai gym that is licensed as a private school.** Under Thai law, a Muay Thai school sits in the same family as language, cooking and massage schools: a private non-formal school under the Private School Act B.E. 2550, overseen by the Office of the Private Education Commission (OPEC). The extension rules for these schools are set by Immigration Bureau Order No. 12/2568 of 23 January 2025, clause 2.9, [according to Thai Law Online's 2026 review of the order](https://www.thailawonline.com/student-visa-in-thailand/).
+**The Muay Thai education visa is a Non-Immigrant ED visa sponsored by a Muay Thai gym that is licensed as a private school.** Under Thai law, a Muay Thai school sits in the same family as language, cooking and massage schools: a private non-formal school under the Private School Act B.E. 2550, overseen by the Office of the Private Education Commission (OPEC). The [Immigration Bureau's rules](https://bangkok.immigration.go.th/en/visa-extension/) name art and sports schools among these non-formal schools. They come from Immigration Bureau Order No. 12/2568 of 23 January 2025, clause 2.9, [according to Thai Law Online's 2026 review of the order](https://www.thailawonline.com/student-visa-in-thailand/).
 
 That licence is the whole point. A gym that simply trains foreigners can't sponsor you, however good its coaching. Thai embassies ask for a letter from the school plus a certificate from the education authority, and the [Royal Thai Embassy in Phnom Penh](https://phnompenh.thaiembassy.org/en/publicservice/non-immigrant-ed-visa) names the Office of the Private Education Commission as one of those authorities for private schools. If a gym offers you an "ED visa" and cannot show you its private school licence, walk away.
 
@@ -34,11 +59,11 @@ The visa itself is short on paper. The embassy issues it with 3 months of validi
 
 ## How long can you stay on a Muay Thai ED visa?
 
-**Up to one year per entry, in blocks of 90 days.** Each extension runs for up to 90 days, for the period your school certifies, and officers may grant less. The one-year ceiling counts from your date of entry, or from the date an in-country change of visa type was approved, [per Thai Law Online](https://www.thailawonline.com/student-visa-in-thailand/).
+**Up to one year per entry, in blocks of 90 days.** Each extension runs for up to 90 days. The one-year ceiling counts from your date of entry, or from the date an in-country change of visa type was approved, [per the Immigration Bureau](https://bangkok.immigration.go.th/en/visa-extension/).
 
 In practice that means four 90-day blocks: the first one on the visa, then three extensions at your local immigration office. Each renewal depends on the school confirming you're still enrolled and attending. Staying longer than that year means starting again with a fresh application, not adding a fifth extension.
 
-Leaving Thailand mid-block needs planning too. Without a re-entry permit, your permission to stay ends the moment you leave. A single re-entry permit costs 1,000 THB and a multiple one 3,800 THB, and you must also file a free 90-day address report while you're in the country.
+Leaving Thailand mid-block needs planning too. Without a re-entry permit, your permission to stay ends the moment you leave. A single re-entry permit costs 1,000 THB and a multiple one 3,800 THB ([official fees](https://bangkok.immigration.go.th/en/fee_en/)), and you must also file a free 90-day address report while you're in the country.
 
 ## How do you get a Muay Thai ED visa, step by step?
 
@@ -52,7 +77,7 @@ Since 15 September 2026, most Western passports get 30 days on arrival instead o
 
 ## What does a Muay Thai education visa cost?
 
-Government fees are the small part. [Thai Law Online lists](https://www.thailawonline.com/student-visa-in-thailand/) a 2,000 THB visa or conversion fee, 1,900 THB per extension, 1,000 or 3,800 THB for re-entry permits, and up to 5,000 THB in fines for a late 90-day report. Embassies abroad charge their own equivalent: the Phnom Penh post lists 80 USD for a single-entry ED.
+Government fees are the small part. The [Immigration Bureau lists](https://bangkok.immigration.go.th/en/fee_en/) 2,000 THB for a single-entry non-immigrant visa, 1,900 THB per extension, and 1,000 or 3,800 THB for re-entry permits. A late 90-day report costs 2,000 THB, and [at least 4,000 THB if you are arrested first](https://bangkok.immigration.go.th/en/90days-report/). Embassies abroad charge their own equivalent: the Phnom Penh post lists 80 USD for a single-entry ED.
 
 The school is the big part. CMLocals publishes one Chiang Mai Muay Thai ED programme at **33,900 to 83,700 THB** for 6 to 12 months, depending on the number of classes, with enrolment, immigration processing and extension fees included. For non-formal schools in general, Thai Law Online estimates 45,000 to 60,000 THB a year including government fees. Prices vary a lot between schools, so ask each one exactly what its package includes.
 
@@ -60,7 +85,7 @@ For comparison, the DTV costs a 10,000 THB visa fee, plus the training itself. A
 
 ## Attendance: what immigration actually checks
 
-The education visa is a study visa, and immigration treats it that way. For non-formal schools, every extension application must include the course outline, the timetable and the hours you have attended so far, per clause 2.9 of the 2025 order as summarised by [Thai Law Online](https://www.thailawonline.com/student-visa-in-thailand/). The same review notes that the widely repeated "80% attendance" rule does not appear in any official instrument it read. Any threshold comes from the school's own rules, which is exactly why a school with weak records is a risk for you.
+The education visa is a study visa, and immigration treats it that way. For non-formal schools, the [official document list](https://bangkok.immigration.go.th/en/visa-extension/) includes the curriculum, the timetable and a class attendance report, along with the school's licence and its letter. A [law firm's review of the order](https://www.thailawonline.com/student-visa-in-thailand/) notes that the widely repeated "80% attendance" rule does not appear in any official instrument it read. Any threshold comes from the school's own rules, which is exactly why a school with weak records is a risk for you.
 
 CMLocals adds a practical warning from Chiang Mai: gaps of more than 30 days are a problem, and travel is generally discouraged because immigration expects continuous attendance. If your plan includes a month in Bali halfway through, the ED is a poor fit.
 
@@ -93,9 +118,9 @@ The DTV asks for more upfront, though. You need around 500,000 THB in your own a
 | Stay | 90 days at a time, one year max per entry | 5-year visa, 180 days per entry |
 | Extensions | Every 90 days, 1,900 THB each | Once per entry, 180 days, 1,900 THB |
 | Visa fee | 2,000 THB (or embassy equivalent) | 10,000 THB |
-| Funds | Varies by embassy and school | Around 500,000 THB |
+| Funds | Set by each embassy (30,000 THB on the Tokyo checklist) | 500,000 THB |
 | Where to apply | Abroad, in-country conversion only in some cases | Outside Thailand, in your country of nationality or residence |
-| Attendance checks | At every extension | No attendance reporting |
+| Attendance checks | At every extension | No attendance reporting, but proof of activity if you extend in Thailand |
 | Re-entry permit | Needed to leave and come back | Not needed |
 | Remote work | No | Yes, for a foreign employer |
 | Switching gyms | New school means new paperwork | Free to move |
@@ -137,6 +162,10 @@ If you're not sure yet how long you want to train at all, [our Thailand visa gui
 
 ## FAQ on the Muay Thai education visa and the DTV
 
+### Is the Thailand student visa the same as the education visa?
+
+Yes. Both names refer to the Non-Immigrant ED visa. "ED Plus" is a separate version for bachelor's degrees and above: holders don't need a re-entry permit and can stay one more year after graduating, [per the Thai embassy in Phnom Penh](https://phnompenh.thaiembassy.org/en/publicservice/non-immigrant-ed-visa).
+
 ### What's the real difference between the ED visa and the DTV?
 
 It comes down to **structure versus flexibility**. The ED ties you to one licensed school with attendance checks and 90-day renewals, for up to a year per entry. The DTV gives you a 5-year, multi-entry visa with no school attachment, room to train wherever you want, and the option to keep working remotely for a foreign employer.
@@ -159,7 +188,7 @@ No. The ED exists for study only and does not authorize work. The DTV allows rem
 
 ### Do you need the same proof of funds for the education visa as for the DTV?
 
-No. The DTV sets a clear benchmark of around 500,000 THB. ED requirements vary by embassy and school. For the DTV figure and what counts, [check your DTV eligibility](/dtv-visa/eligibility).
+No. The DTV asks for 500,000 THB. ED requirements vary by embassy: the Tokyo checklist asks for 30,000 THB over three months, and London asks for £700 from school pupils. For the DTV figure and what counts, [check your DTV eligibility](/dtv-visa/eligibility).
 
 ---
 
@@ -175,7 +204,11 @@ If Muay Thai is the reason you're weighing either route, we've sat with enough t
 
 ## Sources and References
 
-- Muay Thai gyms as private non-formal schools (Private School Act B.E. 2550, OPEC), Immigration Bureau Order No. 12/2568 of 23 January 2025 clause 2.9, 90-day extensions with a one-year cap per entry, extension documents (course outline, timetable, hours attended), fees (2,000 THB visa or conversion, 1,900 THB extension, 1,000 or 3,800 THB re-entry permit), 90-day report and late fine, 15-day minimum for in-country conversion, annual cost estimate, and the absence of an official 80% attendance rule: [Thai Law Online, student visa in Thailand](https://www.thailawonline.com/student-visa-in-thailand/), last updated 29 September 2026, consulted 2026-10-16. A law firm's guide, not an official source.
+- Extension rules for formal and non-formal schools, documents and one-year ceiling: [Immigration Division 1, Bangkok](https://bangkok.immigration.go.th/en/visa-extension/), undated. Fees: [official fee list](https://bangkok.immigration.go.th/en/fee_en/), undated. Late 90-day report: [90-day report page](https://bangkok.immigration.go.th/en/90days-report/), undated. All consulted 2026-12-16.
+- Who the ED visa covers and the 90-day stay: [Royal Thai Embassy, Warsaw](https://warsaw.thaiembassy.org/en/page/visa-information), updated 15 September 2026, consulted 2026-12-16.
+- Documents and 30,000 THB for short courses and Muay Thai training: [Ministry of Foreign Affairs, checklist used in Tokyo](https://image.mfa.go.th/mfa/0/RzaiZWKBzF/consular/Visa/6.Non-Immigrant_(ED)_Studying_Visas.pdf), 3 September 2025, consulted 2026-12-16.
+- £60 fee, £700 balance and work restriction for school pupils: [Royal Thai Embassy, London](https://london.thaiembassy.org/en/page/non-ed-visa-for-elementary-to-secondary-levels), updated 24 November 2026, consulted 2026-12-16.
+- Muay Thai gyms as private non-formal schools (Private School Act B.E. 2550, OPEC), Immigration Bureau Order No. 12/2568 of 23 January 2025 clause 2.9, 15-day minimum for in-country conversion, annual cost estimate, and the absence of an official 80% attendance rule: [Thai Law Online, student visa in Thailand](https://www.thailawonline.com/student-visa-in-thailand/), last updated 29 September 2026, consulted 2026-10-16. A law firm's guide, not an official source.
 - ED visa validity (3 months), 90-day stay, extension up to one year from first entry, 80 USD single-entry fee, and the education authority certificate (including the Office of the Private Education Commission) for private schools: [Royal Thai Embassy, Phnom Penh, Non-Immigrant ED visa](https://phnompenh.thaiembassy.org/en/publicservice/non-immigrant-ed-visa), last updated 15 July 2024, consulted 2026-10-16. Requirements differ by embassy.
 - Chiang Mai Muay Thai ED programme prices (33,900 to 83,700 THB for 6 to 12 months), 8 to 12 week timeline, rare in-country changeover in Chiang Mai, and attendance gaps over 30 days: [CMLocals, Muay Thai ED visa in Chiang Mai](https://cmlocals.com/ed-visa/muay-thai/), last verified March 2026, consulted 2026-10-16. An independent guide, not official advice.
 - DTV structure (5-year multiple entry, 180 days per entry, extendable once for 180 more) and the 2025 removal of language schools from the soft power list: [The Thaiger, DTV guide](https://thethaiger.com/guides/visa-information/thailand-digital-nomad-visa), consulted 2026-08-06.

@@ -1,0 +1,37 @@
+[
+  {
+    "date": "2026-12-16",
+    "trigger": "manual",
+    "page_type": "article",
+    "gsc_snapshot": {
+      "period": "2026-11-16..2026-12-13",
+      "clicks": null,
+      "impressions": null,
+      "ctr": null,
+      "avg_position": null,
+      "top_queries": [],
+      "note": "page absente de top_pages dans l'export GSC"
+    },
+    "changes": [
+      {
+        "type": "title",
+        "detail": "title, H1, description, intro vers 'how long can you stay in thailand without a visa'",
+        "reason": "480/mois plus variantes"
+      },
+      {
+        "type": "add_h2",
+        "detail": "+H2 duree sans visa par nationalite (tableau), +2 FAQ",
+        "reason": "reponse directe a la requete"
+      },
+      {
+        "type": "data",
+        "detail": "preuve de fonds sous exemption: 20 000/40 000 THB et non 10 000/20 000; amendes et interdictions d'overstay; visa touristique 40 USD",
+        "reason": "corrections sur pages d'ambassades"
+      }
+    ],
+    "reason": "Reponse directe a la duree sans visa et correction des fonds exiges.",
+    "word_count_before": 3175,
+    "word_count_after": 3567,
+    "archive": "content/_history/en/thailand-visa-guide-by-training-length/2026-12-16-before.md"
+  }
+]

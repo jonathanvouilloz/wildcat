@@ -8,6 +8,7 @@ tldr:
   - "La plupart des candidats se passent d'agent : un dossier complet et cohérent suffit le plus souvent."
   - "Ce total couvre le visa seul, pas ton coût de la vie mensuel une fois sur place."
 publishDate: 2026-10-22
+updatedDate: 2026-12-16
 author: "Meaw Boonpradub"
 category: visa
 cover: ../covers/dtv-visa-cost-breakdown.webp
@@ -30,7 +31,7 @@ Une ligne s'est ajoutée depuis la première version de ce guide : depuis le 31 
 
 Les frais de demande du DTV sont fixés à **10 000 THB et ne sont pas remboursables** en cas de refus, selon [le guide DTV de The Thaiger](https://thethaiger.com/guides/visa-information/thailand-digital-nomad-visa). C'est le seul chiffre que tous les guides donnent juste, et celui que la plupart des gens prennent pour le coût total.
 
-Tu les règles au moment de déposer ta demande sur le [portail e-Visa officiel](https://thaievisa.go.th), le seul système géré par le gouvernement pour ce visa. Chaque ambassade convertit ces 10 000 THB dans sa monnaie locale, d'où des montants différents selon le pays. D'une ambassade à l'autre, les candidats ont rapporté un équivalent **allant d'environ 275 à 1 150 USD**, selon le taux de change et la grille appliquée. Ça fait un sacré écart pour des frais censés être fixes.
+Tu les règles au moment de déposer ta demande sur le [portail e-Visa officiel](https://thaievisa.go.th), le seul système géré par le gouvernement pour ce visa. Chaque ambassade convertit ces 10 000 THB dans sa monnaie locale, d'où des montants différents selon le pays. En décembre 2026, les pages officielles affichent [350 € à Paris](https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/), [300 £ à Londres](https://london.thaiembassy.org/en/page/dtv-for-workcation) et [400 USD à Washington](https://washingtondc.thaiembassy.org/en/page/dtv-visa).
 
 Certains candidats passés par une ambassade européenne parlent de quelques centaines d'euros, ce qui reste dans cette fourchette. Quelle que soit la conversion, les frais ne changent ni avec ta nationalité, ni avec ton activité soft power, ni avec la durée de ton programme d'entraînement.
 
@@ -102,7 +103,7 @@ Si tu veux une réponse claire sur ce que ton propre dossier coûterait, du déb
 - Frais de demande DTV (10 000 THB, non remboursables) et obligation de déposer depuis l'extérieur de la Thaïlande : [The Thaiger, guide DTV](https://thethaiger.com/guides/visa-information/thailand-digital-nomad-visa) (consulté le 2026-07-03)
 - Le Muay Thai comme activité soft power reconnue pour le DTV : [Muay Thai Visa Thailand, Soft Power and the DTV](https://www.muaythaivisathailand.com/soft-power-and-the-destination-thailand-visa-for-muay-thai-students/) (consulté le 2026-07-03)
 - Seul système officiel de demande du DTV : [portail e-Visa officiel de la Thaïlande (thaievisa.go.th)](https://thaievisa.go.th) (consulté le 2026-07-03)
-- Équivalent des frais d'ambassade entre 275 et 1 150 USD selon les ambassades : vérification interne des faits visa, recoupée avec des grilles tarifaires publiées, datée du 2026-06-05 (pas de source publique unique qui donne toute la fourchette)
+- Frais par ambassade (Paris 350 €, Londres 300 £, Washington 400 USD) : pages officielles liées dans l'article, consultées le 2026-12-16
 - Fourchette du cours soft power, 7 500 à 25 000 THB : déjà sourcée et publiée dans [notre article sur les camps de Muay Thai et les papiers DTV](/en/blog/muay-thai-gym-dtv-overcharging) (en anglais)
 - Fourchette des agents DTV, 30 000 à 80 000 THB : rapportée dans des communautés de candidats en ligne en 2026, reformulée ici sans attribution individuelle ; non vérifiable auprès d'une source unique faisant autorité
 - Tarifs publics de Wildcat Muay Thai : [forfaits et tarifs](/classes#pricing)

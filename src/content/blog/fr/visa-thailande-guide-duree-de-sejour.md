@@ -3,7 +3,7 @@ title: "Visa Thaïlande 2026 : lequel choisir selon ton séjour"
 h1: "Quel visa pour la Thaïlande selon la durée de ton séjour d'entraînement ?"
 description: "Depuis le 15 septembre 2026, l'exemption de visa en Thaïlande passe à 30 jours. Le bon visa dépend de la durée de ton séjour d'entraînement."
 publishDate: 2026-09-24
-updatedDate: 2026-09-29
+updatedDate: 2026-12-16
 author: "Meaw Boonpradub"
 category: "visa"
 draft: false
@@ -34,7 +34,7 @@ Un autre détail change pour tout le monde, exemption comprise : le nombre d'ent
 
 ### Preuve de fonds, TDAC et future taxe d'entrée
 
-Deux formalités indépendantes de la réforme du 15 septembre, mais bonnes à connaître au même moment. Un troisième point n'est encore qu'un projet. La première, c'est la **preuve de fonds** à l'arrivée : 10 000 THB par personne (20 000 THB pour une famille) sous exemption, visa à l'arrivée ou transit, et 20 000 THB par personne (40 000 THB pour une famille) sous visa touristique ou non-immigrant, les moins de 12 ans étant exemptés. Ce n'est pas une nouvelle règle : c'est une exigence du ministère de l'Intérieur thaïlandais datant de 1980, avec des montants mis à jour en 2000, que la Tourism Authority of Thailand a simplement rappelée début juillet 2026. En théorie, une entrée peut être refusée au titre de la section 12(2) de l'Immigration Act pour absence de moyens de subsistance suffisants, même si ce contrôle reste rarement systématique en pratique.
+Deux formalités indépendantes de la réforme du 15 septembre, mais bonnes à connaître au même moment. Un troisième point n'est encore qu'un projet. La première, c'est la **preuve de fonds** à l'arrivée : 20 000 THB par personne (40 000 THB pour une famille) en entrée sans visa, selon les ambassades de [Washington](https://washingtondc.thaiembassy.org/en/page/visaexempt-voajul2024) et de [Doha](https://doha.thaiembassy.org/en/publicservice/tourist-visa-exemption-visa-on-arrival), comme sous visa touristique ou non-immigrant, et 10 000 THB par personne (20 000 THB pour une famille) pour un visa à l’arrivée ou un transit, les moins de 12 ans étant exemptés. Ce n'est pas une nouvelle règle : c'est une exigence du ministère de l'Intérieur thaïlandais datant de 1980, avec des montants mis à jour en 2000, que la Tourism Authority of Thailand a simplement rappelée début juillet 2026. En théorie, une entrée peut être refusée au titre de la section 12(2) de l'Immigration Act pour absence de moyens de subsistance suffisants, même si ce contrôle reste rarement systématique en pratique.
 
 La deuxième formalité, c'est la **TDAC**, la Thailand Digital Arrival Card. Elle est obligatoire depuis le 1er mai 2025 pour tout étranger entrant en Thaïlande par avion, par voie terrestre ou par bateau, et se soumet en ligne jusqu'à 72 heures avant l'arrivée, sur tdac.immigration.go.th. Elle n'a rien à voir avec le type de visa choisi : que tu arrives sous exemption, avec un visa touristique ou avec un DTV, elle reste obligatoire dans tous les cas. Elle est gratuite et se remplit à nouveau à chaque entrée : si un site te demande de payer, ce n'est pas le bon.
 
@@ -115,7 +115,7 @@ Pas encore. Une taxe de 450 THB a été approuvée sur le principe le 14 août 2
 
 ### Faut-il montrer une preuve de fonds même pour un court séjour ?
 
-Oui. Cette exigence s'applique quel que soit le type d'entrée, exemption comprise : 10 000 THB par personne sous exemption ou visa à l'arrivée, 20 000 THB sous visa touristique ou non-immigrant, avec des montants doublés pour une famille et une exemption pour les moins de 12 ans.
+Oui. Cette exigence s'applique quel que soit le type d'entrée, exemption comprise : 20 000 THB par personne sans visa, sous visa touristique ou non-immigrant, 10 000 THB pour un visa à l’arrivée, avec des montants doublés pour une famille et une exemption pour les moins de 12 ans.
 
 ## Conclusion
 

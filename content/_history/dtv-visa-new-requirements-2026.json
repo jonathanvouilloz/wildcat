@@ -102,5 +102,40 @@
     "word_count_before": 4008,
     "word_count_after": 4570,
     "archive": "content/_history/en/dtv-visa-new-requirements-2026/2026-10-16-before.md"
+  },
+  {
+    "date": "2026-12-16",
+    "trigger": "manual",
+    "page_type": "article",
+    "gsc_snapshot": {
+      "period": "2026-11-16..2026-12-13",
+      "clicks": null,
+      "impressions": null,
+      "ctr": null,
+      "avg_position": null,
+      "top_queries": [],
+      "note": "page absente de top_pages dans l'export GSC"
+    },
+    "changes": [
+      {
+        "type": "title",
+        "detail": "octobre -> decembre 2026",
+        "reason": "fraicheur"
+      },
+      {
+        "type": "add_h2",
+        "detail": "+H2 delais de traitement par ambassade, +H3 enfants et jeunes, +1 FAQ",
+        "reason": "demande: delais par ambassade"
+      },
+      {
+        "type": "data",
+        "detail": "certificat par pays (delais et prix des emetteurs) et regles par ambassade sur pages officielles",
+        "reason": "remplace la revue d'un service de visas"
+      }
+    ],
+    "reason": "Mise a jour decembre: delais et certificats sur sources officielles.",
+    "word_count_before": 4570,
+    "word_count_after": 5238,
+    "archive": "content/_history/en/dtv-visa-new-requirements-2026/2026-12-16-before.md"
   }
 ]

@@ -38,7 +38,7 @@ The UK government's [Thailand travel advice](https://www.gov.uk/foreign-travel-a
 
 The same page lists what you may be asked for:
 
-- **Funds:** at least 10,000 THB per person or 20,000 THB per family, with evidence of onward or return travel.
+- **Funds:** at least 10,000 THB per person or 20,000 THB per family, with evidence of onward or return travel. London's [visa exemption page](https://london.thaiembassy.org/en/page/exemp-visa) says officers may ask for 20,000 THB per person, so carry the higher figure.
 - **Passport:** an expiry date at least 6 months after arrival and at least 1 blank page.
 - **Land borders:** normally 2 visa-exempt entries per calendar year.
 - **Arrival card:** the Thailand Digital Arrival Card, completed within 3 days before you arrive.

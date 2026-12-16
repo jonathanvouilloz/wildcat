@@ -22,7 +22,7 @@ I'm Meaw. I run Wildcat Muay Thai in Chiang Mai, and I prepare the Muay Thai enr
 
 ## The three Thailand DTV visa categories side by side
 
-Every DTV applicant, regardless of category, has to clear the same baseline rules: you must be at least 20 years old (for the main applicant), show at least 500,000 THB in liquid personal funds (most embassies now expect 3 months of bank statements showing the balance consistently held), and apply from outside Thailand through the [official Thailand e-Visa portal](https://www.thaievisa.go.th). Since 31 August 2026, you must also submit through the Royal Thai Embassy covering your country of nationality or legal residence and include a criminal record certificate.
+Every DTV applicant, regardless of category, has to clear the same baseline rules: you must show at least 500,000 THB in liquid personal funds (most embassies now expect 3 months of bank statements showing the balance consistently held), and apply from outside Thailand through the [official Thailand e-Visa portal](https://www.thaievisa.go.th). Since 31 August 2026, you must also submit through the Royal Thai Embassy covering your country of nationality or legal residence and include a criminal record certificate. Under-20s normally apply as dependents; confirm with your embassy.
 
 Where the three Thailand DTV visa categories diverge is the qualifying proof you attach on top of that baseline.
 

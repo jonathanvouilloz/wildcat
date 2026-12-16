@@ -1,13 +1,15 @@
 ---
-title: "The Real Cost of the DTV Visa: Full Breakdown"
-h1: "How much does the DTV visa actually cost, once you add it all up?"
-description: "See every layer of the DTV visa cost: embassy fee, soft power course, and optional agent, broken down by real scenario."
+title: "DTV Visa Thailand Cost 2026: Embassy Fees and Real Total"
+h1: "How much does the DTV visa for Thailand cost, once you add it all up?"
+description: "The DTV visa costs 10,000 THB on paper: £300 in London, $400 in Washington, €350 in Paris. See the embassy fees, training, certificate and real total."
 tldr:
-  - "The DTV visa cost has three layers: the embassy fee (10,000 THB), the soft power course (7,500-25,000 THB), and an optional agent (30,000-80,000 THB) that most applicants don't need."
-  - "A realistic total for most Muay Thai candidates without an agent is 17,500 to 35,000 THB, not the flat 10,000 THB figure most guides quote."
-  - "Most applicants do not need a visa agent; a complete, coherent file is usually enough on its own."
-  - "This total covers the visa itself only, not your monthly cost of living once you're in Thailand."
+  - "The DTV visa for Thailand has a 10,000 THB base fee. Embassies charge it in local currency: £300 in London, US$400 in Washington, €350 in Paris."
+  - "Add the soft power course (7,500 to 25,000 THB is the range we have seen for the basic package) and a realistic total without an agent starts around 17,500 to 35,000 THB. Six months of unlimited training at Wildcat brings it to 40,000 THB."
+  - "Since 31 August 2026 you also need a criminal record certificate: free in France, £70 in the UK, AUD 57 in Australia."
+  - "Most applicants do not need a visa agent, which can add 30,000 to 80,000 THB."
+  - "These totals cover the visa and the training, not your monthly cost of living in Thailand."
 publishDate: 2026-07-06
+updatedDate: 2026-12-16
 author: "Meaw Boonpradub"
 category: visa
 cover: ../covers/dtv-visa-cost-breakdown.webp
@@ -16,31 +18,65 @@ draft: false
 translationKey: dtv-visa-cost-breakdown
 ---
 
-The real **DTV visa cost** is not 10,000 THB. That number is real, but it is only one of three layers, and most people only find out about the other two after they have already started the process.
+The **DTV visa for Thailand costs 10,000 THB** in embassy fees, charged as £300 in London, US$400 in Washington or €350 in Paris. That number is real, but it is only one of three layers, and most people only find out about the other two after they have already started the process.
 
-Here's the honest total: a typical Muay Thai candidate pays somewhere between **17,500 and 35,000 THB** once you add the embassy fee and a soft power training course together. A smaller group spends far more on top of that, usually on an agent they didn't need. No single "10,000 THB" number tells you that.
+Here's the honest total: the embassy fee plus a soft power course usually starts somewhere between **17,500 and 35,000 THB**, and reaches **40,000 THB** with six months of unlimited training at our camp. A smaller group spends far more on top of that, usually on an agent they didn't need.
 
-I'm Meaw. I own and run Wildcat Muay Thai in Chiang Mai, and I write the soft power enrolment documents myself for every trainee who needs one for their DTV visa cost planning. I see candidates every month who thought they were done paying after the embassy fee, and then got surprised by the course price, or paid an agent they didn't actually need. This article breaks down all three layers with real numbers, so you can budget for the whole thing before you start. One line arrived after this guide was written: since 31 August 2026 you also have to produce a criminal record certificate, which costs money and takes weeks in most countries. [The new DTV rules from 31 August 2026](/blog/dtv-visa-new-requirements-2026) cover that one. If you haven't already, it's worth reading [the full DTV visa guide](/dtv-visa) for eligibility and process first, or comparing [Workcation vs Soft Power vs Dependent DTV categories](/blog/dtv-visa-types-workcation-vs-soft-power) if you are still choosing your route. This article stays focused on cost.
+*Updated 16 December 2026: embassy fees by country, the cost of the criminal record certificate, and the six-month programme that some embassies now ask for.*
+
+I'm Meaw. I own and run Wildcat Muay Thai in Chiang Mai, and I write the soft power enrolment documents myself for every trainee who needs one for their DTV visa cost planning. I see candidates every month who thought they were done paying after the embassy fee, and then got surprised by the course price, or paid an agent they didn't actually need. This article breaks down all three layers, plus the criminal record certificate required since 31 August 2026, so you can budget for the whole thing before you start. [The new DTV rules](/blog/dtv-visa-new-requirements-2026) explain that last requirement. If you haven't already, it's worth reading [the full DTV visa guide](/dtv-visa) for eligibility and process first, or comparing [Workcation vs Soft Power vs Dependent DTV categories](/blog/dtv-visa-types-workcation-vs-soft-power) if you are still choosing your route. This article stays focused on cost.
 
 ## Layer 1: the embassy visa fee
 
-The DTV embassy application fee is a flat **10,000 THB, and it is not refundable** if your application is rejected, according to [The Thaiger's DTV guide](https://thethaiger.com/guides/visa-information/thailand-digital-nomad-visa). It's the one number every guide gets right, and the one most people mistake for the full cost.
+The DTV base fee is **10,000 THB per person**, according to the [Ministry of Foreign Affairs](https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/DTV_Infographic.pdf). It's the number most guides quote, and the one most people mistake for the full cost. You pay it when you submit your application on the [official Thailand e-Visa portal](https://thaievisa.go.th), and you do not get it back if you are refused.
 
-You pay this fee when you submit your application through the [official Thailand e-Visa portal](https://thaievisa.go.th), the only system the government runs for this visa. Each embassy converts that 10,000 THB into its own local currency, which is why the real-world cost varies by country. Across different embassies, applicants have reported an equivalent **ranging from about 275 to 1,150 USD**, depending on the exchange rate and fee structure the embassy applies. Quite a spread for what is, on paper, a single fixed fee.
+### DTV visa fee by embassy
 
-Some applicants have mentioned the fee translating into a few hundred euros when filing through a European embassy, which sits comfortably inside that wider confirmed range rather than as an outlier. Whatever the local currency comes out to, the fee itself does not change with your nationality, your soft power activity, or the length of your training program.
+Each embassy sets its own amount in local currency. These are the fees shown on the official pages we opened on 16 December 2026:
 
-One detail worth knowing: you can only apply for the DTV from **outside Thailand**, at an embassy or consulate in your home country or country of residence. There is no way to convert a tourist visa into a DTV from inside the country, so this fee has to be paid before you travel, not after.
+| Embassy or consulate | DTV fee | Page date |
+|---|---|---|
+| [London](https://london.thaiembassy.org/en/page/dtv-for-workcation) | £300 | 3 December 2026 |
+| [Washington DC](https://washingtondc.thaiembassy.org/en/page/dtv-visa) | US$400 | 10 September 2026 |
+| [Paris](https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/) | €350 | No date shown |
+| [Helsinki](https://helsinki.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv) | €350 | 3 September 2026 |
+| [Budapest](https://budapest.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv) | €350 | 18 August 2026 |
+| [Bucharest](https://bucharest.thaiembassy.org/en/page/destination-thailand-visa-dtv) | €350 | 15 November 2026 |
+| [Warsaw](https://warsaw.thaiembassy.org/en/page/visa-information) | PLN 1,575 | 15 September 2026 |
+| [Moscow](https://moscow.thaiembassy.org/en/publicservice/dtv) | US$350 | 12 September 2026 |
+
+If your embassy is not listed, check its visa page or the amount shown on the e-Visa portal before you pay. A spouse or child who comes as your dependent files a separate application and pays the fee too.
+
+One detail worth knowing: you can only apply for the DTV from **outside Thailand**, at the embassy or consulate covering your country of nationality or legal residence. There is no way to convert a tourist visa into a DTV from inside the country, so this fee has to be paid before you travel, not after.
 
 ![Passport and DTV visa application documents laid out for the Thailand embassy fee](/images/blog/dtv-visa-cost-breakdown-2.webp)
 
 ## Layer 2: the soft power course, Muay Thai in this case
 
-Muay Thai is [one of the officially recognised soft power activities](https://www.muaythaivisathailand.com/soft-power-and-the-destination-thailand-visa-for-muay-thai-students/) that qualify you for the DTV, and the course built around it typically costs **between 7,500 and 25,000 THB** for the same basic paperwork: an enrolment letter, and sometimes an attendance record. That is more than triple the price at the top end, for documents that are essentially the same one or two pages.
+Muay Thai is [one of the soft power activities named by the Ministry of Foreign Affairs](https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/DTV_Infographic.pdf) for the DTV, and the course built around it typically costs **between 7,500 and 25,000 THB** for the same basic paperwork: an enrolment letter, and sometimes an attendance record. That is more than triple the price at the top end, for documents that are essentially the same one or two pages.
 
-The gap exists mostly because of how gyms bundle the price, not because the paperwork itself is more complex somewhere. Some camps only issue DTV documents alongside a mandatory long training package, often six months paid upfront, which pushes the number up even if you only plan to train a month before you leave to apply. Others simply charge a separate "DTV processing fee" on top of their normal training rate for the same one-page letter. We covered this in detail in [our breakdown of gyms overcharging for DTV papers](/blog/muay-thai-gym-dtv-overcharging), including the exact signals that tell a fair price from an inflated one. Muay Thai isn't your only soft power option either, if you're weighing the cost against alternatives, see [our comparison of the cheapest DTV soft power activities](/blog/cheapest-dtv-soft-power-activity).
+The gap exists mostly because of how gyms bundle the price, not because the paperwork itself is more complex somewhere. Some camps only issue DTV documents alongside a mandatory long training package, often six months paid upfront, which pushes the number up. Others simply charge a separate "DTV processing fee" on top of their normal training rate for the same one-page letter. We covered this in detail in [our breakdown of gyms overcharging for DTV papers](/blog/muay-thai-gym-dtv-overcharging), including the exact signals that tell a fair price from an inflated one. Muay Thai isn't your only soft power option either, if you're weighing the cost against alternatives, see [our comparison of the cheapest DTV soft power activities](/blog/cheapest-dtv-soft-power-activity).
 
-At Wildcat, the enrolment letter is included in the normal training price, with no separate DTV line item: **5,000 THB a month** for unlimited group training, or **7,000 THB a month** for the Fighter program. If you want the fuller picture of what training here for your DTV actually looks like, see [the DTV visa for Muay Thai training](/dtv-visa).
+At Wildcat, the enrolment letter is included in the normal training price, with no separate DTV line item: **5,000 THB a month** for unlimited group training, or **7,000 THB a month** for the Fighter program. Six months of unlimited group classes at that rate is **30,000 THB**, and it is training you actually use.
+
+**Plan on six months, not one.** The embassy in [Budapest](https://budapest.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv) says cultural activities should last at least six months, and the consulate in [Hong Kong](https://hongkong.thaiembassy.org/en/page/visa-info) asks for activities covering no less than six months. A cheap one-month course can cost you the whole visa fee if the file is refused.
+
+If you want the fuller picture of what training here for your DTV actually looks like, see [the DTV visa for Muay Thai training](/dtv-visa).
+
+## The extra line since August: your criminal record certificate
+
+Every new DTV file needs a criminal record certificate. The price depends on who issues it. These are the issuers' own prices, checked on 16 December 2026:
+
+| Country | Certificate | Official price |
+|---|---|---|
+| France | [Bulletin n°3](https://www.service-public.fr/particuliers/vosdroits/F1420) | Free |
+| United Kingdom | [ACRO police certificate](https://www.acro.police.uk/s/acro-services/police-certificates) | £70 |
+| Germany | [Führungszeugnis](https://www.bundesjustizamt.de/EN/Topics/FederalCentralCriminalRegister/CertificateofConduct/FAQ/FAQ_node.html) | €13 |
+| Netherlands | [VOG](https://www.justis.nl/en/products/certificate-of-conduct) | €41.35 (direct application from abroad) |
+| Australia | [AFP National Police Check](https://www.afp.gov.au/our-services/national-police-checks) | AUD 57, or AUD 114 with fingerprints |
+| Canada | [RCMP record check](https://rcmp.ca/en/criminal-records/criminal-record-checks/processing-times-and-fees) | CAD 25, plus the local fingerprinting fee |
+
+Americans need an FBI certificate. We could not open the FBI's fee page, so check the current price on its site. Budget for a certified translation if your certificate is not in English.
 
 ## Layer 3: do you need an agent? Usually not
 
@@ -54,8 +90,15 @@ If you are unsure whether your situation actually needs one, [ask us anything, w
 
 Here is what the three layers add up to in practice, without an agent involved for most people:
 
-- **Minimal scenario** (no agent, one-month course): roughly **17,500 to 35,000 THB** total, combining the 10,000 THB embassy fee with a 7,500 to 25,000 THB soft power course.
-- **With an agent added**: add **30,000 to 80,000 THB** on top of the minimal scenario, pushing the total closer to **47,500 to 115,000 THB** for applicants who choose that route.
+| Scenario | What you pay | Total |
+|---|---|---|
+| Basic course package, no agent | 10,000 THB fee + 7,500 to 25,000 THB course | **17,500 to 35,000 THB** |
+| Six months of unlimited classes at Wildcat, no agent | 10,000 THB fee + 6 x 5,000 THB | **40,000 THB** |
+| Basic course package with an agent | The first scenario + 30,000 to 80,000 THB | **47,500 to 115,000 THB** |
+
+Add the criminal record certificate, any translation, and the exchange rate your embassy uses. Check that a cheap package covers the programme length your embassy wants.
+
+**Later, in Thailand:** staying past 180 days without leaving costs **1,900 THB** for a 180-day extension at Immigration, per the [official fee list](https://bangkok.immigration.go.th/en/fee_en/). [Our guide to the DTV extension](/blog/dtv-visa-180-day-extension-tm30) lists the documents.
 
 One thing this total does not include: your **monthly cost of living** once you're actually in Thailand, rent, food, transport, and ongoing training fees. That is a separate budget entirely, and mixing the two numbers together is how people underestimate what a long stay really costs. For that full picture, see [the complete monthly budget for training and living long-term](/dtv-visa/long-stay-training).
 
@@ -71,13 +114,17 @@ As Meaw Boonpradub, who owns Wildcat and prepares these enrolment documents hers
 
 ## FAQ on the DTV visa cost
 
+### How much is the DTV visa for Thailand in pounds, dollars and euros?
+
+£300 at the embassy in London, US$400 in Washington, and €350 in Paris, Helsinki, Budapest and Bucharest, according to their official pages on 16 December 2026. The base fee is 10,000 THB, and each embassy converts it its own way.
+
 ### What's the minimum you can spend on a DTV visa?
 
-The minimum realistic total is around **17,500 THB**: the 10,000 THB embassy fee plus the lowest end of the soft power course range, roughly 7,500 THB, with no agent involved. That covers the visa application itself, not your living costs once you arrive.
+The minimum realistic total is around **17,500 THB**: the 10,000 THB embassy fee plus the lowest end of the soft power course range, roughly 7,500 THB, with no agent involved. Make sure a package at that price covers a long enough programme for your embassy. That covers the visa application itself, not your living costs once you arrive.
 
 ### Is the DTV visa fee refundable if I'm rejected?
 
-No. The 10,000 THB embassy application fee is non-refundable whether your DTV is approved or rejected. That is one reason a complete, well-documented file matters before you submit, not after.
+No. The embassies in London and Washington both state that the fee is non-refundable. That is one reason a complete, well-documented file matters before you submit, not after.
 
 ### Do I need a visa agent to apply for the DTV?
 
@@ -91,7 +138,7 @@ No. Everything in this breakdown is the one-time cost of the visa itself: the em
 
 ## Conclusion
 
-The real DTV visa cost is three layers, not one: the 10,000 THB embassy fee, a soft power course that ranges from 7,500 to 25,000 THB, and an agent most applicants never actually need. Add the first two together and you're looking at 17,500 to 35,000 THB for most Muay Thai candidates, before living costs even enter the picture. Honestly, that's the number I wish someone had shown me the first time a trainee asked.
+The real cost of a DTV visa for Thailand is three layers, not one: the 10,000 THB embassy fee, a soft power course, and an agent most applicants never actually need. Without an agent, count 17,500 to 35,000 THB with a basic package, or 40,000 THB with six months of unlimited training here, before living costs even enter the picture. Honestly, that's the number I wish someone had shown me the first time a trainee asked.
 
 If you want a straight answer on what your own file would actually cost, start to finish, we're happy to walk through it with you.
 
@@ -101,10 +148,12 @@ If you want a straight answer on what your own file would actually cost, start t
 
 ## Sources and References
 
-- DTV embassy application fee (10,000 THB, non-refundable) and the requirement to apply from outside Thailand: [The Thaiger, DTV guide](https://thethaiger.com/guides/visa-information/thailand-digital-nomad-visa), consulted 2026-07-03.
-- Muay Thai as an officially recognised soft power activity for the DTV: [Muay Thai Visa Thailand, Soft Power and the DTV](https://www.muaythaivisathailand.com/soft-power-and-the-destination-thailand-visa-for-muay-thai-students/), consulted 2026-07-03.
-- The only official DTV application system: [Thailand e-Visa official portal (thaievisa.go.th)](https://thaievisa.go.th), consulted 2026-07-03.
-- Embassy fee range of 275-1,150 USD equivalent across different embassies: internal visa fact-check, cross-referenced against published fee guides, dated 2026-06-05 (not independently re-fetched for this article; no single public source states the full range in one place).
+- DTV base fee (10,000 THB), 5-year validity and Muay Thai as a soft power activity: [Ministry of Foreign Affairs infographic](https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/DTV_Infographic.pdf), July 2024, consulted 2026-12-16.
+- Fees by embassy: official pages linked in the table above, consulted 2026-12-16. Non-refundable fee: [London](https://london.thaiembassy.org/en/page/dtv-for-workcation) (3 December 2026) and [Washington DC](https://washingtondc.thaiembassy.org/en/page/visa-information) (24 November 2026).
+- Six-month programme: [Budapest](https://budapest.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv) (18 August 2026) and [Hong Kong](https://hongkong.thaiembassy.org/en/page/visa-info) (undated), consulted 2026-12-16.
+- Certificate prices: issuers' own pages linked in the table above, consulted 2026-12-16.
+- Extension fee: [Immigration Division 1, Bangkok](https://bangkok.immigration.go.th/en/fee_en/), undated, consulted 2026-12-16.
+- Application system: [Thailand e-Visa official portal](https://thaievisa.go.th).
 - Soft power course price range of 7,500-25,000 THB: previously sourced and published in [our breakdown of Muay Thai gyms and DTV papers](/blog/muay-thai-gym-dtv-overcharging).
 - DTV agent fee range (30,000-80,000 THB): reported in widely-discussed online applicant communities in 2026, reformulated here without individual attribution; not independently verifiable against a single authoritative source.
 - Wildcat Muay Thai public training rates: [training packages and pricing](/classes#pricing).

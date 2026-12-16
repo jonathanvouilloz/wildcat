@@ -9,7 +9,7 @@ tldr:
   - "Funds transferred in right before you apply can raise questions, regardless of which asset type you're using."
   - "The 500,000 THB DTV requirement is separate from the cash check at the border, where immigration can ask any arriving foreigner for 10,000 to 20,000 THB per person."
 publishDate: 2026-07-09
-updatedDate: 2026-09-24
+updatedDate: 2026-12-16
 author: "Meaw Boonpradub"
 category: visa
 cover: ../covers/dtv-visa-proof-of-funds.webp
@@ -74,8 +74,8 @@ Under a Ministry of Interior rule dating back to 1980 (amounts last updated in 2
 
 | Type of entry | Per person | Per family |
 |---|---|---|
-| Visa on arrival, transit visa, certain exemptions | 10,000 THB | 20,000 THB |
-| Tourist visa, non-immigrant visa | 20,000 THB | 40,000 THB |
+| Visa on arrival, transit visa | 10,000 THB | 20,000 THB |
+| Tourist visa, non-immigrant visa, and visa-free entry (per the Thai embassies in [Washington](https://washingtondc.thaiembassy.org/en/page/visaexempt-voajul2024) and [Doha](https://doha.thaiembassy.org/en/publicservice/tourist-visa-exemption-visa-on-arrival)) | 20,000 THB | 40,000 THB |
 
 Children under 12 are exempt. Checks are random, but refusing entry to a traveller who can't show the funds is legal under Section 12(2) of the Immigration Act, for "having no appropriate means of living".
 

@@ -22,7 +22,7 @@ I'm Meaw, founder of Wildcat Muay Thai in Chiang Mai. Because Wildcat is a famil
 
 ## Married, unmarried, or with kids: who qualifies as a DTV dependent?
 
-Under Thailand's Destination Thailand Visa framework published via the [official Thailand e-Visa portal](https://www.thaievisa.go.th) and detailed by [Siam Legal](https://www.siam-legal.com/thailand-visa/dtv-visa-thailand.php), the primary applicant must be at least 20 years old. Once the primary applicant qualifies under Workcation or Thai Soft Power, dependent eligibility breaks down cleanly into three groups:
+Under Thailand's Destination Thailand Visa framework published via the [official Thailand e-Visa portal](https://www.thaievisa.go.th) and detailed by [Siam Legal](https://www.siam-legal.com/thailand-visa/dtv-visa-thailand.php), one person applies as the primary applicant. Official pages we checked give no minimum age for that person; under-20s normally apply as dependents, so confirm with your embassy. Once the primary applicant qualifies under Workcation or Thai Soft Power, dependent eligibility breaks down cleanly into three groups:
 
 | Family member | Eligible as DTV Dependent? | Separate 10,000 THB fee? | Relationship proof required | Financial proof reality |
 |---|---|---|---|---|
@@ -93,7 +93,7 @@ It depends entirely on the specific Royal Thai Embassy, and many missions refuse
 
 ### What happens if my child turns 20 while holding a DTV Dependent visa?
 
-The Dependent category covers unmarried children under 20 at the time of application. Once a child turns 20, they will no longer qualify for a new dependent visa and will need to transition to their own independent visa (such as their own primary DTV, since 20 is the minimum age for a main DTV applicant, or a Non-ED student visa) when their current visa or stay requires renewal.
+The Dependent category covers unmarried children under 20 at the time of application. Once a child turns 20, they will no longer qualify for a new dependent visa and will need to transition to their own independent visa (such as their own primary DTV or a Non-ED student visa) when their current visa or stay requires renewal.
 
 ### Does every family member have to pay the 10,000 THB embassy fee?
 

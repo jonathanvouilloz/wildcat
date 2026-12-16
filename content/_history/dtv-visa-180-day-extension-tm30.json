@@ -1,0 +1,37 @@
+[
+  {
+    "date": "2026-12-16",
+    "trigger": "manual",
+    "page_type": "article",
+    "gsc_snapshot": {
+      "period": "2026-11-16..2026-12-13",
+      "clicks": null,
+      "impressions": null,
+      "ctr": null,
+      "avg_position": null,
+      "top_queries": [],
+      "note": "page absente de top_pages dans l'export GSC"
+    },
+    "changes": [
+      {
+        "type": "add_h2",
+        "detail": "+3 H2: apres 5 ans, nouveau passeport, overstay; +1 FAQ",
+        "reason": "demandes non couvertes"
+      },
+      {
+        "type": "data",
+        "detail": "amende 90 jours en cas d'arrestation (4 000 THB min.), attestation d'une autorite publique pour l'extension soft power",
+        "reason": "liste officielle de l'Immigration"
+      },
+      {
+        "type": "geo",
+        "detail": "sources ExpatDen et Siam Legal remplacees par ministere, Immigration, ambassades",
+        "reason": "sources officielles"
+      }
+    ],
+    "reason": "Couvre la fin de vie du visa et corrige les pieces d'extension.",
+    "word_count_before": 2246,
+    "word_count_after": 3071,
+    "archive": "content/_history/en/dtv-visa-180-day-extension-tm30/2026-12-16-before.md"
+  }
+]

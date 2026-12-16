@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2026-12-16",
+    "trigger": "manual",
+    "page_type": "article",
+    "gsc_snapshot": {
+      "period": "2026-11-16..2026-12-13",
+      "clicks": null,
+      "impressions": null,
+      "ctr": null,
+      "avg_position": null,
+      "top_queries": [],
+      "note": "page absente de top_pages dans l'export GSC"
+    },
+    "changes": [
+      {
+        "type": "title",
+        "detail": "title, H1, description, TLDR vers 'thailand elite visa' et 'ltr visa thailand'",
+        "reason": "880 et 320 rech./mois US"
+      },
+      {
+        "type": "add_h2",
+        "detail": "sections Thailand Elite (cout, conditions, travail) et LTR (conditions par profil), +2 FAQ",
+        "reason": "requetes cibles sans reponse directe"
+      },
+      {
+        "type": "reinforce",
+        "detail": "retraite reduite a un paragraphe",
+        "reason": "article dedie publie le 2026-12-22"
+      },
+      {
+        "type": "data",
+        "detail": "LTR Work-from-Thailand: pas de permis de travail; age DTV neutre; cout DTV avec 6 mois = 40 000 THB",
+        "reason": "corrections sur sources officielles"
+      }
+    ],
+    "reason": "Reoriente vers Elite et LTR, sources officielles.",
+    "word_count_before": 2337,
+    "word_count_after": 2674,
+    "archive": "content/_history/en/dtv-vs-ltr-elite-retirement-visa/2026-12-16-before.md"
+  }
+]

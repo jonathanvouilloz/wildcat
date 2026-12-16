@@ -1,0 +1,43 @@
+[
+  {
+    "date": "2026-12-16",
+    "trigger": "manual",
+    "page_type": "article",
+    "gsc_snapshot": {
+      "period": "2026-11-16..2026-12-13",
+      "clicks": 11,
+      "impressions": 226,
+      "ctr": 0.0487,
+      "avg_position": 15.4,
+      "top_queries": [
+        {
+          "query": "dtv visa thailand cost",
+          "clicks": 16,
+          "impressions": 38,
+          "position": 19.9
+        }
+      ]
+    },
+    "changes": [
+      {
+        "type": "title",
+        "detail": "title, H1, description, ouverture sur 'dtv visa thailand cost'",
+        "reason": "page deja cliquee sur cette requete"
+      },
+      {
+        "type": "data",
+        "detail": "+tableau des frais par ambassade, +prix du certificat, +extension 1 900 THB; scenario 'one-month course' retire",
+        "reason": "fourchette 275-1 150 USD non sourcee; plusieurs postes veulent 6 mois"
+      },
+      {
+        "type": "geo",
+        "detail": "+1 FAQ sur le prix en GBP, USD, EUR",
+        "reason": "reponse directe"
+      }
+    ],
+    "reason": "Reponse chiffree des l'ouverture, frais officiels.",
+    "word_count_before": 1979,
+    "word_count_after": 2402,
+    "archive": "content/_history/en/dtv-visa-cost-breakdown/2026-12-16-before.md"
+  }
+]

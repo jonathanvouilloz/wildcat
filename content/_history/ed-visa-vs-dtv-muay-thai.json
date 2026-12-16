@@ -107,5 +107,39 @@
     "word_count_before": 1987,
     "word_count_after": 3364,
     "archive": "content/_history/en/ed-visa-vs-dtv-muay-thai/2026-10-16-before.md"
+  },
+  {
+    "date": "2026-12-16",
+    "trigger": "manual",
+    "page_type": "article",
+    "gsc_snapshot": {
+      "period": "2026-11-16..2026-12-13",
+      "clicks": 12,
+      "impressions": 842,
+      "ctr": 0.0143,
+      "avg_position": 8.0,
+      "top_queries": []
+    },
+    "changes": [
+      {
+        "type": "title",
+        "detail": "title, H1, description: ajout de 'student visa'",
+        "reason": "CTR 1,43 % en position 8"
+      },
+      {
+        "type": "add_h2",
+        "detail": "+H2 'Thailand student visa: who can get one and what it requires', +1 FAQ",
+        "reason": "'thailand student visa' et 'education visa for thailand', 590/mois chacune"
+      },
+      {
+        "type": "data",
+        "detail": "regles, frais et amendes repris des pages de l'Immigration; fonds 30 000 THB (Tokyo), 700 GBP (Londres)",
+        "reason": "remplace des sources secondaires"
+      }
+    ],
+    "reason": "Elargi au visa etudiant sans toucher aux sections Muay Thai.",
+    "word_count_before": 3383,
+    "word_count_after": 3833,
+    "archive": "content/_history/en/ed-visa-vs-dtv-muay-thai/2026-12-16-before.md"
   }
 ]
