@@ -1,0 +1,724 @@
+{
+  "site_url": "sc-domain:wildcatmuaythai.com",
+  "period": {
+    "start": "2026-10-19",
+    "end": "2026-11-15",
+    "days": 28
+  },
+  "page_filter": null,
+  "generated_at": "2026-12-16T01:36:35Z",
+  "totals": {
+    "impressions": 6955,
+    "clicks": 165,
+    "ctr": 0.0237,
+    "avg_position": 28.7
+  },
+  "site_median_ctr": 0.0,
+  "top_queries": [
+    {
+      "impressions": 92,
+      "clicks": 31,
+      "ctr": 0.337,
+      "position": 1.4,
+      "query": "wildcat muay thai"
+    },
+    {
+      "impressions": 32,
+      "clicks": 14,
+      "ctr": 0.4375,
+      "position": 1.4,
+      "query": "wildcat muay thai chiang mai"
+    },
+    {
+      "impressions": 19,
+      "clicks": 9,
+      "ctr": 0.4737,
+      "position": 1.3,
+      "query": "wild cat muay thai"
+    },
+    {
+      "impressions": 10,
+      "clicks": 2,
+      "ctr": 0.2,
+      "position": 6.1,
+      "query": "muay thai ed visa chiang mai"
+    },
+    {
+      "impressions": 15,
+      "clicks": 2,
+      "ctr": 0.1333,
+      "position": 26.9,
+      "query": "muay thai visa thailand"
+    },
+    {
+      "impressions": 14,
+      "clicks": 1,
+      "ctr": 0.0714,
+      "position": 12.1,
+      "query": "best muay thai camps"
+    },
+    {
+      "impressions": 22,
+      "clicks": 1,
+      "ctr": 0.0455,
+      "position": 21.4,
+      "query": "cheapest muay thai camp thailand"
+    },
+    {
+      "impressions": 3,
+      "clicks": 1,
+      "ctr": 0.3333,
+      "position": 38,
+      "query": "chiang mai muay thai gym"
+    },
+    {
+      "impressions": 3,
+      "clicks": 1,
+      "ctr": 0.3333,
+      "position": 17,
+      "query": "dtv visa thailand muay thai"
+    },
+    {
+      "impressions": 17,
+      "clicks": 1,
+      "ctr": 0.0588,
+      "position": 59.1,
+      "query": "muay thai camp in thailand"
+    },
+    {
+      "impressions": 37,
+      "clicks": 1,
+      "ctr": 0.027,
+      "position": 28.9,
+      "query": "thailand muay thai camp packages"
+    },
+    {
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 35.5,
+      "query": "1 week muay thai camp thailand"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8,
+      "query": "1 yıl"
+    },
+    {
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 32.6,
+      "query": "2 week muay thai camp thailand"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15,
+      "query": "3 ay"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7,
+      "query": "5 monate"
+    },
+    {
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 33.5,
+      "query": "6 month muay thai camp"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5,
+      "query": "a month long"
+    },
+    {
+      "impressions": 26,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 19.8,
+      "query": "all inclusive muay thai camps in thailand"
+    },
+    {
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 36,
+      "query": "all-inclusive muay thai camps in thailand"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2,
+      "query": "application steps"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9,
+      "query": "back in 2016"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3,
+      "query": "bangkok"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4,
+      "query": "bangkok and chiang mai"
+    },
+    {
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 26.1,
+      "query": "beginner muay thai camp thailand"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3,
+      "query": "bergregion"
+    },
+    {
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 20.3,
+      "query": "best all inclusive muay thai camps in thailand"
+    },
+    {
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5,
+      "query": "best muay thai camp"
+    },
+    {
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 24.5,
+      "query": "best muay thai camp in bangkok"
+    },
+    {
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 27.3,
+      "query": "best muay thai camp in thailand"
+    },
+    {
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13.8,
+      "query": "best muay thai camp thailand"
+    },
+    {
+      "impressions": 83,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 38.0,
+      "query": "best muay thai camps in thailand"
+    },
+    {
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 31.2,
+      "query": "best muay thai camps in thailand for beginners"
+    },
+    {
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.8,
+      "query": "best muay thai camps thailand"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 18,
+      "query": "best muay thai gym thailand"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 16,
+      "query": "best muay thai gyms in chiang mai"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1,
+      "query": "best muay thai gyms in thailand"
+    },
+    {
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15.5,
+      "query": "best muay thai in thailand"
+    },
+    {
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 24.5,
+      "query": "best muay thai training camp in thailand"
+    },
+    {
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 29.7,
+      "query": "best muay thai training camps in thailand"
+    },
+    {
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 30.2,
+      "query": "best muay thai training in thailand"
+    },
+    {
+      "impressions": 22,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 23.4,
+      "query": "best muay thai training thailand"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 38,
+      "query": "best place to learn muay thai in thailand"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 52,
+      "query": "best thai boxing camp thailand"
+    },
+    {
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10.8,
+      "query": "best thailand muay thai camps"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 25,
+      "query": "best training camps in thailand"
+    },
+    {
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 82.8,
+      "query": "bjj and muay thai"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 45,
+      "query": "bjj vs muay thai"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15,
+      "query": "both"
+    },
+    {
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2.5,
+      "query": "boxing"
+    }
+  ],
+  "top_pages": [
+    {
+      "impressions": 384,
+      "clicks": 50,
+      "ctr": 0.1302,
+      "position": 3.9,
+      "page": "https://wildcatmuaythai.com/en"
+    },
+    {
+      "impressions": 522,
+      "clicks": 36,
+      "ctr": 0.069,
+      "position": 7.2,
+      "page": "http://wildcatmuaythai.com/"
+    },
+    {
+      "impressions": 3771,
+      "clicks": 22,
+      "ctr": 0.0058,
+      "position": 45.1,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand"
+    },
+    {
+      "impressions": 920,
+      "clicks": 22,
+      "ctr": 0.0239,
+      "position": 7.6,
+      "page": "https://wildcatmuaythai.com/en/blog/ed-visa-vs-dtv-muay-thai"
+    },
+    {
+      "impressions": 161,
+      "clicks": 10,
+      "ctr": 0.0621,
+      "position": 6.2,
+      "page": "https://wildcatmuaythai.com/en/blog/cheapest-dtv-soft-power-activity"
+    },
+    {
+      "impressions": 442,
+      "clicks": 9,
+      "ctr": 0.0204,
+      "position": 16.5,
+      "page": "https://wildcatmuaythai.com/en/stay-train"
+    },
+    {
+      "impressions": 107,
+      "clicks": 4,
+      "ctr": 0.0374,
+      "position": 7.9,
+      "page": "https://wildcatmuaythai.com/fr"
+    },
+    {
+      "impressions": 38,
+      "clicks": 2,
+      "ctr": 0.0526,
+      "position": 2.6,
+      "page": "https://wildcatmuaythai.com/en/about/coaches"
+    },
+    {
+      "impressions": 191,
+      "clicks": 2,
+      "ctr": 0.0105,
+      "position": 8.4,
+      "page": "https://wildcatmuaythai.com/en/classes"
+    },
+    {
+      "impressions": 9,
+      "clicks": 1,
+      "ctr": 0.1111,
+      "position": 2.9,
+      "page": "https://wildcatmuaythai.com/"
+    },
+    {
+      "impressions": 14,
+      "clicks": 1,
+      "ctr": 0.0714,
+      "position": 4.1,
+      "page": "https://wildcatmuaythai.com/en/blog/burning-season-chiang-mai"
+    },
+    {
+      "impressions": 119,
+      "clicks": 1,
+      "ctr": 0.0084,
+      "position": 4.4,
+      "page": "https://wildcatmuaythai.com/en/blog/chiang-mai-vs-bangkok-muay-thai"
+    },
+    {
+      "impressions": 55,
+      "clicks": 1,
+      "ctr": 0.0182,
+      "position": 6.8,
+      "page": "https://wildcatmuaythai.com/en/blog/chiang-mai-vs-phuket-muay-thai"
+    },
+    {
+      "impressions": 28,
+      "clicks": 1,
+      "ctr": 0.0357,
+      "position": 5.3,
+      "page": "https://wildcatmuaythai.com/en/blog/dtv-visa-refund-if-rejected"
+    },
+    {
+      "impressions": 90,
+      "clicks": 1,
+      "ctr": 0.0111,
+      "position": 5.8,
+      "page": "https://wildcatmuaythai.com/en/blog/muay-thai-headband-mongkhon"
+    },
+    {
+      "impressions": 102,
+      "clicks": 1,
+      "ctr": 0.0098,
+      "position": 8.0,
+      "page": "https://wildcatmuaythai.com/en/chiang-mai-guide"
+    },
+    {
+      "impressions": 1,
+      "clicks": 1,
+      "ctr": 1,
+      "position": 4,
+      "page": "https://wildcatmuaythai.com/en/stay-train/"
+    },
+    {
+      "impressions": 20,
+      "clicks": 1,
+      "ctr": 0.05,
+      "position": 8.1,
+      "page": "https://wildcatmuaythai.com/fr/blog/saison-des-brulis-chiang-mai"
+    },
+    {
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8,
+      "page": "https://wildcatmuaythai.com/en/blog"
+    },
+    {
+      "impressions": 61,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.0,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#can-you-go-to-a-camp-with-zero-experience-or-at-30-40"
+    },
+    {
+      "impressions": 71,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.2,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#chiang-mai-the-affordable-north"
+    },
+    {
+      "impressions": 61,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.2,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#how-much-does-one-month-at-a-camp-cost"
+    },
+    {
+      "impressions": 46,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.6,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#isan-and-inland-thailand-training-away-from-tourists"
+    },
+    {
+      "impressions": 21,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.7,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#koh-samui"
+    },
+    {
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.7,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#krabi--ao-nang"
+    },
+    {
+      "impressions": 114,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.1,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#muay-thai-camps-in-thailand-at-a-glance"
+    },
+    {
+      "impressions": 53,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.0,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#pai-and-the-far-north"
+    },
+    {
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.8,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#quick-picks-by-traveller-profile"
+    },
+    {
+      "impressions": 62,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.4,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#the-big-camps-in-phuket"
+    },
+    {
+      "impressions": 46,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.8,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#the-five-types-of-muay-thai-camps-in-thailand"
+    },
+    {
+      "impressions": 96,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.2,
+      "page": "https://wildcatmuaythai.com/en/blog/best-muay-thai-camps-thailand#what-a-day-at-a-muay-thai-camp-actually-looks-like"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2,
+      "page": "https://wildcatmuaythai.com/en/blog/cheapest-dtv-soft-power-activity#applying-for-the-dtv-without-active-income"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2,
+      "page": "https://wildcatmuaythai.com/en/blog/cheapest-dtv-soft-power-activity#how-long-does-the-course-actually-need-to-be"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2,
+      "page": "https://wildcatmuaythai.com/en/blog/cheapest-dtv-soft-power-activity#muay-thai-cooking-and-language-school-what-actually-still-qualifies"
+    },
+    {
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2,
+      "page": "https://wildcatmuaythai.com/en/blog/cheapest-dtv-soft-power-activity#real-price-comparison-muay-thai-vs-cooking-vs-language"
+    },
+    {
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.1,
+      "page": "https://wildcatmuaythai.com/en/blog/chiang-mai-vs-bangkok-muay-thai#can-beginners-train-muay-thai-in-bangkok"
+    },
+    {
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.1,
+      "page": "https://wildcatmuaythai.com/en/blog/chiang-mai-vs-bangkok-muay-thai#cost-breakdown-real-2026-numbers"
+    },
+    {
+      "impressions": 17,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4,
+      "page": "https://wildcatmuaythai.com/en/blog/chiang-mai-vs-bangkok-muay-thai#is-chiang-mai-good-for-women-training-muay-thai"
+    },
+    {
+      "impressions": 17,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4,
+      "page": "https://wildcatmuaythai.com/en/blog/chiang-mai-vs-bangkok-muay-thai#quick-verdict"
+    },
+    {
+      "impressions": 17,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4,
+      "page": "https://wildcatmuaythai.com/en/blog/chiang-mai-vs-bangkok-muay-thai#the-dtv-visa-why-it-changes-the-bangkok-vs-chiang-mai-math"
+    },
+    {
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.1,
+      "page": "https://wildcatmuaythai.com/en/blog/chiang-mai-vs-bangkok-muay-thai#training-atmosphere-fight-capital-vs-family-camp"
+    },
+    {
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.1,
+      "page": "https://wildcatmuaythai.com/en/blog/chiang-mai-vs-bangkok-muay-thai#which-city-should-you-choose"
+    },
+    {
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.8,
+      "page": "https://wildcatmuaythai.com/en/blog/dtv-visa-agent-worth-it"
+    },
+    {
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.6,
+      "page": "https://wildcatmuaythai.com/en/blog/dtv-visa-cost-breakdown"
+    },
+    {
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.3,
+      "page": "https://wildcatmuaythai.com/en/blog/dtv-visa-cost-breakdown#is-the-dtv-visa-worth-the-cost"
+    },
+    {
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.3,
+      "page": "https://wildcatmuaythai.com/en/blog/dtv-visa-cost-breakdown#layer-1-the-embassy-visa-fee"
+    },
+    {
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.3,
+      "page": "https://wildcatmuaythai.com/en/blog/dtv-visa-cost-breakdown#layer-2-the-soft-power-course-muay-thai-in-this-case"
+    },
+    {
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.3,
+      "page": "https://wildcatmuaythai.com/en/blog/dtv-visa-cost-breakdown#layer-3-do-you-need-an-agent-usually-not"
+    },
+    {
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.3,
+      "page": "https://wildcatmuaythai.com/en/blog/dtv-visa-cost-breakdown#putting-it-all-together-total-cost-by-scenario"
+    },
+    {
+      "impressions": 22,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.9,
+      "page": "https://wildcatmuaythai.com/en/blog/dtv-visa-new-requirements-2026"
+    }
+  ],
+  "quick_wins": [],
+  "ctr_gaps": [],
+  "content_gaps": []
+}

@@ -1,15 +1,212 @@
 {
   "domain": "wildcatmuaythai.com",
-  "generated_at": "2026-07-03T16:13:36Z",
+  "generated_at": "2026-12-16T01:35:12Z",
   "api_available": true,
   "mode": "api",
   "summary": {
-    "backlinks": null,
-    "referring_domains": null,
-    "referring_main_domains": null,
-    "rank": null,
-    "backlinks_spam_score": null
+    "backlinks": 106,
+    "referring_domains": 96,
+    "referring_main_domains": 84,
+    "rank": 0,
+    "backlinks_spam_score": 62
   },
-  "top_referring_domains": [],
-  "top_anchors": []
+  "top_referring_domains": [
+    {
+      "domain": "furnituretogoscatalog.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "fightlink.app",
+      "backlinks": 2,
+      "rank": 0
+    },
+    {
+      "domain": "leaptimes.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "totoonepick.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "glamourtribune.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "demirlaw.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "newsvalley.net",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "clinto.shop",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "wioutlet.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "muaythai.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "teaserspublichouse.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "film-japan.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "bomcaminho.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "realwinningonlinecasino.online",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "prepaidgiftbalance.online",
+      "backlinks": 10,
+      "rank": 0
+    },
+    {
+      "domain": "onlinecasinouknew.online",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "recipefoodrevolution.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "merrigoldfinance.com",
+      "backlinks": 2,
+      "rank": 0
+    },
+    {
+      "domain": "quiblo.shop",
+      "backlinks": 2,
+      "rank": 0
+    },
+    {
+      "domain": "lorentius.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "lompa.shop",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "topentreno.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "otorented.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "onlinecasinogamesforrealmoneyusa.online",
+      "backlinks": 2,
+      "rank": 0
+    },
+    {
+      "domain": "mervi.shop",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "growyoursitetraffic.shop",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "websquemolan.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "cartermanageus.com",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "peska.shop",
+      "backlinks": 1,
+      "rank": 0
+    },
+    {
+      "domain": "gumushaneescorton.shop",
+      "backlinks": 1,
+      "rank": 0
+    }
+  ],
+  "top_anchors": [
+    {
+      "anchor": "Wildcat Muay Thai, cost guide",
+      "backlinks": 2,
+      "referring_domains": 1
+    },
+    {
+      "anchor": "Website",
+      "backlinks": 1,
+      "referring_domains": 1
+    },
+    {
+      "anchor": "Powerful PBN Backlinks to Improve Citation Flow. Increase Organic Visibility, for Long-Term SEO Results.",
+      "backlinks": 29,
+      "referring_domains": 29
+    },
+    {
+      "anchor": "Best Pinterest Tool SiteToSocial.com to Grow Your Website Traffic Fully Automated",
+      "backlinks": 1,
+      "referring_domains": 1
+    },
+    {
+      "anchor": "Expert SEO Backlink Services wildcatmuaythai.com for Higher Search Engine Visibility",
+      "backlinks": 1,
+      "referring_domains": 1
+    },
+    {
+      "anchor": null,
+      "backlinks": 2,
+      "referring_domains": 1
+    },
+    {
+      "anchor": "Powerful PBN Backlinks for wildcatmuaythai.com to Improve Citation Flow. Increase Organic Visibility, for Long Term SEO Results.",
+      "backlinks": 34,
+      "referring_domains": 34
+    },
+    {
+      "anchor": "wildcatmuaythai.com",
+      "backlinks": 5,
+      "referring_domains": 3
+    },
+    {
+      "anchor": "High Quality Dofollow Backlinks DA 50 PA 40 Premium PBN Network Service wildcatmuaythai.com Rank First Page Google Fast SEO Link Building Buy Backlinks Online Cheap",
+      "backlinks": 31,
+      "referring_domains": 31
+    }
+  ]
 }
