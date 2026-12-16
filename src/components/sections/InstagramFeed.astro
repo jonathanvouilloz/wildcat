@@ -8,7 +8,7 @@
  * (astro:assets) → téléchargées et ré-hébergées en local au build.
  *
  * Fallback : feed indisponible (pas de APIFY_TOKEN, échec réseau, dev) →
- * placeholders CommunityGallery. Build toujours vert, zéro JS client.
+ * photos de combat locales (CommunityGallery). Build toujours vert, zéro JS client.
  */
 import { Image } from 'astro:assets';
 import { Icon } from 'astro-icon/components';
@@ -17,7 +17,7 @@ import { fetchInstagramPosts } from '../../lib/instagram';
 import CommunityGallery from './CommunityGallery.astro';
 
 export interface Props {
-  /** Nombre de posts (et de tuiles placeholder en fallback). */
+  /** Nombre de posts (et de photos locales en fallback). */
   count?: number;
 }
 const { count = 6 } = Astro.props;

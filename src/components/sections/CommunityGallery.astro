@@ -1,21 +1,23 @@
 ---
-/**
- * CommunityGallery — grille 6 tuiles carrées (maquette : .gal).
- * Sans images (E9) : tuiles placeholder soft-2 décoratives.
- */
+/** CommunityGallery — vignettes carrées des soirs de combat, vers la galerie de /fighters. */
+import { Image } from 'astro:assets';
+import { getFightPhotos } from '../../lib/fight-photos';
+import { localePath } from '../../lib/routes';
+
 export interface Props {
-  images?: { src: string; alt: string }[];
-  /** Nombre de tuiles placeholder si pas d'images. */
   count?: number;
 }
-const { images, count = 6 } = Astro.props;
+const { count = 6 } = Astro.props;
+const href = `${localePath(Astro.currentLocale ?? 'en', '/fighters')}#gallery`;
 ---
 
 <div class="gal" data-animate-stagger="40">
   {
-    images && images.length > 0
-      ? images.map((image) => <img src={image.src} alt={image.alt} loading="lazy" data-animate-item />)
-      : Array.from({ length: count }).map(() => <div class="ph" aria-hidden="true" data-animate-item />)
+    getFightPhotos(count).map((photo) => (
+      <a href={href} data-animate-item>
+        <Image src={photo.src} alt={photo.alt} widths={[240, 480]} sizes="(max-width: 860px) 33vw, 190px" loading="lazy" />
+      </a>
+    ))
   }
 </div>
 
@@ -25,18 +27,9 @@ const { images, count = 6 } = Astro.props;
     grid-template-columns: repeat(6, 1fr);
     gap: 12px;
   }
-  .gal img,
-  .gal .ph {
-    display: block;
-    width: 100%;
-    aspect-ratio: 1/1;
-    border-radius: var(--r-md);
-    object-fit: cover;
-  }
-  .gal .ph {
-    background: var(--soft-2);
-    border: 1px solid var(--line);
-  }
+  .gal a { display: block; border-radius: var(--r-md); overflow: hidden; }
+  .gal a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .gal img { display: block; width: 100%; height: 100%; aspect-ratio: 1/1; object-fit: cover; }
   @media (max-width: 860px) {
     .gal {
       grid-template-columns: repeat(3, 1fr);

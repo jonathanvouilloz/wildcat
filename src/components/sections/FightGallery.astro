@@ -1,0 +1,164 @@
+---
+/**
+ * FightGallery — photos des soirs de combat + visionneuse plein écran (<dialog> natif).
+ * Sans JS, chaque vignette reste un lien vers la photo en grand.
+ */
+import { getImage, Image } from 'astro:assets';
+import Section from '../layout/Section.astro';
+import SectionHead from '../ui/SectionHead.astro';
+import { getFightPhotos } from '../../lib/fight-photos';
+import { m } from '../../paraglide/messages.js';
+
+const photos = await Promise.all(
+  getFightPhotos().map(async (photo) => ({
+    ...photo,
+    full: (await getImage({ src: photo.src, width: Math.min(1400, photo.src.width), format: 'webp' })).src,
+  })),
+);
+---
+
+<Section dark id="gallery">
+  <div class="head" data-animate="fade-up">
+    <SectionHead onDark>{m.fights_head()}</SectionHead>
+    <h2 class="h2 h2--dark mt-2 mb-3">
+      {m.fights_title()} <span class="em on-dark">{m.fights_em()}</span>
+    </h2>
+    <p>{m.fights_lead()}</p>
+  </div>
+
+  <ul class="grid" data-gallery>
+    {
+      photos.map((photo, i) => (
+        <li class:list={[i === 0 && 'big']}>
+          <a href={photo.full} data-photo data-caption={photo.alt}>
+            <Image
+              src={photo.src}
+              alt={photo.alt}
+              widths={[320, 640, 960]}
+              sizes={i === 0 ? '(max-width: 860px) 100vw, 600px' : '(max-width: 860px) 50vw, 300px'}
+              loading="lazy"
+            />
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="credit">{m.fights_credit()}</p>
+
+  <dialog class="viewer" data-viewer aria-label={m.fights_head()}>
+    <figure>
+      <img alt="" data-viewer-img />
+      <figcaption data-viewer-caption aria-live="polite"></figcaption>
+    </figure>
+    <button type="button" class="prev" data-step="-1" aria-label={m.fights_prev()}>‹</button>
+    <button type="button" class="next" data-step="1" aria-label={m.fights_next()}>›</button>
+    <button type="button" class="close" data-close aria-label={m.fights_close()}>×</button>
+  </dialog>
+</Section>
+
+<style>
+  .head { max-width: 62ch; margin-bottom: 34px; }
+  .head p { color: rgba(246, 241, 230, 0.85); line-height: 1.6; }
+  .grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  .big { grid-column: span 2; grid-row: span 2; }
+  .grid a { display: block; height: 100%; overflow: hidden; border-radius: var(--r-md); cursor: zoom-in; }
+  .grid a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .grid img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .grid a:hover img { transform: scale(1.04); }
+  }
+  .credit { margin: 18px 0 0; font-size: 13.5px; color: rgba(246, 241, 230, 0.7); }
+  @media (max-width: 860px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .viewer {
+    width: 100vw;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: rgba(17, 17, 17, 0.96);
+    color: var(--cream);
+  }
+  .viewer figure {
+    height: 100%;
+    margin: 0;
+    padding: 64px 16px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+  .viewer img { min-height: 0; max-width: 100%; max-height: 100%; object-fit: contain; }
+  .viewer figcaption { flex: none; text-align: center; font-size: 15px; }
+  .viewer button {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(17, 17, 17, 0.6);
+    color: var(--cream);
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .viewer button:hover { color: var(--gold); }
+  .viewer button:focus-visible { outline: 3px solid var(--gold); }
+  .prev { left: 12px; top: calc(50% - 24px); }
+  .next { right: 12px; top: calc(50% - 24px); }
+  .close { right: 12px; top: 12px; }
+</style>
+
+<script>
+  const viewer = document.querySelector<HTMLDialogElement>('[data-viewer]');
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-photo]')];
+  const img = viewer?.querySelector<HTMLImageElement>('[data-viewer-img]');
+  const caption = viewer?.querySelector<HTMLElement>('[data-viewer-caption]');
+
+  if (viewer && img && caption) {
+    let current = 0;
+    const show = (index: number) => {
+      current = (index + links.length) % links.length;
+      img.src = links[current].href;
+      img.alt = links[current].dataset.caption ?? '';
+      caption.textContent = img.alt;
+    };
+    links.forEach((link, i) =>
+      link.addEventListener('click', (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return; // ouvrir dans un onglet
+        e.preventDefault();
+        show(i);
+        viewer.showModal();
+      }),
+    );
+    viewer.addEventListener('click', (e) => {
+      const button = (e.target as Element).closest('button');
+      if (button?.dataset.step) show(current + Number(button.dataset.step));
+      else if (button || e.target !== img) viewer.close();
+    });
+    viewer.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') show(current + 1);
+      if (e.key === 'ArrowLeft') show(current - 1);
+    });
+    viewer.addEventListener('close', () => links[current].focus());
+  }
+</script>

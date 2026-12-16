@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Section from '../../components/layout/Section.astro';
 import Breadcrumb from '../../components/ui/Breadcrumb.astro';
 import PageHero from '../../components/sections/PageHero.astro';
+import FightGallery from '../../components/sections/FightGallery.astro';
 import FighterCard from '../../components/sections/FighterCard.astro';
 import CtaBanner from '../../components/sections/CtaBanner.astro';
 import ReadNext from '../../components/sections/ReadNext.astro';
@@ -47,6 +48,7 @@ const venueLabels: Record<string, string> = {
   thapae: m.fighters_venue_thapae(),
   kalare: m.fighters_venue_kalare(),
   loikroh: m.fighters_venue_loikroh(),
+  rajadamnern: m.fighters_venue_rajadamnern(),
   other: m.fighters_venue_other(),
 };
 
@@ -158,6 +160,8 @@ const counters =
         )
       }
     </Section>
+
+    <FightGallery />
 
     <ReadNext keys={['muay-thai-headband-mongkhon', 'wai-kru-ram-muay-explained']} soft={false} />
 

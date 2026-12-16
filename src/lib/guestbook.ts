@@ -18,8 +18,8 @@ export const ACHIEVEMENT_VALUES = [
 ] as const;
 export type AchievementValue = (typeof ACHIEVEMENT_VALUES)[number];
 
-/** Valeurs du champ `venues` (schéma fighter) — stades de Chiang Mai. */
-export const VENUE_VALUES = ['thapae', 'kalare', 'loikroh', 'other'] as const;
+/** Valeurs du champ `venues` (schéma fighter) — stades où la famille a combattu. */
+export const VENUE_VALUES = ['thapae', 'kalare', 'loikroh', 'rajadamnern', 'other'] as const;
 export type VenueValue = (typeof VENUE_VALUES)[number];
 
 /**
