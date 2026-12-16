@@ -306,6 +306,8 @@
   "coaches_cta_sub": "Entraîne-toi avec des gens qui ont combattu ici, et qui retiendront ton prénom dès le deuxième jour.",
   "coaches_cta_title": "Viens t’entraîner avec nous —",
   "coaches_cta_title_em": "la famille t’attend.",
+  "notfound_title": "Cette page a esquivé le coup.",
+  "notfound_body": "Le lien est ancien ou mal tapé. Tout le reste est bien à sa place.",
   "breadcrumb_home": "Accueil",
   "breadcrumb_aria": "Fil d’Ariane",
   "byline_author_link": "En savoir plus sur Meaw & l’équipe",

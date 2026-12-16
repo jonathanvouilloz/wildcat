@@ -1,0 +1,81 @@
+---
+import '../styles/global.css';
+import Button from '../components/ui/Button.astro';
+import { site } from '../config/site';
+import { localePath } from '../lib/routes';
+import { m } from '../paraglide/messages.js';
+
+// Une seule 404 statique pour les deux locales : le script garde la langue de l'URL,
+// sans JS les deux blocs restent visibles.
+const blocks = (['en', 'fr'] as const).map((locale) => ({
+  locale,
+  title: m.notfound_title({}, { locale }),
+  body: m.notfound_body({}, { locale }),
+  home: m.breadcrumb_home({}, { locale }),
+  links: [
+    { href: `${localePath(locale, '/classes')}#schedule`, label: m.nav_train_schedule_title({}, { locale }) },
+    { href: localePath(locale, '/stay-train'), label: m.nav_stay({}, { locale }) },
+    { href: localePath(locale, '/dtv-visa'), label: m.nav_dtv({}, { locale }) },
+    { href: localePath(locale, '/blog'), label: m.nav_blog({}, { locale }) },
+    { href: localePath(locale, '/contact'), label: m.nav_contact({}, { locale }) },
+  ],
+}));
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>404 | {site.name}</title>
+  </head>
+  <body>
+    <main>
+      <img src="/assets/logo-horizontal-cream.svg" alt={site.name} />
+      {
+        blocks.map((b) => (
+          <section lang={b.locale} data-locale={b.locale}>
+            <h1 class="h1">{b.title}</h1>
+            <p>{b.body}</p>
+            <Button href={localePath(b.locale, '/')} variant="gold" arrow>{b.home}</Button>
+            <ul>
+              {b.links.map((l) => (
+                <li><a href={l.href}>{l.label}</a></li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </main>
+    <script is:inline>
+      (function () {
+        var fr = location.pathname.indexOf('/fr') === 0;
+        document.documentElement.lang = fr ? 'fr' : 'en';
+        document.querySelector('[data-locale="' + (fr ? 'en' : 'fr') + '"]').hidden = true;
+      })();
+    </script>
+  </body>
+</html>
+
+<style>
+  main {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 48px var(--gutter);
+    background: var(--forest);
+    color: var(--cream);
+    text-align: center;
+  }
+  img { height: 56px; width: auto; }
+  h1 { color: var(--cream); margin: 0 0 14px; }
+  p { max-width: 46ch; margin: 0 auto 26px; line-height: 1.6; }
+  ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 24px; margin: 30px 0 0; padding: 0; }
+  a:not([class]) { color: var(--cream); text-underline-offset: 4px; }
+  a:not([class]):focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+</style>
