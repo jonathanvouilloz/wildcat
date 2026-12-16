@@ -32,9 +32,9 @@ jobs:
           DEPLOY_HOOK: ${{ secrets.DEPLOY_HOOK }}
         run: |
           if [ -z "$DEPLOY_HOOK" ]; then
-            echo "::warning::Secret DEPLOY_HOOK absent — rien à déclencher."
+            echo "::error::Secret DEPLOY_HOOK absent ou vide — rien à déclencher."
             echo "Ajoute-le dans repo Settings > Secrets > Actions pour activer l'auto-publication."
-            exit 0
+            exit 1
           fi
           echo "Déclenchement du redéploiement (Workers Builds)…"
           code=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$DEPLOY_HOOK")

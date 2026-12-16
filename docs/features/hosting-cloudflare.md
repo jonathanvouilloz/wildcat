@@ -48,7 +48,7 @@ push main ─► Workers Builds (npm run build ; npx wrangler deploy)
 - **Pannes connues** :
   - `/api/inquiry` répond 204 mais rien dans Telegram/Resend → secret Worker absent (les helpers s'auto-désactivent sans clé) → `npx wrangler secret put <NOM>`.
   - Instagram en placeholders → `APIFY_TOKEN` pas posé dans les variables de build.
-  - Rebuild planifié sans effet → secret GitHub `DEPLOY_HOOK` absent (le workflow sort en warning, exit 0).
+  - Rebuild planifié sans effet → secret GitHub `DEPLOY_HOOK` absent ou vide (le workflow échoue, exit 1).
 - **Pièges** :
   - Secrets runtime (Telegram, Resend, OpenRouter) = `wrangler secret` sur le Worker ; variables de build (`NODE_VERSION=24`, `PUBLIC_WEB3FORMS_KEY`, `PUBLIC_SITE_URL`, `APIFY_TOKEN`) = réglages Workers Builds. Les deux listes sont distinctes.
   - `PUBLIC_*` sont inlinées au build : les changer exige un nouveau build.
