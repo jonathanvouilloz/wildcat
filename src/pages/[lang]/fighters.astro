@@ -136,6 +136,7 @@ const counters =
                 .drift = parallax scroll-driven (animation transform) ;
                 wrapper interne = reveal stagger (transition transform) ;
                 FighterCard garde sa rotation seedée intacte en dessous. */}
+            <h2 class="h2 grid-title">{m.fighters_grid_title()}</h2>
             <div class="fighter-grid" data-animate-stagger>
               {fighters.map((fighter) => (
                 <div class="drift">
@@ -180,6 +181,10 @@ const counters =
 
 <style>
   /* Compteur agrégé — la couverture du livre d'or */
+  .grid-title {
+    text-align: center;
+    margin: 0 0 clamp(32px, 4vw, 48px);
+  }
   .counter {
     display: flex;
     flex-wrap: wrap;

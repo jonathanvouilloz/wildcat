@@ -68,6 +68,7 @@ const blogSchema = {
       {
         cards.length > 0 ? (
           <>
+            <h2 class="h2 mb-6">{m.blog_grid_title()}</h2>
             <BlogFilters categories={categories} whatsapp={whatsapp} />
             {/* Pas de reveal au scroll : la grille s'affiche entière dès le chargement. */}
             <ul class="blog-grid" data-blog-root>

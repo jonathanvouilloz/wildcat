@@ -1,5 +1,5 @@
 ---
-title: "Wai Kru Ram Muay Explained | Wildcat Muay Thai"
+title: "Wai Kru Ram Muay Explained: Meaning and Ritual"
 h1: "What Wai Kru Ram Muay Really Means, From a Chiang Mai Camp"
 description: "Meaw and the coaches at our Chiang Mai camp explain wai kru ram muay: what it means, why fighters dance, and what to expect if you visit."
 publishDate: 2026-08-28
