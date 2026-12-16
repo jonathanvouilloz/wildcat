@@ -18,7 +18,7 @@ translationKey: watch-muay-thai-fights-chiang-mai
 
 If you are wondering **where to watch Muay Thai fights in Chiang Mai**, the short answer is that you have four regular choices, each with a different feel, and you can usually find a show on any night except Sunday.
 
-We are a family-run camp in Hang Dong, so this guide is written by people who train Muay Thai every day, not by a ticket seller. That also means we can be straight about one thing: we do not run any of these stadiums, and we earn nothing from your ticket. Every day, time and price below comes from a page we actually opened on 29 September 2026, and each one is named so you can check it yourself. Schedules in Chiang Mai move around, so treat this as a map and confirm on the day.
+We are a family-run camp in Hang Dong, so this guide is written by people who train Muay Thai every day. We do not run any of these stadiums. Every day, time and price below comes from a page we actually opened on 29 September 2026, and each one is named so you can check it yourself. Schedules in Chiang Mai move around, so treat this as a map and confirm on the day.
 
 ## Chiang Mai's Muay Thai stadiums at a glance
 

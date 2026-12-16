@@ -16,7 +16,7 @@ draft: false
 translationKey: yi-peng-festival-chiang-mai
 ---
 
-Every November the same questions reach us on WhatsApp: when is it, can I release a lantern, and is the big paid event worth it? Here is a plain answer to **the Yi Peng festival in Chiang Mai** for 2026, written by a family-run Muay Thai camp in Hang Dong, not by a ticket seller. We earn nothing from any of the events below.
+Every November the same questions reach us on WhatsApp: when is it, can I release a lantern, and is the big paid event worth it? Here is a plain answer to **the Yi Peng festival in Chiang Mai** for 2026, written by a family-run Muay Thai camp in Hang Dong. We do not run any of the events below.
 
 One thing first, because it surprises people: our own district, Hang Dong, is a no-release zone for lanterns. We explain why in a moment. Everything here comes from pages we opened on 14 November 2026 (the 2026 lantern rules on 20 November), and where only one source says something, we say so. Plans in Chiang Mai change late, so confirm on the day.
 
