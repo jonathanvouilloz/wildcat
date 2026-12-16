@@ -27,7 +27,7 @@ Trois fichiers de recherche affiliation, volontairement hors du dépôt : `.seo-
 Liste complète : `cerveau/10-Projets/wildcat/wildcat-human.md`. Ce qui touche ce chantier :
 - Meaw : lettre de la Sports Authority of Thailand possible ou non (consulat de Los Angeles, extension de 180 jours).
 - Meaw : forfait DTV long et remboursement en cas de refus ; durée minimum d'inscription pour un dossier DTV, conditions scooter, détails Stay & Train (`docs/checklist.md` §B, §D).
-- Cloudflare : redirection `www` et « Always Use HTTPS », le site est encore servi en double.
+- Cloudflare : redirection `www` vers le domaine nu (`www.` répond encore 200). Le jeton du VPS ne couvre pas les règles de redirection. « Always Use HTTPS » est actif.
 - Search Console : demander l'indexation de `/en/dtv-visa` et des trois pages listées.
 - Fiches combattants à compléter : résultats du 12/12, nationalités d'Abel, Arun et Soraya. Déduits de publications Instagram, à confirmer : identité d'Ethan, 22 combats d'Edgar, 4 de Jade.
 
