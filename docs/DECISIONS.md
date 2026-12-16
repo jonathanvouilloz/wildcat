@@ -4,6 +4,12 @@ Format : `Date | Décision | Contexte | Alternatives considérées`
 
 ---
 
+### 2026-12-16 | Titres : chaque H1/H2/H3 est un titre SEO court, sans surtitre
+- **Choix** (demande de Jonathan) : plus de surtitre « ◆ CAPS » ni d'eyebrow de hero sur le site ; chaque titre dit de quoi parle la section avec un seul mot-clé et un lieu (Chiang Mai, Hang Dong, Thailand), sans verbiage (cible ~45 caractères, slogan seulement si le titre reste clair). Règle de forme dans `docs/DESIGN.md` §typo.
+- **Écarté** : garder les slogans de marque en H2 (« Public prices, no surprises ») ; les titres longs « mot-clé + liste » (relus trop verbeux par Jonathan).
+- **Conservé** : le lockup *Come for the fight / Stay for the family* dans le bandeau final de la home ; le H2 = nom de Meaw sur `/about/coaches`.
+- **Faux si** : les positions GSC des pages concernées baissent d'ici mars 2027.
+
 ### 2026-12-16 | Faits visa : seulement ce qu'une page officielle ouverte dit, daté ; un silence est écrit comme un silence
 - **Contexte** : le site affirmait un âge minimum de 20 ans, une assurance santé exigée par certaines ambassades et des frais de 275 à 1 150 USD. Aucune page officielle ouverte ne le dit.
 - **Choix** : chaque règle de visa vient d'une page d'ambassade, du MFA, de l'Immigration ou du BOI réellement ouverte, avec sa date ; sinon l'article dit « pas trouvé, demande à l'ambassade ». Pas de cas client ni de promesse d'approbation.

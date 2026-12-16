@@ -5,6 +5,7 @@ Mise à jour : 2026-12-16
 - Blog : la vague 3 DTV (17 articles : pays, profils, autres visas, refus) est écrite et programmée du 22/12/2026 au 23/02/2027. Elle sort sans action, par le rebuild quotidien. Dates et statuts : `docs/editorial-calendar.md` ; plan : `docs/seo/topical-map-dtv-wave-3.md`.
 - Pages DTV existantes alignées sur les pages officielles (âge, assurance, frais, fonds à l'entrée) : règle et lieux de lecture dans `DECISIONS.md` 2026-12-16, sources dans `.seo-data/dtv-2026-12/`.
 - `/fighters` : galerie de combats `#gallery` (`src/lib/fight-photos.ts`), reprise sur la home quand le flux Instagram est vide. Page 404 de marque et mega menu qui mène aux ancres : en ligne.
+- Titres du site refaits pour le SEO (surtitres supprimés, ~130 titres EN+FR réécrits puis raccourcis, H2 ajoutés sur `/fighters`, `/blog`, `/contact`) et apparition au scroll corrigée (`src/scripts/animations.ts`) : en ligne. Règle : `DECISIONS.md` 2026-12-16 « Titres ».
 - Pilier `/en/dtv-visa` : refait le 30/11, « explorée, non indexée » à ce moment-là. Ce qui ranke sur le DTV, ce sont les articles de blog.
 
 ## Prochaine action
@@ -12,6 +13,7 @@ Mise à jour : 2026-12-16
 2. Fin février : rouvrir les pages d'ambassade citées (frais, casier, résidence) et rafraîchir la vague 3.
 
 ## Vérifications
+- Session titres : `npm run build` Complete ; parité EN/FR 1 518 clés, même ordre ; `curl` après le push : nouveaux titres servis sur `/en/classes`, `/en/fighters`, `/fr/blog`, aucun `sec-head` sur `/en/stay-train`. Non vérifié au navigateur : grille `/fighters` visible sans scroll, titres longs de `/about` et `/blog` sur mobile.
 - `npm run build` : Complete, une fois normalement et une fois avec les articles futurs forcés (date de `src/lib/blog.ts` modifiée dans un worktree jetable) : 105 pages, aucun lien interne cassé sur les pages publiques après correction de l'article médical.
 - `curl` après le push : `/en`, `/fr`, `/en/blog`, `/fr/blog`, `/en/dtv-visa`, `/en/fighters` en 200 ; texte corrigé servi sur `/fr/blog/visa-dtv-vs-elite-ltr-thailande`.
 - `gh run list` : rebuilds planifiés des 14 et 15/12 réussis, lancement manuel du 16/12 réussi.
