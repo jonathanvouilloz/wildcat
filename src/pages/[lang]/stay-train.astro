@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Section from '../../components/layout/Section.astro';
 import TornDivider from '../../components/layout/TornDivider.astro';
-import SectionHead from '../../components/ui/SectionHead.astro';
 import Button from '../../components/ui/Button.astro';
 import Breadcrumb from '../../components/ui/Breadcrumb.astro';
 import DtvStamp from '../../components/ui/DtvStamp.astro';
@@ -131,7 +130,6 @@ const faqJsonld = {
     <Section soft>
       <div class="why">
         <div data-animate="fade-up">
-          <SectionHead>{m.stay_why_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-4">{m.stay_why_title()}</h2>
           <p class="body-copy">{m.stay_why_intro()}</p>
           <p class="body-copy mb-7">{m.stay_why_cm()}</p>
@@ -150,7 +148,6 @@ const faqJsonld = {
 
     <Section id="packages">
       <div class="block-head center" data-animate="fade-up">
-        <SectionHead center>{m.stay_pack_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-3">{m.stay_pack_title()}</h2>
         <p class="lead lead--center">{m.stay_pack_lead()}</p>
       </div>
@@ -162,7 +159,6 @@ const faqJsonld = {
     <Section id="accommodation" soft>
       <div class="acc">
         <div data-animate="fade-up">
-          <SectionHead>{m.stay_acc_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-4">{m.stay_acc_title()}</h2>
           <p class="body-copy">{m.stay_acc_body1()}</p>
           <p class="body-copy">{m.stay_acc_body2()}</p>
@@ -195,7 +191,6 @@ const faqJsonld = {
       <div class="plan-split">
         {/* le form (conversion clé) reste statique — on n'anime jamais une conversion */}
         <div data-animate="fade-up">
-          <SectionHead>{m.stay_plan_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-4">
             {m.stay_plan_title()} <span class="em">{m.stay_plan_title_em()}</span>
           </h2>
@@ -210,7 +205,6 @@ const faqJsonld = {
     <Section id="life" soft>
       <div class="life">
         <div data-animate="fade-up">
-          <SectionHead>{m.stay_life_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-4">{m.stay_life_title()}</h2>
           <p class="body-copy">{m.stay_life_body1()}</p>
           <p class="body-copy">{m.stay_life_body2()}</p>
@@ -233,7 +227,6 @@ const faqJsonld = {
 
     <Section id="week">
       <div class="block-head" data-animate="fade-up">
-        <SectionHead>{m.stay_week_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-4">{m.stay_week_title()}</h2>
         <p class="body-copy">{m.stay_week_intro()}</p>
       </div>
@@ -250,7 +243,6 @@ const faqJsonld = {
           <DtvStamp size={170} />
         </div>
         <div data-animate="fade-up">
-          <SectionHead onDark>{m.stay_dtv_head()}</SectionHead>
           <h2 class="h2 h2--dark mt-2 mb-3">
             {m.stay_dtv_title()} <span class="em on-dark">{m.stay_dtv_title_em()}</span>
           </h2>
@@ -265,7 +257,6 @@ const faqJsonld = {
     <Section>
       <div class="faq-split">
         <div data-animate="fade-up">
-          <SectionHead>{m.stay_faq_head()}</SectionHead>
           <h2 class="h2 mt-2">{m.stay_faq_title()}</h2>
         </div>
         <Faq items={faqItems} firstOpen />

@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Section from '../../../components/layout/Section.astro';
-import SectionHead from '../../../components/ui/SectionHead.astro';
 import Breadcrumb from '../../../components/ui/Breadcrumb.astro';
 import Card from '../../../components/ui/Card.astro';
 import Button from '../../../components/ui/Button.astro';
@@ -181,7 +180,6 @@ const serviceSchema = {
     <!-- La flotte — CMS (toggle available au studio) + fallback site.ts -->
     <Section soft id="fleet">
       <div class="block-head">
-        <SectionHead>{m.scooter_fleet_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-3">{m.scooter_fleet_title()}</h2>
         <p class="lead">{m.scooter_fleet_intro()}</p>
       </div>
@@ -251,7 +249,6 @@ const serviceSchema = {
 
     <!-- How it works — un message, les clés, la route -->
     <Section containerSize="narrow">
-      <SectionHead>{m.scooter_how_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-5">{m.scooter_how_title()}</h2>
       <ol class="how">
         {
@@ -276,7 +273,6 @@ const serviceSchema = {
     <!-- Pourquoi louer au camp plutôt qu'en ville -->
     <Section soft>
       <div class="block-head">
-        <SectionHead>{m.scooter_why_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-5">{m.scooter_why_title()}</h2>
       </div>
       <FeatureGrid items={whyItems} />
@@ -286,7 +282,6 @@ const serviceSchema = {
     <Section id="faq">
       <div class="faq-split">
         <div>
-          <SectionHead>{m.scooter_faq_head()}</SectionHead>
           <h2 class="h2 mt-2">{m.scooter_faq_title()}</h2>
           <p class="body-p mt-3">
             {m.scooter_more_a()}{' '}

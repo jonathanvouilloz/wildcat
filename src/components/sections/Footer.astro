@@ -50,7 +50,7 @@ const exploreLabels: Record<(typeof site.exploreLinks)[number]['key'], string> =
         </div>
       </div>
       <div>
-        <h5>{m.footer_col_explore()}</h5>
+        <p class="col-h">{m.footer_col_explore()}</p>
         <ul>
           {
             site.exploreLinks.map((link) => (
@@ -62,7 +62,7 @@ const exploreLabels: Record<(typeof site.exploreLinks)[number]['key'], string> =
         </ul>
       </div>
       <div>
-        <h5>{m.footer_col_hours()}</h5>
+        <p class="col-h">{m.footer_col_hours()}</p>
         <p class="ct">
           {
             site.hours.map((h) => (
@@ -77,7 +77,7 @@ const exploreLabels: Record<(typeof site.exploreLinks)[number]['key'], string> =
         </p>
       </div>
       <div>
-        <h5>{m.footer_col_contact()}</h5>
+        <p class="col-h">{m.footer_col_contact()}</p>
         <p class="ct">
           {site.contact.address}<br />
           <b>{site.contact.email}</b><br />
@@ -151,7 +151,7 @@ const exploreLabels: Record<(typeof site.exploreLinks)[number]['key'], string> =
     outline-offset: 2px;
   }
 
-  h5 {
+  .col-h {
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.1em;

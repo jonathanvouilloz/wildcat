@@ -117,7 +117,7 @@ Utiliser ces classes plutôt que des utilitaires ad hoc — cohérence garantie 
 | `.h3` | 700 | `clamp(20px,2.4vw,26px)` | 1.15 | -0.01em |
 
 Couleur par défaut `--forest`. Accent via `.em` (Fraunces). `text-wrap: balance`.
-- Body : 17px · Lead : 18–21px · Label/eyebrow : 13px (Satoshi 700 caps, `◆`).
+- Body : 17px · Lead : 18–21px. **Pas de surtitre (eyebrow ◆ CAPS) au-dessus des titres, ni en hero** (retirés 2026-12-16, verdict Jonathan) : le H2 porte seul le sens et le mot-clé.
 
 ### Do / Don't
 - **Do** : Satoshi pour 95 % du texte ; Fraunces réservé aux accents courts (1–4 mots) et toujours en or.
@@ -135,7 +135,7 @@ Couleur par défaut `--forest`. Accent via `.em` (Fraunces). `text-wrap: balance
 - **Variante `link`** (navbar) : texte seul, sans bordure ni relief, Satoshi 600, soulignement or animé au survol (couleur → `gold-deep` clair / `gold` sombre).
 - **Ombres** : `--shadow-sm` (cards) · `--shadow-md` (hover, médias) · `--shadow-lg` (flottants).
 - **Largeur max** : `--maxw 1200px` · `--maxw-narrow 760px` (prose/formulaires) · gouttières `--gutter clamp(20px, 4vw, 40px)` → primitive `layout/Container` (`size="narrow"`).
-- **Rythme de section** : `--section-y clamp(56px, 7vw, 88px)` → primitive `layout/Section` (variantes `dark` fond forest / `soft`). `dark` n'auto-flip pas les enfants : passer `onDark` aux SectionHead/Button et `.on-dark` au Fraunces. Ancres : `scroll-margin-top 90px` (nav sticky 74px).
+- **Rythme de section** : `--section-y clamp(56px, 7vw, 88px)` → primitive `layout/Section` (variantes `dark` fond forest / `soft`). `dark` n'auto-flip pas les enfants : passer `onDark` aux Button et `.on-dark` au Fraunces. Ancres : `scroll-margin-top 90px` (nav sticky 74px).
 - **Champs de formulaire** : base globale `.wc-control` + tokens `--field-*` (bg blanc, bordure `--line-2`, radius `--r-sm`, focus = bordure gold + ring `--field-ring`, erreur = bordure/ring `--error` propagés par `Field` via `data-error`, disabled = `--soft-2`). `font-size 16px` (pas de zoom iOS).
 - **Fonts — chargement** : preload de `satoshi-700.woff2` uniquement (titres + nav, LCP). Satoshi 400 non préchargée (below the fold). **Fraunces non préchargeable** (bundlée par Vite via Fontsource, URL fingerprintée) — acceptable : accent-only, jamais LCP.
 - **Breakpoints** (Tailwind) : `sm 640` · `md 768` · `lg 1024` · `xl 1280`. Bascules clés : `1024px` (nav → burger), `860px` (grilles → 1 col). **Mobile-first absolu.**
@@ -207,7 +207,7 @@ Spécifiés visuellement ici, implémentés en E2 (`src/components/ui` + `sectio
 |-----------|--------|-------|
 | `Button` (gold/forest/outline/link + on-dark) | ✅ `ui/Button.astro` | **Pill · Satoshi Bold casse normale · même boîte sur toutes les variantes · surface claire + ombre foncée · swoosh maison · `link` = navbar · états hover(lift)/press/focus** |
 | `ArrowWild` (swoosh maison) | ✅ `ui/ArrowWild.astro` | icône vectorielle `currentColor` (public/assets/arrow-wild.svg) |
-| `SectionHead` (◆ CAPS) | ✅ `ui/SectionHead.astro` | center / on-dark |
+| `SectionHead` (◆ CAPS) | `ui/SectionHead.astro` | **styleguide seulement** (libellés de sections internes), jamais sur le site |
 | `Container` | ✅ `layout/Container.astro` | `--maxw`/`--maxw-narrow` + `--gutter` |
 | `Section` | ✅ `layout/Section.astro` | `--section-y` · variantes `dark`/`soft` · auto-Container |
 | `Card` | ✅ `ui/Card.astro` | surface/`--line`/`--r-md`/`--shadow-sm` · hover lift · `href` carte entière |

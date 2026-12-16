@@ -58,10 +58,12 @@
           // Un élément plus haut que ~6,7 viewports ne peut donc JAMAIS
           // franchir RATIO : sans cette échappatoire il reste à opacity:0 pour
           // toujours (bug payé sur la grille /blog à 23 cartes en 1 colonne).
-          const unreachable =
+          // Un bloc haut (grille en 1 colonne) révèle dès qu'il occupe 15 % du
+          // viewport, pas 15 % de lui-même (inatteignable ou trop tardif).
+          const fillsView =
             !!entry.rootBounds &&
-            entry.rootBounds.height < RATIO * entry.boundingClientRect.height;
-          if (entry.intersectionRatio >= RATIO || unreachable) reveal(entry.target);
+            entry.intersectionRect.height >= RATIO * entry.rootBounds.height;
+          if (entry.intersectionRatio >= RATIO || fillsView) reveal(entry.target);
         } else if (entry.boundingClientRect.bottom < 0) {
           // déjà AU-DESSUS du viewport (arrivée via ancre #faq…) :
           // révéler direct, sinon la section reste invisible au scroll-up
@@ -74,7 +76,7 @@
     // Le 0 du tableau ne fait que RÉVEILLER le callback dès la 1re intersection
     // (le gate RATIO ci-dessus reste la règle) — sans lui, un élément qui ne
     // peut pas atteindre 0.15 ne déclenche aucun callback du tout.
-    { threshold: [0, RATIO], rootMargin: '0px 0px -18% 0px' }
+    { threshold: [0, 0.02, 0.05, 0.1, RATIO], rootMargin: '0px 0px -18% 0px' }
   );
 
   // ⚠️ Flush AVANT toute révélation synchrone : wc-anim vient d'être posée
@@ -83,8 +85,11 @@
   void document.body.offsetWidth;
 
   for (const t of targets) {
-    if (t.hasAttribute('data-animate-load')) {
-      // entrée orchestrée au load (hero) — cascade via data-delay
+    const r = t.getBoundingClientRect();
+    // hero (data-animate-load) OU déjà dans le viewport au load : révélé direct.
+    // Sinon un bloc haut (grille /fighters) visible à l'écran restait caché :
+    // ratio < 0.15 et zone morte -18% → il fallait scroller pour le voir.
+    if (t.hasAttribute('data-animate-load') || (r.top < window.innerHeight && r.bottom > 0)) {
       t.classList.add('in-view');
     } else {
       io.observe(t);

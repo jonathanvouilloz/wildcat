@@ -4,7 +4,6 @@ import { getImage } from 'astro:assets';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Section from '../../../components/layout/Section.astro';
 import Breadcrumb from '../../../components/ui/Breadcrumb.astro';
-import SectionHead from '../../../components/ui/SectionHead.astro';
 import Callout from '../../../components/ui/Callout.astro';
 import CtaBanner from '../../../components/sections/CtaBanner.astro';
 import InquirySection from '../../../components/sections/InquirySection.astro';
@@ -230,7 +229,6 @@ const articleSchema = {
     {
       relatedCards.length > 0 && (
         <Section soft>
-          <SectionHead>{m.blog_related_head()}</SectionHead>
           <h2 class="h2 mt-3 mb-7">
             {m.blog_related_title()} <span class="em">{m.blog_related_title_em()}</span>
           </h2>

@@ -20,7 +20,7 @@ const { items } = Astro.props;
           <div class="val" data-animate-item>
             <Icon name={item.icon} class="ic" aria-hidden="true" />
             <div>
-              <h4>{item.title}</h4>
+              <p class="val-t">{item.title}</p>
               <p>{item.body}</p>
             </div>
           </div>
@@ -52,7 +52,7 @@ const { items } = Astro.props;
     height: 42px;
     color: var(--gold);
   }
-  .val h4 {
+  .val .val-t {
     margin: 2px 0 3px;
     font-size: 16px;
     font-weight: 800;

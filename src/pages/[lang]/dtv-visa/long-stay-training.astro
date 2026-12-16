@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Section from '../../../components/layout/Section.astro';
-import SectionHead from '../../../components/ui/SectionHead.astro';
 import Button from '../../../components/ui/Button.astro';
 import Breadcrumb from '../../../components/ui/Breadcrumb.astro';
 import Callout from '../../../components/ui/Callout.astro';
@@ -124,7 +123,6 @@ const faqItems = [
 
     <!-- Intro BLUF + disclaimer prix + signature Meaw (E-E-A-T / YMYL) -->
     <Section containerSize="narrow">
-      <SectionHead>{m.dtv_lst_intro_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-4">{m.dtv_lst_intro_title()}</h2>
       <Callout variant="note" label={m.callout_note_label()} class="mb-5">
         <p>{m.dtv_lst_disclaimer()}</p>
@@ -145,7 +143,6 @@ const faqItems = [
 
     <!-- H2 — what 6–12 months actually looks like -->
     <Section soft>
-      <SectionHead>{m.dtv_lst_real_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-6">{m.dtv_lst_real_title()}</h2>
 
       <div class="blocks">
@@ -172,7 +169,6 @@ const faqItems = [
 
     <!-- H2 — the real monthly budget, broken down -->
     <Section>
-      <SectionHead>{m.dtv_lst_budget_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-3">{m.dtv_lst_budget_title()}</h2>
       <p class="body-p">{m.dtv_lst_budget_intro()}</p>
 
@@ -238,7 +234,6 @@ const faqItems = [
       <div class="legal">
         <DtvStamp size={170} />
         <div>
-          <SectionHead onDark>{m.dtv_lst_legal_head()}</SectionHead>
           <h2 class="h2 h2--dark mt-2 mb-3">
             {m.dtv_lst_legal_title()} <span class="em on-dark">{m.dtv_lst_legal_title_em()}</span>
           </h2>
@@ -258,7 +253,6 @@ const faqItems = [
     <!-- H2 — estimateur interactif -->
     <Section soft id="estimator">
       <div class="block-head">
-        <SectionHead>{m.dtv_lst_est_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-3">{m.dtv_lst_est_title()}</h2>
         <p class="body-p">{m.dtv_lst_est_intro()}</p>
       </div>
@@ -293,7 +287,6 @@ const faqItems = [
     <Section id="faq">
       <div class="faq-split">
         <div>
-          <SectionHead>{m.dtv_lst_faq_head()}</SectionHead>
           <h2 class="h2 mt-2">{m.dtv_lst_faq_title()}</h2>
         </div>
         <Faq items={faqItems} firstOpen />

@@ -15,12 +15,11 @@ export interface Props {
   title: string;
   titleEm?: string;
   lead: string;
-  eyebrow?: string;
   cta?: { label: string; href: string };
   image: { src: string; alt: string; position?: string };
   float?: { title: string; body: string };
 }
-const { title, titleEm, lead, eyebrow, cta, image, float } = Astro.props;
+const { title, titleEm, lead, cta, image, float } = Astro.props;
 ---
 
 <section class="split-hero">
@@ -34,7 +33,6 @@ const { title, titleEm, lead, eyebrow, cta, image, float } = Astro.props;
   {/* Entrée au load — chorégraphie scoped sur la colonne copy uniquement :
       la photo (LCP) reste statique, le callout float arrive en dernier. */}
   <div class="copy" data-animate="hero" data-animate-load>
-    {eyebrow && <p class="eyebrow"><span class="em">{eyebrow}</span></p>}
     <h1 class="h1">
       {title}
       {titleEm && ' '}{titleEm && <span class="em">{titleEm}</span>}
@@ -95,10 +93,6 @@ const { title, titleEm, lead, eyebrow, cta, image, float } = Astro.props;
     padding: clamp(48px, 7vh, 96px) 0 clamp(48px, 7vh, 96px)
       max(var(--gutter), calc((100vw - var(--maxw)) / 2));
   }
-  .eyebrow {
-    font-size: clamp(17px, 1.6vw, 21px);
-    margin: 0 0 10px;
-  }
   /* H1 de hero : un cran au-dessus du .h1 global (56px max), sous la home (92px).
      Pas de kicker ◆ CAPS en hero (redondant avec le breadcrumb) → margin-top 0. */
   .h1 {
@@ -153,22 +147,19 @@ const { title, titleEm, lead, eyebrow, cta, image, float } = Astro.props;
   /* ------------------------------------------------------------
      Entrée au load (gated html.wc-anim — no-JS : tout visible).
      Transitions sur .in-view UNIQUEMENT (règle motion.css).
-     Cascade : eyebrow 0.05s · H1 0.1s · lead 0.28s · CTA 0.42s
+     Cascade : H1 0.1s · lead 0.28s · CTA 0.42s
      (le float, sur la photo, suit à 0.6s via data-delay).
      ------------------------------------------------------------ */
-  :global(html.wc-anim) .copy :is(.eyebrow, .h1, .lead, .cta) {
+  :global(html.wc-anim) .copy :is(.h1, .lead, .cta) {
     opacity: 0;
     transform: translateY(16px);
   }
-  :global(html.wc-anim) .copy.in-view :is(.eyebrow, .h1, .lead, .cta) {
+  :global(html.wc-anim) .copy.in-view :is(.h1, .lead, .cta) {
     opacity: 1;
     transform: none;
     transition:
       opacity 0.6s var(--ease-out-strong),
       transform 0.6s var(--ease-out-strong);
-  }
-  :global(html.wc-anim) .copy.in-view .eyebrow {
-    transition-delay: 0.05s;
   }
   :global(html.wc-anim) .copy.in-view .h1 {
     transition-delay: 0.1s;
@@ -180,7 +171,7 @@ const { title, titleEm, lead, eyebrow, cta, image, float } = Astro.props;
     transition-delay: 0.42s;
   }
   @media (prefers-reduced-motion: reduce) {
-    :global(html.wc-anim) .copy :is(.eyebrow, .h1, .lead, .cta) {
+    :global(html.wc-anim) .copy :is(.h1, .lead, .cta) {
       opacity: 1;
       transform: none;
       transition: none;

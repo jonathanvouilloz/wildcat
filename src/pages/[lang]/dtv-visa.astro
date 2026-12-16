@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Section from '../../components/layout/Section.astro';
 import TornDivider from '../../components/layout/TornDivider.astro';
-import SectionHead from '../../components/ui/SectionHead.astro';
 import Button from '../../components/ui/Button.astro';
 import Breadcrumb from '../../components/ui/Breadcrumb.astro';
 import Callout from '../../components/ui/Callout.astro';
@@ -245,7 +244,6 @@ const faqJsonld = {
 
     {/* Prix : l'offre en tête de page (tarifs publics, documents inclus) */}
     <Section soft id="price">
-      <SectionHead>{m.dtv_price_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-4">
         {m.dtv_price_title()}{' '}<span class="em">{m.dtv_price_title_em()}</span>
       </h2>
@@ -284,7 +282,6 @@ const faqJsonld = {
 
     {/* Ce qu'on fournit (documents du dossier + séjour) */}
     <Section id="provided">
-      <SectionHead>{m.dtv_inc_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-4">
         {m.dtv_inc_title()} <span class="em">{m.dtv_inc_title_em()}</span>
       </h2>
@@ -299,7 +296,6 @@ const faqJsonld = {
     </Section>
 
     <Section soft containerSize="narrow">
-      <SectionHead>{m.dtv_intro_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-4">{m.dtv_intro_title()}</h2>
       <p class="body-p">{m.dtv_intro_p1()}</p>
       <p class="body-p">{m.dtv_intro_p2()}</p>
@@ -311,7 +307,6 @@ const faqJsonld = {
 
     {/* Base soft power */}
     <Section containerSize="narrow" id="soft-power">
-      <SectionHead>{m.dtv_mt_soft_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-4">{m.dtv_mt_soft_title()}</h2>
       <p class="body-p">{m.dtv_mt_soft_p1()}</p>
       <p class="body-p">{m.dtv_mt_soft_p2()}</p>
@@ -325,7 +320,6 @@ const faqJsonld = {
     <TornDivider variant="ridge-seg-b" color="var(--forest)" />
 
     <Section dark>
-      <SectionHead onDark>{m.dtv_how_head()}</SectionHead>
       <h2 class="h2 h2--dark mt-2 mb-7">
         {m.dtv_how_title()} <span class="em on-dark">{m.dtv_how_title_em()}</span>
       </h2>
@@ -337,7 +331,6 @@ const faqJsonld = {
 
     {/* Table comparative DTV / ED / Tourist + verdicts par profil */}
     <Section id="compare">
-      <SectionHead>{m.dtv_mt_cmp_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-3">{m.dtv_mt_cmp_title()}</h2>
       <p class="body-p mb-7">{m.dtv_mt_cmp_intro()}</p>
 
@@ -390,7 +383,6 @@ const faqJsonld = {
     <Section soft id="eligibility">
       <div class="elig">
         <div>
-          <SectionHead>{m.dtv_elig_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-3">{m.dtv_elig_title()}</h2>
           <p class="body-p">{m.dtv_elig_body()}</p>
           <p class="sat-link"><a href={p('/dtv-visa/eligibility')}>{m.dtv_link_full_elig()} &rarr;</a></p>
@@ -432,7 +424,6 @@ const faqJsonld = {
 
     {/* FAQ complète (porteuse du FAQPage JSON-LD) + filtre live */}
     <Section containerSize="narrow" id="faq">
-      <SectionHead>{m.dtv_faq_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-3">{m.dtv_faq_title()}</h2>
       <p class="body-p mb-7">{m.dtv_faq_intro()}</p>
 
@@ -468,7 +459,7 @@ const faqJsonld = {
       </div>
 
       <div class="sources">
-        <SectionHead>{m.dtv_faqp_sources_title()}</SectionHead>
+        <h3 class="h3 mb-2">{m.dtv_faqp_sources_title()}</h3>
         <p class="sources-intro">{m.dtv_faqp_sources_intro()}</p>
         <ul>
           <li><a href={EVISA_URL} target="_blank" rel="noopener">{m.dtv_faqp_source_evisa()} &rarr;</a></li>

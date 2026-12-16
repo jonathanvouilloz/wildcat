@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Section from '../../../components/layout/Section.astro';
-import SectionHead from '../../../components/ui/SectionHead.astro';
 import Breadcrumb from '../../../components/ui/Breadcrumb.astro';
 import Button from '../../../components/ui/Button.astro';
 import PageHero from '../../../components/sections/PageHero.astro';
@@ -93,7 +92,6 @@ const personSchema = {
     <PageHero
       proof={['sat', 'trained', 'google']}
       image={{ src: '/assets/hero-team.webp', alt: m.coaches_hero_img_alt(), position: 'center 28%' }}
-      eyebrow={m.coaches_hero_eyebrow()}
       title={m.coaches_hero_title()}
       titleEm={m.coaches_hero_title_em()}
       lead={m.coaches_hero_lead()}
@@ -113,7 +111,6 @@ const personSchema = {
           />
         </div>
         <div>
-          <SectionHead>{m.coaches_meaw_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-1">{m.coaches_meaw_name()}</h2>
           <p class="meaw-role">{m.coaches_meaw_role()}</p>
           <p class="body-p">{m.coaches_meaw_p1()}</p>
@@ -149,7 +146,6 @@ const personSchema = {
       coaches.length > 0 && (
         <Section soft id="team">
           <div class="block-head center">
-            <SectionHead center>{m.coaches_team_head()}</SectionHead>
             <h2 class="h2 mt-2 mb-3">{m.coaches_team_title()}</h2>
             <p class="body-p centered">{m.coaches_team_lead()}</p>
           </div>
@@ -161,7 +157,6 @@ const personSchema = {
     <!-- Comment on enseigne — 3 valeurs -->
     <Section>
       <div class="block-head center">
-        <SectionHead center>{m.coaches_values_head()}</SectionHead>
         <h2 class="h2 mt-2">
           {m.coaches_values_title()} <span class="em">{m.coaches_values_title_em()}</span>
         </h2>

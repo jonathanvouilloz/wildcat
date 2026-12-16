@@ -1,6 +1,5 @@
 ---
 import Section from '../layout/Section.astro';
-import SectionHead from '../ui/SectionHead.astro';
 import ContactForm from './ContactForm.astro';
 import { m } from '../../paraglide/messages.js';
 
@@ -26,7 +25,6 @@ const titles = {
 ---
 
 <Section id={id} containerSize="narrow">
-  <SectionHead>{m.nav_contact()}</SectionHead>
   <h2 class="h2 mt-2 mb-3">{titles[intent]}</h2>
   <p class="body-p mb-6">{m.contact_inline_lead()}</p>
   <div class="iq-card">

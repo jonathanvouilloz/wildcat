@@ -22,7 +22,7 @@ const { steps, variant = 'grid', idPrefix } = Astro.props;
         <li id={idPrefix ? `${idPrefix}-${i + 1}` : undefined} data-animate="fade-up">
           <div class="n">{i + 1}</div>
           <div class="t-body">
-            <h4>{step.title}</h4>
+            <h3>{step.title}</h3>
             <p>{step.body}</p>
           </div>
         </li>
@@ -33,7 +33,7 @@ const { steps, variant = 'grid', idPrefix } = Astro.props;
       {steps.map((step, i) => (
         <div class="dstep">
           <div class="n">{i + 1}</div>
-          <h4>{step.title}</h4>
+          <h3>{step.title}</h3>
           <p>{step.body}</p>
         </div>
       ))}
@@ -66,7 +66,7 @@ const { steps, variant = 'grid', idPrefix } = Astro.props;
     font-size: 14px;
     margin-bottom: 11px;
   }
-  .dstep h4 {
+  .dstep h3 {
     margin: 0 0 4px;
     font-size: 15px;
     font-weight: 800;
@@ -133,7 +133,7 @@ const { steps, variant = 'grid', idPrefix } = Astro.props;
     border-radius: var(--r-md);
     padding: 16px 20px 18px;
   }
-  .dtv-timeline h4 {
+  .dtv-timeline h3 {
     margin: 0 0 6px;
     font-size: 17px;
     font-weight: 800;

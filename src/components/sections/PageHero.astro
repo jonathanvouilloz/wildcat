@@ -25,7 +25,6 @@ export interface Props {
   dark?: boolean;
   cta?: { label: string; href: string };
   image?: { src: string; alt: string; position?: string };
-  eyebrow?: string;
   /** brush de liaison photo→bande (défaut true) — false = bord net */
   brush?: boolean;
   /** fond décoratif full-bleed (URL) de la variante cream — webp cream + motif
@@ -44,7 +43,6 @@ const {
   dark = false,
   cta,
   image,
-  eyebrow,
   brush = true,
   texture,
   full = false,
@@ -89,7 +87,6 @@ const onDark = dark || !!image;
         Photo .ph-bg statique (LCP des pages photo). */}
     <div class:list={['grid', hasAside && 'grid--aside']} data-animate="hero" data-animate-load>
       <div>
-        {eyebrow && <p class="ph-eyebrow"><span class="em on-dark">{eyebrow}</span></p>}
         <h1 class="h1">
           {title}
           {titleEm && ' '}{titleEm && <span class:list={['em', onDark && 'on-dark']}>{titleEm}</span>}{
@@ -233,10 +230,6 @@ const onDark = dark || !!image;
   .ph-brush :global(path) {
     fill: var(--cream);
   }
-  .ph-eyebrow {
-    font-size: clamp(17px, 1.6vw, 21px);
-    margin: 0 0 10px;
-  }
   .page-hero--photo .h1 {
     color: var(--cream);
   }
@@ -296,21 +289,18 @@ const onDark = dark || !!image;
   /* ------------------------------------------------------------
      Entrée au load (gated html.wc-anim — no-JS : tout visible).
      Transitions sur .in-view UNIQUEMENT (règle motion.css).
-     Cascade : eyebrow 0.05s · H1 0.1s · lead 0.28s · CTA/aside 0.42s.
+     Cascade : H1 0.1s · lead 0.28s · CTA/aside 0.42s.
      ------------------------------------------------------------ */
-  :global(html.wc-anim) .grid :is(.ph-eyebrow, .h1, .lead, .cta, .aside, :global(.ph-proof)) {
+  :global(html.wc-anim) .grid :is(.h1, .lead, .cta, .aside, :global(.ph-proof)) {
     opacity: 0;
     transform: translateY(16px);
   }
-  :global(html.wc-anim) .grid.in-view :is(.ph-eyebrow, .h1, .lead, .cta, .aside, :global(.ph-proof)) {
+  :global(html.wc-anim) .grid.in-view :is(.h1, .lead, .cta, .aside, :global(.ph-proof)) {
     opacity: 1;
     transform: none;
     transition:
       opacity 0.6s var(--ease-out-strong),
       transform 0.6s var(--ease-out-strong);
-  }
-  :global(html.wc-anim) .grid.in-view .ph-eyebrow {
-    transition-delay: 0.05s;
   }
   :global(html.wc-anim) .grid.in-view .h1 {
     transition-delay: 0.1s;
@@ -324,7 +314,7 @@ const onDark = dark || !!image;
 
   /* ceinture + bretelles (le script bail déjà sur reduced-motion) */
   @media (prefers-reduced-motion: reduce) {
-    :global(html.wc-anim) .grid :is(.ph-eyebrow, .h1, .lead, .cta, .aside, :global(.ph-proof)) {
+    :global(html.wc-anim) .grid :is(.h1, .lead, .cta, .aside, :global(.ph-proof)) {
       opacity: 1;
       transform: none;
       transition: none;

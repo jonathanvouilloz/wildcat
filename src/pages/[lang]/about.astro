@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Section from '../../components/layout/Section.astro';
-import SectionHead from '../../components/ui/SectionHead.astro';
 import Breadcrumb from '../../components/ui/Breadcrumb.astro';
 import SplitHero from '../../components/sections/SplitHero.astro';
 import Button from '../../components/ui/Button.astro';
@@ -67,7 +66,6 @@ const reviews = testimonialDocs.map((doc) => mapTestimonial(doc, lang));
   <main>
     <SplitHero
       image={{ src: '/assets/family-party.webp', alt: m.about_hero_img_alt(), position: 'center 62%' }}
-      eyebrow={m.about_hero_eyebrow()}
       title={m.about_hero_title()}
       titleEm={m.about_hero_title_em()}
       lead={m.about_hero_lead()}
@@ -87,7 +85,6 @@ const reviews = testimonialDocs.map((doc) => mapTestimonial(doc, lang));
     <Section soft>
       <div class="story">
         <div>
-          <SectionHead>{m.about_story_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-4">
             {m.about_story_title()} <span class="em">{m.about_story_title_em()}</span>
           </h2>
@@ -113,7 +110,6 @@ const reviews = testimonialDocs.map((doc) => mapTestimonial(doc, lang));
          L'id #coaches reste ici (footer + liens legacy). -->
     <Section id="coaches">
       <div class="block-head center">
-        <SectionHead center>{m.about_coaches_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-3">{m.about_coaches_title()}</h2>
         <p class="body-p centered">{m.about_coaches_teaser_lead()}</p>
       </div>
@@ -127,7 +123,6 @@ const reviews = testimonialDocs.map((doc) => mapTestimonial(doc, lang));
 
     <Section soft id="community">
       <div class="comm-head">
-        <SectionHead>{m.about_comm_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-7">
           {m.about_comm_title()} <span class="em">{m.about_comm_title_em()}</span>
         </h2>
@@ -137,7 +132,6 @@ const reviews = testimonialDocs.map((doc) => mapTestimonial(doc, lang));
 
     <Section id="reviews">
       <div class="block-head center">
-        <SectionHead center>{m.about_reviews_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-3">
           {m.about_reviews_title()} <span class="em">{m.about_reviews_title_em()}</span>
         </h2>

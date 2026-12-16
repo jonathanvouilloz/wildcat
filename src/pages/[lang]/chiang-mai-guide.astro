@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Section from '../../components/layout/Section.astro';
 import TornDivider from '../../components/layout/TornDivider.astro';
-import SectionHead from '../../components/ui/SectionHead.astro';
 import Button from '../../components/ui/Button.astro';
 import Breadcrumb from '../../components/ui/Breadcrumb.astro';
 import PageHero from '../../components/sections/PageHero.astro';
@@ -75,7 +74,6 @@ const collectionSchema = {
 
   <main>
     <PageHero
-      eyebrow={m.cmg_eyebrow()}
       title={m.cmg_hero_title()}
       titleEm={m.cmg_hero_title_em()}
       lead={m.cmg_hero_lead()}
@@ -96,7 +94,6 @@ const collectionSchema = {
     <!-- Intro : le cadrage famille (cream → le brush du hero se fond) -->
     <Section>
       <div data-animate="fade-up">
-        <SectionHead>{m.cmg_intro_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-4">{m.cmg_intro_title()}</h2>
         <p class="body-copy">{m.cmg_intro_body1()}</p>
         <p class="body-copy">{m.cmg_intro_body2()}</p>
@@ -106,7 +103,6 @@ const collectionSchema = {
     <!-- Se déplacer (soft : rythme, bords plats soft/cream OK) -->
     <Section soft>
       <div data-animate="fade-up">
-        <SectionHead>{m.cmg_move_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-3">{m.cmg_move_title()}</h2>
         <p class="lead mb-7">{m.cmg_move_lead()}</p>
       </div>
@@ -122,7 +118,6 @@ const collectionSchema = {
     <Section>
       <div class="season">
         <div data-animate="fade-up">
-          <SectionHead>{m.cmg_season_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-4">{m.cmg_season_title()}</h2>
           <p class="body-copy">{m.cmg_season_body1()}</p>
           <p class="body-copy">{m.cmg_season_body2()}</p>
@@ -142,7 +137,6 @@ const collectionSchema = {
     <Section dark>
       <div class="fights">
         <div data-animate="fade-up">
-          <SectionHead onDark>{m.cmg_fights_head()}</SectionHead>
           <h2 class="h2 h2--dark mt-2 mb-3">
             {m.cmg_fights_title()} <span class="em on-dark">{m.cmg_fights_title_em()}</span>
           </h2>
@@ -157,7 +151,6 @@ const collectionSchema = {
     <!-- Nos recos (placeholder Meaw — rien d'inventé) -->
     <Section soft>
       <div class="block-head center" data-animate="fade-up">
-        <SectionHead center>{m.cmg_recos_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-3">{m.cmg_recos_title()}</h2>
         <p class="lead lead--center">{m.cmg_recos_lead()}</p>
       </div>
@@ -180,7 +173,6 @@ const collectionSchema = {
     <!-- From the blog : feed cluster chiang-mai-life -->
     <Section>
       <div class="block-head" data-animate="fade-up">
-        <SectionHead>{m.cmg_blog_head()}</SectionHead>
         <h2 class="h2 mt-2">{m.cmg_blog_title()}</h2>
       </div>
       {

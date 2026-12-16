@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Section from '../../components/layout/Section.astro';
 import TornDivider from '../../components/layout/TornDivider.astro';
-import SectionHead from '../../components/ui/SectionHead.astro';
 import Card from '../../components/ui/Card.astro';
 import Breadcrumb from '../../components/ui/Breadcrumb.astro';
 import PageHero from '../../components/sections/PageHero.astro';
@@ -115,7 +114,6 @@ const faqItems = [
     />
 
     <Section soft id="programs">
-      <SectionHead>{m.classes_prog_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-7">{m.classes_prog_title()}</h2>
       <ProgramGrid programs={programs} moreLabel={m.home_prog_more()} />
     </Section>
@@ -125,7 +123,6 @@ const faqItems = [
     {/* le camp (forest) mord vers le haut sur programs (soft) — wave = open-air/garden */}
     <TornDivider variant="wave-seg-a" color="var(--forest)" bg="var(--soft)" />
     <Section dark id="camp">
-      <SectionHead onDark>{m.classes_camp_head()}</SectionHead>
       <h2 class="h2 h2--dark mt-2 mb-3">
         {m.classes_camp_title()} <span class="em on-dark">{m.classes_camp_title_em()}</span>
       </h2>
@@ -141,14 +138,12 @@ const faqItems = [
     <TornDivider variant="wave-seg-b" color="var(--forest)" flipY />
 
     <Section id="schedule">
-      <SectionHead>{m.classes_sched_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-3">{m.classes_sched_title()}</h2>
       <p class="lead mb-7">{m.classes_sched_lead()}</p>
       <DaySchedule note={daySchedule.note} group={daySchedule.group} priv={daySchedule.priv} />
     </Section>
 
     <Section soft id="pricing">
-      <SectionHead>{m.classes_price_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-3">{m.classes_price_title()}</h2>
       <p class="lead mb-7">{m.classes_price_lead()}</p>
       <div class="price-groups">
@@ -181,7 +176,6 @@ const faqItems = [
     <Section>
       <div class="faq-split">
         <div>
-          <SectionHead>{m.classes_faq_head()}</SectionHead>
           <h2 class="h2 mt-2">{m.classes_faq_title()}</h2>
           <p class="faq-more">
             {m.classes_faq_more()}{' '}

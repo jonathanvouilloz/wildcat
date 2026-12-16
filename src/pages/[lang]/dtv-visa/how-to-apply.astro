@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Section from '../../../components/layout/Section.astro';
-import SectionHead from '../../../components/ui/SectionHead.astro';
 import Button from '../../../components/ui/Button.astro';
 import Breadcrumb from '../../../components/ui/Breadcrumb.astro';
 import Callout from '../../../components/ui/Callout.astro';
@@ -216,7 +215,6 @@ const howToSchema = {
         </a>
       </Callout>
 
-      <SectionHead>{m.dtv_apply_intro_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-4">{m.dtv_apply_intro_title()}</h2>
       <p class="body-p">{m.dtv_apply_intro_p2()}</p>
       <p class="body-p inline-links">
@@ -231,7 +229,6 @@ const howToSchema = {
     </Section>
 
     <Section soft id="eligibility" containerSize="narrow">
-      <SectionHead>{m.dtv_apply_elig_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-3">{m.dtv_apply_elig_title()}</h2>
       <p class="body-p">{m.dtv_apply_elig_body()}</p>
       <div class="mt-5">
@@ -242,7 +239,6 @@ const howToSchema = {
     </Section>
 
     <Section dark containerSize="narrow">
-      <SectionHead onDark>{m.dtv_apply_steps_head()}</SectionHead>
       <h2 class="h2 h2--dark mt-2 mb-3">{m.dtv_apply_steps_title()}</h2>
       <p class="body-p body-p--dark mb-7">{m.dtv_apply_steps_intro()}</p>
 
@@ -259,7 +255,6 @@ const howToSchema = {
     </Section>
 
     <Section containerSize="narrow" id="documents">
-      <SectionHead>{m.dtv_apply_docs_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-4">{m.dtv_apply_docs_title()}</h2>
       <p class="body-p">{m.dtv_apply_docs_intro()}</p>
       <p class="body-p">
@@ -288,7 +283,6 @@ const howToSchema = {
     </Section>
 
     <Section soft containerSize="narrow">
-      <SectionHead>{m.dtv_apply_fees_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-4">{m.dtv_apply_fees_title()}</h2>
       <p class="body-p">{m.dtv_apply_fees_intro()}</p>
 
@@ -323,7 +317,6 @@ const howToSchema = {
     </Section>
 
     <Section containerSize="narrow">
-      <SectionHead>{m.dtv_apply_mistakes_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-4">{m.dtv_apply_mistakes_title()}</h2>
       <p class="body-p">{m.dtv_apply_mistakes_intro()}</p>
       <ul class="mistakes mt-4">
@@ -332,7 +325,6 @@ const howToSchema = {
     </Section>
 
     <Section soft id="faq" containerSize="narrow">
-      <SectionHead>{m.dtv_apply_faq_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-5">{m.dtv_apply_faq_title()}</h2>
       <Faq items={faqItems} firstOpen />
       <p class="body-p mt-5">
@@ -342,7 +334,7 @@ const howToSchema = {
 
     <Section containerSize="narrow">
       <div class="author">
-        <SectionHead>{m.dtv_apply_author_label()}</SectionHead>
+        <h3 class="h3 mb-2">{m.dtv_apply_author_label()}</h3>
         <p class="author-name">{m.dtv_apply_author_name()}</p>
         <p class="author-role">{m.dtv_apply_author_role()}</p>
         <p class="body-p mt-3">{m.dtv_apply_author_bio()}</p>
@@ -356,7 +348,6 @@ const howToSchema = {
     {
       (dtvReviews.length > 0 || approvals.length > 0) && (
         <Section soft>
-          <SectionHead>{m.dtv_reviews_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-6">{m.dtv_reviews_title()}</h2>
           <ProofBar variant="band" items={['dtv', 'google']} class="mb-8" />
           {dtvReviews.length > 0 && (

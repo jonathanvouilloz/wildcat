@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Section from '../../../components/layout/Section.astro';
-import SectionHead from '../../../components/ui/SectionHead.astro';
 import Breadcrumb from '../../../components/ui/Breadcrumb.astro';
 import Callout from '../../../components/ui/Callout.astro';
 import PageHero from '../../../components/sections/PageHero.astro';
@@ -86,7 +85,6 @@ const faqItems = [
     <!-- Quiz — en tête de page : l'intention de recherche est « suis-je
          éligible ? » → on donne la réponse tout de suite. -->
     <Section soft id="quiz" containerSize="narrow">
-      <SectionHead>{m.dtv_elig_quiz_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-3">{m.dtv_elig_quiz_title()}</h2>
       <p class="body-p mb-7">{m.dtv_elig_quiz_intro()}</p>
       <DtvQuiz contactHref={contactDtv} whatsappHref={whatsapp} />
@@ -107,7 +105,6 @@ const faqItems = [
 
     <!-- Requirements at a glance -->
     <Section soft>
-      <SectionHead>{m.dtv_elig_glance_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-3">{m.dtv_elig_glance_title()}</h2>
       <p class="body-p mb-7">{m.dtv_elig_glance_intro()}</p>
       <FeatureGrid items={glance} />
@@ -115,7 +112,6 @@ const faqItems = [
 
     <!-- Who is eligible -->
     <Section containerSize="narrow">
-      <SectionHead>{m.dtv_elig_who_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-5">{m.dtv_elig_who_title()}</h2>
 
       <h3 class="h3 mt-6 mb-2">{m.dtv_elig_who_nat_t()}</h3>
@@ -135,7 +131,6 @@ const faqItems = [
 
     <!-- Financial / income -->
     <Section soft containerSize="narrow">
-      <SectionHead>{m.dtv_elig_funds_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-5">{m.dtv_elig_funds_title()}</h2>
       <p class="body-p">{m.dtv_elig_funds_p1()}</p>
       <p class="body-p">{m.dtv_elig_funds_p2()}</p>
@@ -144,7 +139,6 @@ const faqItems = [
 
     <!-- Required documents -->
     <Section containerSize="narrow">
-      <SectionHead>{m.dtv_elig_docs_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-5">{m.dtv_elig_docs_title()}</h2>
       <p class="body-p">{m.dtv_elig_docs_intro()}</p>
       <ul class="check">
@@ -176,7 +170,6 @@ const faqItems = [
 
     <!-- Muay Thai soft-power route (le gap différenciant) -->
     <Section dark>
-      <SectionHead onDark>{m.dtv_elig_route_head()}</SectionHead>
       <h2 class="h2 h2--dark mt-2 mb-6">
         {m.dtv_elig_route_title()} <span class="em on-dark">{m.dtv_elig_route_title_em()}</span>
       </h2>
@@ -210,7 +203,6 @@ const faqItems = [
 
     <!-- Cost -->
     <Section containerSize="narrow">
-      <SectionHead>{m.dtv_elig_cost_head()}</SectionHead>
       <h2 class="h2 mt-2 mb-5">{m.dtv_elig_cost_title()}</h2>
       <p class="body-p">{m.dtv_elig_cost_p1()}</p>
       <p class="body-p">{m.dtv_elig_cost_p2()}</p>
@@ -226,7 +218,6 @@ const faqItems = [
     <Section soft id="faq">
       <div class="faq-split">
         <div>
-          <SectionHead>{m.dtv_elig_faq_head()}</SectionHead>
           <h2 class="h2 mt-2">{m.dtv_elig_faq_title()}</h2>
           <p class="body-p mt-3">
             {m.dtv_elig_faq_more()}{' '}
@@ -251,7 +242,6 @@ const faqItems = [
     {
       dtvReview && (
         <Section soft containerSize="narrow">
-          <SectionHead>{m.dtv_reviews_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-6">{m.dtv_reviews_title()}</h2>
           <ProofBar variant="band" items={['dtv', 'google']} class="mb-8" />
           <TestimonialQuote

@@ -1,5 +1,4 @@
 ---
-import SectionHead from '../ui/SectionHead.astro';
 import Button from '../ui/Button.astro';
 
 /**
@@ -9,7 +8,6 @@ import Button from '../ui/Button.astro';
  * sur la home (prix formaté par la page, jamais en dur ici).
  */
 export interface Props {
-  head: string;
   title: string;
   titleEm: string;
   lead: string;
@@ -17,11 +15,10 @@ export interface Props {
   cta?: { label: string; href: string };
   image: { src: string; alt: string };
 }
-const { head, title, titleEm, lead, price, cta, image } = Astro.props;
+const { title, titleEm, lead, price, cta, image } = Astro.props;
 ---
 
 <div>
-  <SectionHead>{head}</SectionHead>
   <h2 class="h2">
     {title}{' '}<span class="em">{titleEm}</span>
   </h2>

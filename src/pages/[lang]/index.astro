@@ -3,7 +3,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import LoadingScreen from '../../components/interactive/LoadingScreen.astro';
 import Section from '../../components/layout/Section.astro';
 import TornDivider from '../../components/layout/TornDivider.astro';
-import SectionHead from '../../components/ui/SectionHead.astro';
 import ProofBar from '../../components/ui/ProofBar.astro';
 import Button from '../../components/ui/Button.astro';
 import Hero from '../../components/sections/Hero.astro';
@@ -251,7 +250,6 @@ const jsonld = {
 
     <DtvTeaser
       id="dtv"
-      head={m.home_dtv_head()}
       title={m.home_dtv_title()}
       titleEm={m.home_dtv_title_em()}
       lead={m.home_dtv_lead()}
@@ -267,7 +265,6 @@ const jsonld = {
     <Section soft id="programs">
       <div class="block-head row" data-animate="fade-up">
         <div>
-          <SectionHead>{m.home_prog_head()}</SectionHead>
           <h2 class="h2 mt-2">{m.home_prog_title()}</h2>
         </div>
         <Button href={p('/classes#pricing')} variant="outline">{m.home_prog_seeall()}</Button>
@@ -278,7 +275,6 @@ const jsonld = {
     <Section id="schedule">
       <div class="split">
         <div data-animate="fade-up">
-          <SectionHead>{m.home_sched_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-3">{m.home_sched_title()}</h2>
           <p class="lead mb-6">{m.home_sched_lead()}</p>
           <ScheduleTable
@@ -288,7 +284,6 @@ const jsonld = {
         </div>
         <div data-animate="fade-right">
           <StayTrainUpsell
-            head={m.home_stay_head()}
             title={m.home_stay_title()}
             titleEm={m.home_stay_title_em()}
             lead={m.home_stay_lead()}
@@ -311,7 +306,6 @@ const jsonld = {
       (coaches.length > 0 || quote) && (
         <Section soft id="coaches">
           <div class="block-head center">
-            <SectionHead center>{m.home_coach_head()}</SectionHead>
             <h2 class="h2 mt-2">{m.home_coach_title()}</h2>
           </div>
           <div class="split split--coaches">
@@ -334,7 +328,6 @@ const jsonld = {
     <Section>
       <div class="block-head row">
         <div>
-          <SectionHead>{m.home_comm_head()}</SectionHead>
           <h2 class="h2 mt-2">
             {m.home_comm_title()} <span class="em">{m.home_comm_title_em()}</span>
           </h2>
@@ -350,7 +343,6 @@ const jsonld = {
 
     <Section soft id="pricing">
       <div class="block-head center" data-animate="fade-up">
-        <SectionHead center>{m.home_price_head()}</SectionHead>
         <h2 class="h2 mt-2 mb-3">{m.home_price_title()}</h2>
         <p class="lead lead--center">{m.home_price_lead()}</p>
       </div>
@@ -360,7 +352,6 @@ const jsonld = {
     <Section>
       <div class="split split--faq">
         <div data-animate="fade-up">
-          <SectionHead>{m.home_faq_head()}</SectionHead>
           <h2 class="h2 mt-2 mb-3">{m.home_faq_title()}</h2>
           <p class="lead">
             {m.home_faq_lead_pre()}{' '}
