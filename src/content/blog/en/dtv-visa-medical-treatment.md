@@ -77,7 +77,7 @@ Medical treatment and Muay Thai sit in the same DTV category, so most of the fil
 | What London checks | Medical license and operating permission, 6 months minimum | Business registration and operating permission, 6 months minimum |
 | What the visa allows | Treatment | Training |
 
-Neither is easier on paper. If your goal is a long stay and you train at a gym that provides a compliant letter, the Muay Thai file is simply a different supporting document, not a lighter one. Read our [DTV eligibility page](/dtv-visa/eligibility) and the [Muay Thai DTV page](/dtv-visa/muay-thai) for how that file is built.
+Neither is easier on paper. If your goal is a long stay and you train at a gym that provides a compliant letter, the Muay Thai file is simply a different supporting document, not a lighter one. Read our [DTV eligibility page](/dtv-visa/eligibility) and the [Muay Thai DTV page](/dtv-visa) for how that file is built.
 
 We found no official statement on whether a holder can combine two activities (for example treatment and training) on one DTV. The category lists examples, and the application asks for a purpose of visit. Ask the embassy before you plan a stay around both.
 
