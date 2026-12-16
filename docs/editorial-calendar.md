@@ -262,13 +262,30 @@ localisées (jeudis), tri FR → `.seo-data/fr-translation-triage-2026-10-16.jso
 
 | Sortie cible | Slug | Locale | Sujet / angle | Gatekeeper | Statut |
 |---|---|---|---|---|---|
-| mar. 29 déc. 2026 | `dtv-visa-types-workcation-vs-soft-power` | EN | 3 types de DTV : Workcation vs Soft Power vs Dependent | PASS ⚡ | [ ] à briefer |
-| jeu. 7 janv. 2027 | `visa-dtv-thailande-types-workcation-soft-power` | FR | Types de visa DTV Thaïlande (transcréation FR) | PASS ⚡ | [ ] à briefer |
-| mar. 12 janv. 2027 | `dtv-visa-spouse-dependent` | EN | Couple & famille (conjoint, enfants, partenaires non mariés) | PASS ⚡ | [ ] à briefer |
-| mar. 26 janv. 2027 | `dtv-visa-180-day-extension-tm30` | EN | Extension 180 j Chiang Mai vs vol A/R, TM30, 90-day report | PASS ⚡ | [ ] à briefer |
-| mar. 9 fév. 2027 | `dtv-vs-ltr-elite-retirement-visa` | EN | DTV vs Thailand Privilege (Elite) vs LTR : coût sur 5 ans | PASS | [ ] à briefer |
-| jeu. 18 fév. 2027 | `visa-dtv-vs-elite-ltr-thailande` | FR | Visa DTV vs Thailand Elite / LTR / Retraite (transcréation FR) | PASS | [ ] à briefer |
-| mar. 23 fév. 2027 | `dtv-visa-thai-bank-account` | EN | Compte bancaire thaïlandais sur DTV : refus 2026 & alternatives | PASS ⚡ | [ ] à briefer |
+| 2026-11-28 | `dtv-visa-types-workcation-vs-soft-power` | EN | 3 types de DTV : Workcation vs Soft Power vs Dependent | PASS ⚡ | [x] publié |
+| 2026-12-01 | `visa-dtv-thailande-types-workcation-soft-power` | FR | Types de visa DTV Thaïlande (transcréation FR) | PASS ⚡ | [x] publié |
+| 2026-12-04 | `dtv-visa-spouse-dependent` | EN | Couple & famille (conjoint, enfants, partenaires non mariés) | PASS ⚡ | [x] publié |
+| 2026-12-07 | `dtv-visa-180-day-extension-tm30` | EN | Extension 180 j Chiang Mai vs vol A/R, TM30, 90-day report | PASS ⚡ | [x] publié |
+| 2026-12-10 | `dtv-vs-ltr-elite-retirement-visa` | EN | DTV vs Thailand Privilege (Elite) vs LTR : coût sur 5 ans | PASS | [x] publié |
+| 2026-12-13 | `visa-dtv-vs-elite-ltr-thailande` | FR | Visa DTV vs Thailand Elite / LTR / Retraite (transcréation FR) | PASS | [x] publié |
+| 2026-12-16 | `dtv-visa-thai-bank-account` | EN | Compte bancaire thaïlandais sur DTV : refus 2026 & alternatives | PASS ⚡ | [x] publié |
+
+## Vague DTV 3 — T1 2027 (plan du 16 décembre 2026, à valider)
+
+> Source et angles : `docs/seo/topical-map-dtv-wave-3.md`. Plus aucun article programmé après le 16 décembre 2026.
+> Cadence proposée : mardi et jeudi, l'indexation étant passée de 33/61 (29/09) à 68/78 (16/12). Dates indicatives tant que l'article n'est pas écrit.
+
+| Sortie cible | Slug | Locale | Statut |
+|---|---|---|---|
+| mar. 22 déc. | `dtv-vs-thailand-retirement-visa` | EN | [ ] |
+| mar. 29 déc. | `dtv-visa-apply-from-laos-vietnam` | EN | [ ] |
+| mar. 5 janv. | `thailand-digital-nomad-visa-freelancers` | EN | [ ] |
+| jeu. 7 janv. | `visa-retraite-thailande-ou-dtv` | FR | [ ] |
+| mar. 12 janv. | `dtv-visa-rejected-what-to-do` | EN | [ ] |
+| jeu. 14 janv. | `visa-dtv-depuis-la-france` | FR | [ ] |
+| mar. 19 janv. | `thailand-visa-for-australians` | EN | [ ] |
+| jeu. 21 janv. | `thailand-visa-for-uk-citizens` | EN | [ ] |
+| ensuite | les 9 suivants, après contrôle de l'indexation | EN + FR | [ ] |
 
 ### Réserve T1 2027 (hors DTV)
 
