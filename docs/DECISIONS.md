@@ -4,6 +4,12 @@ Format : `Date | Décision | Contexte | Alternatives considérées`
 
 ---
 
+### 2026-12-17 | Blog : chaque article EN programmé a sa version FR, publiée après lui
+- **Choix** (demande de Jonathan) : les 13 articles EN de la vague 3 sont transcréés en FR, articles pays compris ; chaque FR sort le jour de son EN ou après, avec le même `translationKey`, et ne lie jamais un article publié plus tard que lui.
+- **Pourquoi les pays** : depuis la règle du 31/08/2026, on dépose le DTV dans son pays de nationalité ou de résidence permanente ; un francophone qui vit en Australie, au Canada ou au Royaume-Uni cherche en français.
+- **Écarté** : ne traduire que les sujets avec du volume FR mesuré (2 articles seulement).
+- **Ce qui prouverait que c'est faux** : les articles FR pays n'ont aucune impression GSC fin avril 2027.
+
 ### 2026-12-16 | Titres : chaque H1/H2/H3 est un titre SEO court, sans surtitre
 - **Choix** (demande de Jonathan) : plus de surtitre « ◆ CAPS » ni d'eyebrow de hero sur le site ; chaque titre dit de quoi parle la section avec un seul mot-clé et un lieu (Chiang Mai, Hang Dong, Thailand), sans verbiage (cible ~45 caractères, slogan seulement si le titre reste clair). Règle de forme dans `docs/DESIGN.md` §typo.
 - **Écarté** : garder les slogans de marque en H2 (« Public prices, no surprises ») ; les titres longs « mot-clé + liste » (relus trop verbeux par Jonathan).

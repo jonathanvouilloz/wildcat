@@ -13,6 +13,8 @@ Mise à jour : 2026-12-17
 2. Fin février : rouvrir les pages d'ambassade citées (frais, casier, résidence) et rafraîchir la vague 3.
 
 ## Vérifications
+- Session versions FR (17/12) : `npm run build` Complete ; second build avec la date de `src/lib/blog.ts` forcée au 01/03/2027 (fichier restauré, diff vide) : les 11 pages FR servies dans `dist/client/fr/blog/` avec hreflang EN. Script : chaque lien `/blog/x` des nouveaux FR vise un article FR publié le même jour ou avant ; plus aucun EN programmé sans FR. Couvertures relues une à une. Non vérifié : rendu au navigateur.
+- Points restés lecture de notre part dans les articles FR (à rouvrir fin février) : PVT, H-1B et OCI traités comme non-résidence permanente (dépôt à Paris) ; « 15 000 euros/par mois » de l'ambassade de Paris, formulation ambiguë citée telle quelle ; page FBI non ouverte.
 - Session titres : `npm run build` Complete ; parité EN/FR 1 518 clés, même ordre ; `curl` après le push : nouveaux titres servis sur `/en/classes`, `/en/fighters`, `/fr/blog`, aucun `sec-head` sur `/en/stay-train`. Non vérifié au navigateur : grille `/fighters` visible sans scroll, titres longs de `/about` et `/blog` sur mobile.
 - `npm run build` : Complete, une fois normalement et une fois avec les articles futurs forcés (date de `src/lib/blog.ts` modifiée dans un worktree jetable) : 105 pages, aucun lien interne cassé sur les pages publiques après correction de l'article médical.
 - `curl` après le push : `/en`, `/fr`, `/en/blog`, `/fr/blog`, `/en/dtv-visa`, `/en/fighters` en 200 ; texte corrigé servi sur `/fr/blog/visa-dtv-vs-elite-ltr-thailande`.
