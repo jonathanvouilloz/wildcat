@@ -10,7 +10,8 @@ Mise à jour : 2026-12-17
 
 ## Prochaine action
 1. Mi-janvier : relancer l'inspection de `/en/dtv-visa` et les SERP DTV, comparer avec `.seo-data/serp-dtv-2026-11-30.json`, et vérifier que les premiers articles de la vague 3 sont sortis et indexés.
-2. Fin février : rouvrir les pages d'ambassade citées (frais, casier, résidence) et rafraîchir la vague 3.
+2. Avant le 15/02/2027 : pousser au moins un commit sur `main`. Le dépôt est public, et GitHub coupe les workflows planifiés après 60 jours sans activité. Sinon, le rebuild quotidien s'arrête avant les derniers articles (jusqu'au 25/02).
+3. Fin février : rouvrir les pages d'ambassade citées (frais, casier, résidence) et rafraîchir la vague 3.
 
 ## Vérifications
 - Session versions FR (17/12) : `npm run build` Complete ; second build avec la date de `src/lib/blog.ts` forcée au 01/03/2027 (fichier restauré, diff vide) : les 11 pages FR servies dans `dist/client/fr/blog/` avec hreflang EN. Script : chaque lien `/blog/x` des nouveaux FR vise un article FR publié le même jour ou avant ; plus aucun EN programmé sans FR. Couvertures relues une à une. Non vérifié : rendu au navigateur.
