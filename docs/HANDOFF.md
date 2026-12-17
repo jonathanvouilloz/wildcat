@@ -2,7 +2,7 @@
 Mise à jour : 2026-12-17
 
 ## Où on en est
-- Blog : la vague 3 DTV (19 articles : pays, profils, autres visas, refus, dont 6 en FR) est écrite et programmée du 22/12/2026 au 25/02/2027. Elle sort sans action, par le rebuild quotidien. Dates et statuts : `docs/editorial-calendar.md` ; plan : `docs/seo/topical-map-dtv-wave-3.md`.
+- Blog : la vague 3 DTV (28 articles : pays, profils, autres visas, refus ; 13 EN, chacun avec sa version FR, plus 2 FR propres au marché français) est écrite et programmée du 22/12/2026 au 25/02/2027. Elle sort sans action, par le rebuild quotidien. Dates et statuts : `docs/editorial-calendar.md` ; plan : `docs/seo/topical-map-dtv-wave-3.md`.
 - Pages DTV existantes alignées sur les pages officielles (âge, assurance, frais, fonds à l'entrée) : règle et lieux de lecture dans `DECISIONS.md` 2026-12-16, sources dans `.seo-data/dtv-2026-12/`.
 - `/fighters` : galerie de combats `#gallery` (`src/lib/fight-photos.ts`), reprise sur la home quand le flux Instagram est vide. Page 404 de marque et mega menu qui mène aux ancres : en ligne.
 - Titres du site refaits pour le SEO (surtitres supprimés, ~130 titres EN+FR réécrits puis raccourcis, H2 ajoutés sur `/fighters`, `/blog`, `/contact`) et apparition au scroll corrigée (`src/scripts/animations.ts`) : en ligne. Règle : `DECISIONS.md` 2026-12-16 « Titres ».

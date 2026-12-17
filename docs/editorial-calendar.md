@@ -273,12 +273,13 @@ localisées (jeudis), tri FR → `.seo-data/fr-translation-triage-2026-10-16.jso
 ## Vague DTV 3 — T1 2027 (plan du 16 décembre 2026)
 
 > Source et angles : `docs/seo/topical-map-dtv-wave-3.md`. Les articles `[x]` sortent seuls à leur date.
-> Cadence : mardi et jeudi, l'indexation étant passée de 33/61 (29/09) à 68/78 (16/12). Date indicative tant que le statut est `[~]`.
+> Chaque article EN de la vague a sa version FR, publiée après lui (ajout du 17/12). Cadence : mardi et jeudi, l'indexation étant passée de 33/61 (29/09) à 68/78 (16/12). Date indicative tant que le statut est `[~]`.
 
 | Sortie cible | Slug | Locale | Statut |
 |---|---|---|---|
 | mar. 22 déc. | `dtv-vs-thailand-retirement-visa` | EN | [x] prêt |
 | mar. 29 déc. | `dtv-visa-apply-from-laos-vietnam` | EN | [x] prêt |
+| jeu. 31 déc. | `visa-dtv-depuis-laos-vietnam` | FR | [x] prêt (transcréation, ajout du 17/12) |
 | mar. 5 janv. | `thailand-digital-nomad-visa-freelancers` | EN | [x] prêt |
 | jeu. 7 janv. | `visa-retraite-thailande-ou-dtv` | FR | [x] prêt |
 | mar. 12 janv. | `dtv-visa-rejected-what-to-do` | EN | [x] prêt |
@@ -286,18 +287,25 @@ localisées (jeudis), tri FR → `.seo-data/fr-translation-triage-2026-10-16.jso
 | mar. 19 janv. | `thailand-visa-for-australians` | EN | [x] prêt |
 | jeu. 21 janv. | `thailand-visa-for-uk-citizens` | EN | [x] prêt |
 | jeu. 21 janv. | `visa-digital-nomad-thailande` | FR | [x] prêt (transcréation, ajout du 17/12) |
+| jeu. 21 janv. | `visa-thailande-francais-en-australie` | FR | [x] prêt (transcréation, ajout du 17/12) |
+| sam. 23 janv. | `visa-thailande-depuis-le-royaume-uni` | FR | [x] prêt (transcréation, ajout du 17/12) |
 | mar. 26 janv. | `dtv-visa-for-students-gap-year` | EN | [x] prêt |
 | jeu. 28 janv. | `refus-visa-dtv-thailande` | FR | [x] prêt |
+| jeu. 28 janv. | `visa-dtv-etudiant-annee-sabbatique` | FR | [x] prêt (transcréation, ajout du 17/12) |
 | mar. 2 févr. | `dtv-visa-for-us-citizens` | EN | [x] prêt |
 | jeu. 4 févr. | `visa-dtv-suisse-belgique-quebec` | FR | [x] prêt |
+| jeu. 4 févr. | `visa-dtv-depuis-les-etats-unis` | FR | [x] prêt (transcréation, ajout du 17/12) |
 | mar. 9 févr. | `thailand-visa-types` | EN | [x] prêt |
 | jeu. 11 févr. | `dtv-visa-medical-treatment` | EN | [x] prêt |
+| jeu. 11 févr. | `types-de-visa-thailande` | FR | [x] prêt (transcréation, ajout du 17/12) |
+| sam. 13 févr. | `visa-dtv-traitement-medical` | FR | [x] prêt (transcréation, ajout du 17/12) |
 | mar. 16 févr. | `thailand-marriage-visa-vs-dtv` | EN | [x] prêt |
 | jeu. 18 févr. | `dtv-visa-for-canadians` | EN | [x] prêt |
+| sam. 20 févr. | `visa-dtv-depuis-le-canada` | FR | [x] prêt (transcréation, ajout du 17/12) |
 | mar. 23 févr. | `thailand-visa-for-indians` | EN | [x] prêt |
 | jeu. 25 févr. | `visa-mariage-thailande-ou-dtv` | FR | [x] prêt (transcréation, ajout du 17/12) |
+| jeu. 25 févr. | `visa-thailande-depuis-inde` | FR | [x] prêt (transcréation, ajout du 17/12) |
 
-> Tri FR du 17/12 : les autres articles EN de la vague restent sans version FR. Pays non francophones (Australie, Royaume-Uni, États-Unis, Inde) ; Canada couvert par `visa-dtv-suisse-belgique-quebec` ; `thailand-visa-types` doublerait `visa-thailande-guide-duree-de-sejour`, `dtv-visa-for-students-gap-year` doublerait `visa-etudiant-thailande-ed-ou-dtv`, `dtv-visa-apply-from-laos-vietnam` est couvert par « Paris est le seul guichet » ; `dtv-visa-medical-treatment` : aucune requête FR mesurée.
 
 ### Réserve T1 2027 (hors DTV)
 
